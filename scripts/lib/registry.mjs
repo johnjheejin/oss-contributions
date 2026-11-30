@@ -257,6 +257,16 @@ export function renderReadme(registry) {
       `| [OpenCodex](${repository.projectPage}) | English and Korean custom gateway verification guide | ${pullLink} · [Co-authored commit](${commitUrl}) |`,
     );
   }
+  const foundation = registry.repositories.find((item) => item.id === 'github:AlkaidLab/foundation-sunshine');
+  const foundationMerged = [1275, 1276].map((number) => registry.contributions.find(
+    (item) => item.repository === foundation?.id && item.pullRequest.number === number && item.pullRequest.state === 'merged',
+  ));
+  if (foundation && foundationMerged.every(Boolean)) {
+    const [layout, translation] = foundationMerged.map((item) => item.pullRequest);
+    lines.push(
+      `| [Foundation Sunshine](${foundation.projectPage}) | More readable app-scan results on narrow screens and 13 missing Korean app controls | [Web UI #1275](${layout.url}) · [Korean localization #1276](${translation.url}) |`,
+    );
+  }
   const mergedCount = registry.contributions.filter((item) => item.pullRequest.state === 'merged').length;
   lines.push(
     '',
@@ -348,6 +358,9 @@ export function renderHistory(registry) {
     '- [Codex-lb](../projects/Soju06/codex-lb.md): A proxy and load balancer for multiple ChatGPT accounts, with usage tracking and a management dashboard.',
     '- [Quarkify](../projects/companyjupiter/quarkify.md): A local static-analysis tool that turns source-code structure into navigable directories and a visual code map.',
     '- [OpenCodex](../projects/lidge-jun/opencodex.md): A provider proxy for using Codex and Claude Code with alternative models and OpenAI-compatible gateways.',
+    ...registry.repositories.filter((repository) => repository.id === 'github:AlkaidLab/foundation-sunshine').map(
+      (repository) => `- [Foundation Sunshine](../${repository.projectPage}): A self-hosted game-streaming host for Moonlight with a Web UI for configuration.`,
+    ),
     '',
     '| Upstream | Contribution fork | Records |',
     '|---|---|---|',

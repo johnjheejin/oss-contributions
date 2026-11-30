@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-11-14T05:49:13Z",
+  "lastChangedAt": "2026-11-30T00:07:08Z",
   "repositories": [
     {
       "id": "github:lidge-jun/opencodex",
@@ -64,9 +64,70 @@
       "forkUrl": "https://github.com/johnjheejin/claude-codex-battery",
       "projectPage": "projects/dennykim123/claude-codex-battery.md",
       "visibility": "public"
+    },
+    {
+      "id": "github:AlkaidLab/foundation-sunshine",
+      "upstream": "AlkaidLab/foundation-sunshine",
+      "upstreamUrl": "https://github.com/AlkaidLab/foundation-sunshine",
+      "fork": "johnjheejin/foundation-sunshine",
+      "forkUrl": "https://github.com/johnjheejin/foundation-sunshine",
+      "projectPage": "projects/AlkaidLab/foundation-sunshine.md",
+      "visibility": "public"
     }
   ],
   "contributions": [
+    {
+      "id": "github:AlkaidLab/foundation-sunshine#1275",
+      "repository": "github:AlkaidLab/foundation-sunshine",
+      "type": "fix",
+      "summary": "Keep app-scan results readable on narrow Web UI screens by moving action buttons below the result content.",
+      "pullRequest": {
+        "number": 1275,
+        "url": "https://github.com/AlkaidLab/foundation-sunshine/pull/1275",
+        "title": "fix(webui): keep scan result actions below content on narrow screens",
+        "author": "johnjheejin",
+        "state": "merged",
+        "draft": false,
+        "base": "master",
+        "createdAt": "2026-11-15T12:45:18Z",
+        "mergedAt": "2026-11-15T13:22:05Z",
+        "closedAt": "2026-11-15T13:22:05Z",
+        "lastChangedAt": "2026-11-30T00:07:08Z"
+      },
+      "validation": {
+        "status": "passed",
+        "checks": [
+          "Upstream Web UI shards 1–4 and CI gate passed on head 6c1f4adb9f09ccd0aef436f93c08a4a3aa3a70a3; the Windows and release jobs were skipped: https://github.com/AlkaidLab/foundation-sunshine/actions/runs/43715450178",
+          "PR reports visual checks in Korean and English at 390px and 1440px, plus selection and keyboard checks at the narrow viewport, using an isolated Web UI fixture: https://github.com/AlkaidLab/foundation-sunshine/pull/1275"
+        ]
+      }
+    },
+    {
+      "id": "github:AlkaidLab/foundation-sunshine#1276",
+      "repository": "github:AlkaidLab/foundation-sunshine",
+      "type": "fix",
+      "summary": "Add 13 missing Korean Web UI labels for app types, cover and image controls, and scan input modes.",
+      "pullRequest": {
+        "number": 1276,
+        "url": "https://github.com/AlkaidLab/foundation-sunshine/pull/1276",
+        "title": "fix(i18n): add missing Korean application controls",
+        "author": "johnjheejin",
+        "state": "merged",
+        "draft": false,
+        "base": "master",
+        "createdAt": "2026-11-15T12:46:45Z",
+        "mergedAt": "2026-11-15T13:23:25Z",
+        "closedAt": "2026-11-15T13:23:25Z",
+        "lastChangedAt": "2026-11-30T00:07:08Z"
+      },
+      "validation": {
+        "status": "passed",
+        "checks": [
+          "Upstream Web UI shards 1–4 and CI gate passed on head ab657f7873a73d27f4c71e11ab47d0470a523531; the Windows and release jobs were skipped: https://github.com/AlkaidLab/foundation-sunshine/actions/runs/43715573917",
+          "PR reports exactly 13 added keys, all 1,879 existing Korean values preserved, and checks at 390px and 1440px using an isolated Web UI fixture; scan-warning translations were not part of this PR: https://github.com/AlkaidLab/foundation-sunshine/pull/1276"
+        ]
+      }
+    },
     {
       "id": "github:cjpais/hf-hub#3",
       "repository": "github:cjpais/hf-hub",

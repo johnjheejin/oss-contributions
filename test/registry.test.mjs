@@ -169,6 +169,38 @@ test('rejects a landing reference to the original PR or an invalid commit and co
   );
 });
 
+test('showcases Foundation Sunshine after both changes land and lists the registered project in history', () => {
+  const registry = fixture();
+  const upstream = 'AlkaidLab/foundation-sunshine';
+  const id = `github:${upstream}`;
+  const upstreamUrl = `https://github.com/${upstream}`;
+  const projectPage = `projects/${upstream}.md`;
+  registry.repositories.push({
+    id, upstream, upstreamUrl, projectPage,
+    fork: 'contributor/foundation-sunshine',
+    forkUrl: 'https://github.com/contributor/foundation-sunshine',
+    visibility: 'public',
+  });
+  for (const number of [1275, 1276]) {
+    const record = structuredClone(registry.contributions[0]);
+    Object.assign(record, { id: `${id}#${number}`, repository: id });
+    Object.assign(record.pullRequest, { number, url: `${upstreamUrl}/pull/${number}`, draft: false });
+    registry.contributions.push(record);
+  }
+  const land = (record) => Object.assign(record.pullRequest, {
+    state: 'merged', mergedAt: registry.lastChangedAt, closedAt: registry.lastChangedAt,
+  });
+  land(registry.contributions[1]);
+  assert.doesNotMatch(renderLedgerPages(registry)['README.md'], /Foundation Sunshine/u);
+  land(registry.contributions[2]);
+  const { 'README.md': readme, 'history/README.md': history } = renderLedgerPages(registry);
+  assert.ok(readme.includes(`[Foundation Sunshine](${projectPage})`));
+  assert.ok(readme.includes(`${upstreamUrl}/pull/1275`));
+  assert.ok(readme.includes(`${upstreamUrl}/pull/1276`));
+  assert.ok(history.includes(`[Foundation Sunshine](../${projectPage})`));
+  assert.match(history, /## Merged directly \(2\)/u);
+});
+
 test('describes registered hf-hub work as a Handy dependency without showcasing an unmerged PR', () => {
   const registry = fixture();
   registry.repositories.push({
