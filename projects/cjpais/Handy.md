@@ -11,6 +11,7 @@ Handy is an offline speech-to-text desktop app. It runs transcription models loc
 
 | Stable ID | Pull request | Purpose |
 |---|---|---|
+| `github:cjpais/Handy#2591` | [#2591](https://github.com/cjpais/Handy/pull/2591) | Use the selected UI language for the recording overlay cancel button's accessible name |
 | `github:cjpais/Handy#2357` | [#2357](https://github.com/cjpais/Handy/pull/2357) | Keep a retried model download cancellable after the previous attempt's cleanup |
 | `github:cjpais/Handy#2339` | [#2339](https://github.com/cjpais/Handy/pull/2339) | Make HTTP cancellation tests independent of response timing |
 | `github:cjpais/Handy#2318` | [#2318](https://github.com/cjpais/Handy/pull/2318) | Update hf-hub so downloads survive proxies that strip Range headers |
@@ -32,6 +33,8 @@ Handy is an offline speech-to-text desktop app. It runs transcription models loc
 
 ## Latest outcomes
 
+Checked 2026-11-30: [#2591](https://github.com/cjpais/Handy/pull/2591) was submitted as an open PR with a one-line change. [Playwright](https://github.com/cjpais/Handy/actions/runs/46338691402), [code quality](https://github.com/cjpais/Handy/actions/runs/46338691363), and [Nix quick checks](https://github.com/cjpais/Handy/actions/runs/46338691347) passed on head `b50bdaf`; the full Nix application build was skipped. The PR reports English and Korean accessible names in an isolated Chromium fixture, with the cancel command mocked. Native screen-reader and installed-app behavior were not tested.
+
 Checked 2026-11-12: [#2318](https://github.com/cjpais/Handy/pull/2318) merged on 2026-11-11. The maintainer moved the fix into [hf-hub #2](https://github.com/cjpais/hf-hub/pull/2), reduced this PR to a dependency-pin update, and credited the original work as co-author on the [merged commit](https://github.com/cjpais/Handy/commit/f2483011d60fccab639d3c33f40b3456e92f2940). The original byte-budget guard was not retained. The PR reports real direct and Range-stripping-proxy downloads with matching SHA-256, progress bounded at 100%, a passing regression test, and `cargo check --locked`. These are upstream-reported results, not tests rerun by this ledger.
 
 The maintainer [closed #2300](https://github.com/cjpais/Handy/pull/2300#issuecomment-6789279709) without a merge on 2026-11-11. No detailed reason was provided. [#2357](https://github.com/cjpais/Handy/pull/2357), [#2339](https://github.com/cjpais/Handy/pull/2339), [#2307](https://github.com/cjpais/Handy/pull/2307), and [#2308](https://github.com/cjpais/Handy/pull/2308) remain open. See [the full history](../../history/README.md) for current lifecycle status; the sections below retain dated implementation evidence.
@@ -44,7 +47,7 @@ No pull-request-triggered workflow runs were returned for the documentation PR h
 
 The Escape follow-up was submitted as #2246 on 2026-10-09. Its head 517c671 passed the upstream code quality, Playwright, and nix build check workflows; actual desktop-app and assistive-technology testing is not established by those checks.
 
-Current lifecycle status is generated in the repository README. Implementation details and review discussion stay in each pull request. Only submitted public PRs are counted in this ledger.
+Current lifecycle status is generated in the [full history](../../history/README.md). Implementation details and review discussion stay in each pull request. Only submitted public PRs are counted in this ledger.
 
 ### Translation review follow-up
 

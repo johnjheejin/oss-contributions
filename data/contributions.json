@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-11-30T00:07:08Z",
+  "lastChangedAt": "2026-11-30T02:11:24Z",
   "repositories": [
     {
       "id": "github:lidge-jun/opencodex",
@@ -76,6 +76,34 @@
     }
   ],
   "contributions": [
+    {
+      "id": "github:cjpais/Handy#2591",
+      "repository": "github:cjpais/Handy",
+      "type": "fix",
+      "summary": "Localize the recording overlay cancel button's accessible name using the existing translated cancel label.",
+      "pullRequest": {
+        "number": 2591,
+        "url": "https://github.com/cjpais/Handy/pull/2591",
+        "title": "fix: localize the recording overlay cancel button label",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "main",
+        "createdAt": "2026-11-30T02:05:14Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-11-30T02:11:24Z"
+      },
+      "validation": {
+        "status": "passed",
+        "checks": [
+          "GitHub Actions Playwright passed on head b50bdafd9893358d6c9d538b5fb161c64ef88fa4: https://github.com/cjpais/Handy/actions/runs/46338691402/job/141584932958",
+          "GitHub Actions code quality passed on the same head: https://github.com/cjpais/Handy/actions/runs/46338691363/job/141584932693",
+          "GitHub Actions Nix quick checks passed on the same head; the full application build step was skipped: https://github.com/cjpais/Handy/actions/runs/46338691347/job/141584932916",
+          "The published PR reports English and Korean accessible names across four states in isolated Chromium, one mocked cancellation call per click, 29 existing translations, and four pixel-identical comparison pairs. Installed-app and native screen-reader behavior were not tested: https://github.com/cjpais/Handy/pull/2591"
+        ]
+      }
+    },
     {
       "id": "github:AlkaidLab/foundation-sunshine#1275",
       "repository": "github:AlkaidLab/foundation-sunshine",
