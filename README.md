@@ -18,6 +18,6 @@ A public ledger of upstream contributions, validation evidence, and their curren
 | [OpenCodex](projects/lidge-jun/opencodex.md) | English and Korean custom gateway verification guide | [Merged #8412](https://github.com/lidge-jun/opencodex/pull/8412) · [Co-authored commit](https://github.com/lidge-jun/opencodex/commit/d079eccaf283c411880fd425f74a9671d66eab1f) |
 | [Foundation Sunshine](projects/AlkaidLab/foundation-sunshine.md) | More readable app-scan results on narrow screens and Korean localization for app controls and AppEditor confirmations | [Web UI #1275](https://github.com/AlkaidLab/foundation-sunshine/pull/1275) · [Korean controls #1276](https://github.com/AlkaidLab/foundation-sunshine/pull/1276) · [AppEditor #1543](https://github.com/AlkaidLab/foundation-sunshine/pull/1543) |
 
-**PRs merged directly: 30.** [Full contribution history](history/README.md) includes projects, open work, and closed PRs.
+**PRs merged directly: 31.** [Full contribution history](history/README.md) includes projects, open work, and closed PRs.
 
 <!-- This file is rendered from data/contributions.json. -->

@@ -2,11 +2,11 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **47** across **8** projects. Registry last changed: 2026-12-03T09:25:08Z.
+Tracked authored PRs: **47** across **8** projects. Registry last changed: 2026-12-03T09:28:27.182Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
-## Merged directly (30)
+## Merged directly (31)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
@@ -26,6 +26,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2290 fix: preserve dictation when post-processing returns blank text](https://github.com/cjpais/Handy/pull/2290) | fix | ✅ 2 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2309 fix: release late audio sources after leaving history](https://github.com/cjpais/Handy/pull/2309) | fix | ✅ 3 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2318 fix: bump hf-hub so downloads survive proxies that strip Range](https://github.com/cjpais/Handy/pull/2318) | fix | ✅ 3 checks |
+| [cjpais/Handy](https://github.com/cjpais/Handy) | [#2591 fix: localize the recording overlay cancel button label](https://github.com/cjpais/Handy/pull/2591) | fix | ✅ 4 checks |
 | [companyjupiter/quarkify](https://github.com/companyjupiter/quarkify) | [#29 fix: escape project name in generated HTML](https://github.com/companyjupiter/quarkify/pull/29) | security | ✅ 4 checks |
 | [companyjupiter/quarkify](https://github.com/companyjupiter/quarkify) | [#30 test: limit npm test to test files](https://github.com/companyjupiter/quarkify/pull/30) | test | ✅ 4 checks |
 | [companyjupiter/quarkify](https://github.com/companyjupiter/quarkify) | [#31 chore: remove unused Puppeteer dependency](https://github.com/companyjupiter/quarkify/pull/31) | maintenance | ✅ 5 checks |
@@ -47,7 +48,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 |---|---|---|---|---|
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#8220 docs(providers): add custom gateway verification checklist](https://github.com/lidge-jun/opencodex/pull/8220) | docs | partial · 3 checks | [Merged #8412](https://github.com/lidge-jun/opencodex/pull/8412) · [Commit](https://github.com/lidge-jun/opencodex/commit/d079eccaf283c411880fd425f74a9671d66eab1f) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/8220#issuecomment-6729481235) · [Project notes](../projects/lidge-jun/opencodex.md) |
 
-## Open for review (12)
+## Open for review (11)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
@@ -55,7 +56,6 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2308 fix: ignore stale post-processing model lists](https://github.com/cjpais/Handy/pull/2308) | fix | ✅ 3 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2339 fix: avoid timing races in HTTP cancellation tests](https://github.com/cjpais/Handy/pull/2339) | test | ✅ 3 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2357 fix: keep retried model downloads cancellable](https://github.com/cjpais/Handy/pull/2357) | fix | ✅ 3 checks |
-| [cjpais/Handy](https://github.com/cjpais/Handy) | [#2591 fix: localize the recording overlay cancel button label](https://github.com/cjpais/Handy/pull/2591) | fix | ✅ 4 checks |
 | [cjpais/hf-hub](https://github.com/cjpais/hf-hub) | [#3 fix(tokio): cancel sequential fallback while waiting for headers](https://github.com/cjpais/hf-hub/pull/3) | fix | partial · 3 checks |
 | [companyjupiter/quarkify](https://github.com/companyjupiter/quarkify) | [#46 fix: restore package entrypoint metadata on main](https://github.com/companyjupiter/quarkify/pull/46) | fix | ✅ 6 checks |
 | [companyjupiter/quarkify](https://github.com/companyjupiter/quarkify) | [#47 test: keep plugin versions aligned with package](https://github.com/companyjupiter/quarkify/pull/47) | test | ✅ 6 checks |
