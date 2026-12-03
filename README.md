@@ -16,8 +16,8 @@ A public ledger of upstream contributions, validation evidence, and their curren
 | [Codex-lb](projects/Soju06/codex-lb.md) | Windows SQLite backup and recovery safety, and public Responses stream compatibility | [README credit](https://github.com/Soju06/codex-lb#contributors-) · [SQLite fix in v1.23.0](https://github.com/Soju06/codex-lb/releases/tag/v1.23.0) · [Stream fix in v1.25.0-beta.6](https://github.com/Soju06/codex-lb/releases/tag/v1.25.0-beta.6) |
 | [Quarkify](projects/companyjupiter/quarkify.md) | HTML project-name escaping, scoped test discovery, and unused Puppeteer removal | [HTML escaping #29](https://github.com/companyjupiter/quarkify/pull/29) · [Test scope #30](https://github.com/companyjupiter/quarkify/pull/30) · [Dependency cleanup #31](https://github.com/companyjupiter/quarkify/pull/31) |
 | [OpenCodex](projects/lidge-jun/opencodex.md) | English and Korean custom gateway verification guide | [Merged #8412](https://github.com/lidge-jun/opencodex/pull/8412) · [Co-authored commit](https://github.com/lidge-jun/opencodex/commit/d079eccaf283c411880fd425f74a9671d66eab1f) |
-| [Foundation Sunshine](projects/AlkaidLab/foundation-sunshine.md) | More readable app-scan results on narrow screens and 13 missing Korean app controls | [Web UI #1275](https://github.com/AlkaidLab/foundation-sunshine/pull/1275) · [Korean localization #1276](https://github.com/AlkaidLab/foundation-sunshine/pull/1276) |
+| [Foundation Sunshine](projects/AlkaidLab/foundation-sunshine.md) | More readable app-scan results on narrow screens and Korean localization for app controls and AppEditor confirmations | [Web UI #1275](https://github.com/AlkaidLab/foundation-sunshine/pull/1275) · [Korean controls #1276](https://github.com/AlkaidLab/foundation-sunshine/pull/1276) · [AppEditor #1543](https://github.com/AlkaidLab/foundation-sunshine/pull/1543) |
 
-**PRs merged directly: 29.** [Full contribution history](history/README.md) includes projects, open work, and closed PRs.
+**PRs merged directly: 30.** [Full contribution history](history/README.md) includes projects, open work, and closed PRs.
 
 <!-- This file is rendered from data/contributions.json. -->

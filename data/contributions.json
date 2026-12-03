@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-11-30T02:11:24Z",
+  "lastChangedAt": "2026-12-03T09:25:08Z",
   "repositories": [
     {
       "id": "github:lidge-jun/opencodex",
@@ -76,6 +76,33 @@
     }
   ],
   "contributions": [
+    {
+      "id": "github:AlkaidLab/foundation-sunshine#1543",
+      "repository": "github:AlkaidLab/foundation-sunshine",
+      "type": "fix",
+      "summary": "Translate nine AppEditor strings for opening advanced options and discarding unsaved edits into Korean.",
+      "pullRequest": {
+        "number": 1543,
+        "url": "https://github.com/AlkaidLab/foundation-sunshine/pull/1543",
+        "title": "fix(i18n): translate AppEditor confirmations into Korean",
+        "author": "johnjheejin",
+        "state": "merged",
+        "draft": false,
+        "base": "master",
+        "createdAt": "2026-11-30T02:22:44Z",
+        "mergedAt": "2026-11-30T04:46:23Z",
+        "closedAt": "2026-11-30T04:46:23Z",
+        "lastChangedAt": "2026-12-03T09:25:08Z"
+      },
+      "validation": {
+        "status": "passed",
+        "checks": [
+          "Upstream Web UI shards 1–4 and CI gate passed on head 1e4f9c3c57f32b86dff79aaf909d84f9b8e54229; Windows and release jobs were skipped: https://github.com/AlkaidLab/foundation-sunshine/actions/runs/46340504970",
+          "The PR reports that exactly nine Korean values changed and that text fit, buttons, focus return, and keep/discard behavior were checked at 390px and 1440px with the actual AppEditor and pinned shared UI in an isolated preview. The installed host, streaming, and full build were not tested: https://github.com/AlkaidLab/foundation-sunshine/pull/1543",
+          "The December 2 stable release tag contains merge commit ee37521844da7980c13847842c6312db1c0fec70 and all nine translated values: https://github.com/AlkaidLab/foundation-sunshine/releases/tag/v2026.1202.61647.%E6%9D%82%E9%B1%BC"
+        ]
+      }
+    },
     {
       "id": "github:cjpais/Handy#2591",
       "repository": "github:cjpais/Handy",
@@ -317,7 +344,7 @@
       "validation": {
         "status": "passed",
         "checks": [
-          "GitHub Actions Windows build: success on head fbaa9b7 (run 37982837716)"
+          "GitHub Actions Windows build-and-test passed on head ace468b85cd9e14928ef5d5aeb62a45224edae8a after the conflict was resolved: https://github.com/dennykim123/claude-codex-battery/actions/runs/46329702542/job/141556436511"
         ]
       }
     },
@@ -371,7 +398,7 @@
           "GitHub Actions Simplicity budgets: success on head 1b55e5b (run 38045484841)",
           "GitHub Actions Docs: success on head 1b55e5b (run 38045484794)",
           "GitHub Actions CI: success on head 1b55e5b (run 38045484809); Docker Trivy high-severity gate and CI Required passed. Frontend and Helm jobs were skipped by change detection.",
-          "Includes urllib3 >=2.8.0 and the 2.8.0 lock update alongside the documentation change; existing dependency PRs #2588 and #2573 remain open."
+          "Includes urllib3 >=2.8.0 and the 2.8.0 lock update alongside the documentation change. The merged PR is not in the latest stable or beta release tags checked on December 3, 2026: https://github.com/Soju06/codex-lb/releases"
         ]
       }
     },
@@ -1177,7 +1204,7 @@
         "checks": [
           "Windows app compilation with the .NET Framework C# compiler",
           "Full ParserTests suite including dashboard scenarios",
-          "GitHub Actions Windows build (success)",
+          "GitHub Actions Windows build-and-test passed on head 0fee51951efa90ba69a586d44f4ee0f5c71e1e39 after the conflict was resolved: https://github.com/dennykim123/claude-codex-battery/actions/runs/46329767461/job/141556647884",
           "git diff --check"
         ]
       }

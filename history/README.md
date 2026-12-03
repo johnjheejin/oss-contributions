@@ -2,16 +2,17 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **46** across **8** projects. Registry last changed: 2026-11-30T02:11:24Z.
+Tracked authored PRs: **47** across **8** projects. Registry last changed: 2026-12-03T09:25:08Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
-## Merged directly (29)
+## Merged directly (30)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
 | [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1275 fix(webui): keep scan result actions below content on narrow screens](https://github.com/AlkaidLab/foundation-sunshine/pull/1275) | fix | ✅ 2 checks |
 | [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1276 fix(i18n): add missing Korean application controls](https://github.com/AlkaidLab/foundation-sunshine/pull/1276) | fix | ✅ 2 checks |
+| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1543 fix(i18n): translate AppEditor confirmations into Korean](https://github.com/AlkaidLab/foundation-sunshine/pull/1543) | fix | ✅ 3 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2235 docs: keep translation contribution guidance aligned with supported locales](https://github.com/cjpais/Handy/pull/2235) | docs | partial · 1 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2238 fix: expose setting names to screen readers](https://github.com/cjpais/Handy/pull/2238) | fix | ✅ 3 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2246 fix: let Escape dismiss dropdown menus](https://github.com/cjpais/Handy/pull/2246) | fix | ✅ 3 checks |
@@ -96,7 +97,7 @@ None.
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [johnjheejin/codex-lb](https://github.com/johnjheejin/codex-lb) | [3](../projects/Soju06/codex-lb.md) |
 | [L1M80/porta](https://github.com/L1M80/porta) | [johnjheejin/porta](https://github.com/johnjheejin/porta) | [9](../projects/L1M80/porta.md) |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [johnjheejin/claude-codex-battery](https://github.com/johnjheejin/claude-codex-battery) | [4](../projects/dennykim123/claude-codex-battery.md) |
-| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine) | [2](../projects/AlkaidLab/foundation-sunshine.md) |
+| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine) | [3](../projects/AlkaidLab/foundation-sunshine.md) |
 
 ## Linking model
 

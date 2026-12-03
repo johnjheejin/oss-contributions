@@ -169,7 +169,7 @@ test('rejects a landing reference to the original PR or an invalid commit and co
   );
 });
 
-test('showcases Foundation Sunshine after both changes land and lists the registered project in history', () => {
+test('showcases Foundation Sunshine after the initial changes land and adds AppEditor only after merge', () => {
   const registry = fixture();
   const upstream = 'AlkaidLab/foundation-sunshine';
   const id = `github:${upstream}`;
@@ -181,7 +181,7 @@ test('showcases Foundation Sunshine after both changes land and lists the regist
     forkUrl: 'https://github.com/contributor/foundation-sunshine',
     visibility: 'public',
   });
-  for (const number of [1275, 1276]) {
+  for (const number of [1275, 1276, 1543]) {
     const record = structuredClone(registry.contributions[0]);
     Object.assign(record, { id: `${id}#${number}`, repository: id });
     Object.assign(record.pullRequest, { number, url: `${upstreamUrl}/pull/${number}`, draft: false });
@@ -197,8 +197,15 @@ test('showcases Foundation Sunshine after both changes land and lists the regist
   assert.ok(readme.includes(`[Foundation Sunshine](${projectPage})`));
   assert.ok(readme.includes(`${upstreamUrl}/pull/1275`));
   assert.ok(readme.includes(`${upstreamUrl}/pull/1276`));
+  assert.ok(!readme.includes(`${upstreamUrl}/pull/1543`));
   assert.ok(history.includes(`[Foundation Sunshine](../${projectPage})`));
   assert.match(history, /## Merged directly \(2\)/u);
+  assert.ok(history.includes(`${upstreamUrl}/pull/1543`));
+
+  land(registry.contributions[3]);
+  const landed = renderLedgerPages(registry);
+  assert.ok(landed['README.md'].includes(`[AppEditor #1543](${upstreamUrl}/pull/1543)`));
+  assert.match(landed['history/README.md'], /## Merged directly \(3\)/u);
 });
 
 test('describes registered hf-hub work as a Handy dependency without showcasing an unmerged PR', () => {

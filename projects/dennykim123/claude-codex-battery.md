@@ -15,14 +15,14 @@ Battery displays remaining Claude Code and Codex usage limits as battery icons i
 | `github:dennykim123/claude-codex-battery#8` | [#8](https://github.com/dennykim123/claude-codex-battery/pull/8) | Preserve connected provider status when usage rows are hidden |
 | `github:dennykim123/claude-codex-battery#10` | [#10](https://github.com/dennykim123/claude-codex-battery/pull/10) | Add six built-in mascots and a tray-scale character picker |
 
-Detailed implementation history and current lifecycle status stay in each pull request and the generated repository README.
+Detailed implementation history and current lifecycle status stay in each pull request and the [contribution history](../../history/README.md).
 
-Status checked 2026-10-10: #15 is open and mergeable; Windows CI passed on head fbaa9b7. This is a Windows fallback fix, not macOS issue #11 or OAuth refresh. Missing/invalid reset values retain existing behavior; installed-app and live API verification are not established here.
+Checked December 3, 2026: #8, #10, and #15 are open without merge conflicts. Windows build-and-test passed on the November 30 conflict-resolution heads for [#8 (`0fee519`)](https://github.com/dennykim123/claude-codex-battery/actions/runs/46329767461/job/141556647884) and [#15 (`ace468b`)](https://github.com/dennykim123/claude-codex-battery/actions/runs/46329702542/job/141556436511), and on the existing [#10 (`a5c07f8`) head](https://github.com/dennykim123/claude-codex-battery/actions/runs/33270854586/job/99148947375). These are PR checks, not installed-app or live API validation.
 
-Status checked 2026-10-06 09:42 UTC: [#8](https://github.com/dennykim123/claude-codex-battery/pull/8) and [#10](https://github.com/dennykim123/claude-codex-battery/pull/10) remain open and mergeable. Both head commits have successful upstream [Windows build runs](https://github.com/dennykim123/claude-codex-battery/actions); neither PR has a submitted review or inline review thread. The contributor's 2026-09-21 validation follow-ups remain the latest comments, with no revision requested.
+#15 changes the Windows fallback only, not macOS issue #11 or OAuth refresh. Missing or invalid reset values retain their existing behavior.
 
 ## Upstream references
 
 The [upstream README](https://github.com/dennykim123/claude-codex-battery#readme) credits `@johnjheejin` under Windows contributors for "production port and stabilization" (#5), alongside the initial Windows prototype contributor.
 
-Reference checked on 2026-09-06.
+Reference checked on 2026-12-03.

@@ -258,14 +258,17 @@ export function renderReadme(registry) {
     );
   }
   const foundation = registry.repositories.find((item) => item.id === 'github:AlkaidLab/foundation-sunshine');
-  const foundationMerged = [1275, 1276].map((number) => registry.contributions.find(
+  const mergedFoundationPr = (number) => registry.contributions.find(
     (item) => item.repository === foundation?.id && item.pullRequest.number === number && item.pullRequest.state === 'merged',
-  ));
-  if (foundation && foundationMerged.every(Boolean)) {
-    const [layout, translation] = foundationMerged.map((item) => item.pullRequest);
-    lines.push(
-      `| [Foundation Sunshine](${foundation.projectPage}) | More readable app-scan results on narrow screens and 13 missing Korean app controls | [Web UI #1275](${layout.url}) · [Korean localization #1276](${translation.url}) |`,
-    );
+  )?.pullRequest;
+  const [layout, translation, appEditor] = [1275, 1276, 1543].map(mergedFoundationPr);
+  if (foundation && layout && translation) {
+    const summary = appEditor
+      ? 'More readable app-scan results on narrow screens and Korean localization for app controls and AppEditor confirmations'
+      : 'More readable app-scan results on narrow screens and 13 missing Korean app controls';
+    const references = [`[Web UI #1275](${layout.url})`, `[Korean controls #1276](${translation.url})`];
+    if (appEditor) references.push(`[AppEditor #1543](${appEditor.url})`);
+    lines.push(`| [Foundation Sunshine](${foundation.projectPage}) | ${summary} | ${references.join(' · ')} |`);
   }
   const mergedCount = registry.contributions.filter((item) => item.pullRequest.state === 'merged').length;
   lines.push(
