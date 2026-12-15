@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-03T09:28:27.182Z",
+  "lastChangedAt": "2026-12-15T13:41:00.000Z",
   "repositories": [
     {
       "id": "github:lidge-jun/opencodex",
@@ -73,9 +73,45 @@
       "forkUrl": "https://github.com/johnjheejin/foundation-sunshine",
       "projectPage": "projects/AlkaidLab/foundation-sunshine.md",
       "visibility": "public"
+    },
+    {
+      "id": "github:AprilNEA/OpenLogi",
+      "upstream": "AprilNEA/OpenLogi",
+      "upstreamUrl": "https://github.com/AprilNEA/OpenLogi",
+      "fork": "johnjheejin/OpenLogi",
+      "forkUrl": "https://github.com/johnjheejin/OpenLogi",
+      "projectPage": "projects/AprilNEA/OpenLogi.md",
+      "visibility": "public"
     }
   ],
   "contributions": [
+    {
+      "id": "github:AprilNEA/OpenLogi#2838",
+      "repository": "github:AprilNEA/OpenLogi",
+      "type": "fix",
+      "summary": "Recover HID inventory polling after a watcher panic without closing the event stream, and drain stale HID handles before reopening devices.",
+      "pullRequest": {
+        "number": 2838,
+        "url": "https://github.com/AprilNEA/OpenLogi/pull/2838",
+        "title": "fix(agent): recover inventory after a watcher panic",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "master",
+        "createdAt": "2026-12-15T03:19:21Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-15T13:02:03Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The PR author reports that, on Windows with a physical MX Vertical, an injected watcher panic closed the original event stream with no fresh snapshot in 14.1 seconds; the patched agent published a fresh snapshot within 5.0 seconds without restarting the GUI or agent. An ordinary USB replug did not trigger the panic: https://github.com/AprilNEA/OpenLogi/pull/2838#testing",
+          "The PR author reports that the focused replay failed on the original code and passed on the patch, and that 241 device and 27 agent inventory tests passed on Windows. The wider run passed 3,111 tests after excluding 14 Flow loopback timeouts also reproduced on the unmodified base: https://github.com/AprilNEA/OpenLogi/pull/2838#testing",
+          "At the 2026-12-15 UTC check, the published head 367c1dc802ef8643f5dfe1cbe326d0fe3dc2623a had no GitHub check runs or commit statuses. The upstream CI and four Build workflow runs were marked action_required with no jobs, so there was no hosted pass or failure: https://github.com/AprilNEA/OpenLogi/actions/runs/49454034300 and https://github.com/AprilNEA/OpenLogi/actions/runs/49546168199"
+        ]
+      }
+    },
     {
       "id": "github:AlkaidLab/foundation-sunshine#1543",
       "repository": "github:AlkaidLab/foundation-sunshine",
