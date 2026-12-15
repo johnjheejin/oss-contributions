@@ -231,6 +231,32 @@ test('describes registered hf-hub work as a Handy dependency without showcasing 
   assert.doesNotMatch(pages['README.md'], /hf-hub\.md|hf-hub\/pull\/7/u);
 });
 
+test('describes OpenLogi in history and keeps its draft out of selected work', () => {
+  const registry = fixture();
+  const upstream = 'AprilNEA/OpenLogi';
+  const id = `github:${upstream}`;
+  const upstreamUrl = `https://github.com/${upstream}`;
+  const projectPage = `projects/${upstream}.md`;
+  const pullUrl = `${upstreamUrl}/pull/2838`;
+  const contribution = structuredClone(registry.contributions[0]);
+  Object.assign(contribution, { id: `${id}#2838`, repository: id });
+  Object.assign(contribution.pullRequest, { number: 2838, url: pullUrl });
+  registry.contributions.push(contribution);
+  registry.repositories.push({
+    id, upstream, upstreamUrl, projectPage,
+    fork: 'contributor/OpenLogi',
+    forkUrl: 'https://github.com/contributor/OpenLogi',
+    visibility: 'public',
+  });
+
+  const { 'README.md': readme, 'history/README.md': history } = renderLedgerPages(registry);
+  const draft = history.split('## Draft (2)\n')[1]?.split('\n## ')[0];
+  assert.ok(draft?.includes(pullUrl));
+  assert.equal(history.split(pullUrl).length - 1, 1);
+  assert.ok(history.includes(`[OpenLogi](../${projectPage}): A local-first Rust alternative to Logitech Options+`));
+  assert.doesNotMatch(readme, /OpenLogi/u);
+});
+
 test('finds authored external pull requests that are missing from the registry', () => {
   const registry = fixture();
   const missing = findUntrackedExternalPullRequests(

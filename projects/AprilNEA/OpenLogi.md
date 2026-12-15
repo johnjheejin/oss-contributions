@@ -1,0 +1,20 @@
+# AprilNEA/OpenLogi
+
+OpenLogi is a local-first Rust alternative to Logitech Options+. It uses HID++ to remap buttons and configure DPI and SmartShift without an account or telemetry.
+
+- Upstream: [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi)
+- Contribution fork: [johnjheejin/OpenLogi](https://github.com/johnjheejin/OpenLogi)
+- Current PR status: [Contribution history](../../history/README.md)
+
+## Tracked contribution
+
+| Stable ID | Pull request | Status |
+|---|---|---|
+| `github:AprilNEA/OpenLogi#2838` | [Recover inventory after a watcher panic](https://github.com/AprilNEA/OpenLogi/pull/2838) | Open draft |
+
+Opened on 2026-12-15 from `codex/recover-inventory-watcher` into `master`. The draft keeps the inventory event stream open by retrying with a fresh hotplug subscription after a polling panic. It withdraws affected channels and drains old HID handles before reopening the devices. The change has not landed or shipped.
+
+## Validation boundary
+
+- **Author-reported Windows testing:** The [public PR's Testing section](https://github.com/AprilNEA/OpenLogi/pull/2838#testing) describes a controlled comparison using a physical MX Vertical and a Unifying receiver. After an injected polling panic, the original event stream closed with no fresh snapshot in 14.1 seconds; the patched agent published a fresh snapshot within 5.0 seconds without restarting the GUI or agent. An ordinary USB replug did not trigger the panic. The author also reports that the focused replay failed on the original code and passed on the patch, and that 241 device and 27 agent inventory tests passed. The wider run passed 3,111 tests after excluding 14 Flow loopback timeouts also reproduced on the unmodified base.
+- **GitHub Actions:** At the 2026-12-15 UTC check, the [draft head](https://github.com/AprilNEA/OpenLogi/pull/2838/commits/367c1dc802ef8643f5dfe1cbe326d0fe3dc2623a) had no [check runs or commit statuses](https://github.com/AprilNEA/OpenLogi/pull/2838/checks). The [CI run](https://github.com/AprilNEA/OpenLogi/actions/runs/49454034300) and four Build runs ([initial](https://github.com/AprilNEA/OpenLogi/actions/runs/49454034336), [later](https://github.com/AprilNEA/OpenLogi/actions/runs/49546165688), [later](https://github.com/AprilNEA/OpenLogi/actions/runs/49546165672), [latest](https://github.com/AprilNEA/OpenLogi/actions/runs/49546168199)) showed `action_required` with no jobs. There was no hosted pass or failure.
