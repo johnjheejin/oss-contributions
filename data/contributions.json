@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-15T21:44:03.452Z",
+  "lastChangedAt": "2026-12-17T13:24:44Z",
   "repositories": [
     {
       "id": "github:lidge-jun/opencodex",
@@ -82,9 +82,94 @@
       "forkUrl": "https://github.com/johnjheejin/OpenLogi",
       "projectPage": "projects/AprilNEA/OpenLogi.md",
       "visibility": "public"
+    },
+    {
+      "id": "github:VScommonBot/vs-ir-eval",
+      "upstream": "VScommonBot/vs-ir-eval",
+      "upstreamUrl": "https://github.com/VScommonBot/vs-ir-eval",
+      "fork": "johnjheejin/vs-ir-eval",
+      "forkUrl": "https://github.com/johnjheejin/vs-ir-eval",
+      "projectPage": "projects/VScommonBot/vs-ir-eval.md",
+      "visibility": "public"
     }
   ],
   "contributions": [
+    {
+      "id": "github:VScommonBot/vs-ir-eval#4",
+      "repository": "github:VScommonBot/vs-ir-eval",
+      "type": "docs",
+      "summary": "Align data-transfer disclosures with the authenticated VentureSquare gateway and clarify that Do Gap cross-checks evidence rather than adding a score.",
+      "pullRequest": {
+        "number": 4,
+        "url": "https://github.com/VScommonBot/vs-ir-eval/pull/4",
+        "title": "문서·프롬프트 템플릿의 데이터 전송 안내와 Do Gap 섹션 정리",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "master",
+        "createdAt": "2026-12-16T07:24:32Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-17T13:24:44Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The PR author reports 24 passing tests from python3 -m unittest discover -s tests: https://github.com/VScommonBot/vs-ir-eval/pull/4"
+        ]
+      }
+    },
+    {
+      "id": "github:VScommonBot/vs-ir-eval#5",
+      "repository": "github:VScommonBot/vs-ir-eval",
+      "type": "fix",
+      "summary": "Use the repository-root prompts in the demo web app and align the consent notice with the authenticated VentureSquare gateway.",
+      "pullRequest": {
+        "number": 5,
+        "url": "https://github.com/VScommonBot/vs-ir-eval/pull/5",
+        "title": "fix(web-app): 루트 프롬프트를 직접 읽고 동의 문구를 게이트웨이 기준으로 정리",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "master",
+        "createdAt": "2026-12-16T07:24:46Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-17T13:24:44Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The PR author reports that a local PHP server with a stub bridge received both root prompts and used the built-in fallback with an error log when the prompt files were absent: https://github.com/VScommonBot/vs-ir-eval/pull/5",
+          "The PR author reports that php -l and all 24 Python unit tests passed: https://github.com/VScommonBot/vs-ir-eval/pull/5"
+        ]
+      }
+    },
+    {
+      "id": "github:VScommonBot/vs-ir-eval#6",
+      "repository": "github:VScommonBot/vs-ir-eval",
+      "type": "feature",
+      "summary": "Add a pre-report calculator step to the evaluation skill and prompts, with guidance for missing evidence and unverified results.",
+      "pullRequest": {
+        "number": 6,
+        "url": "https://github.com/VScommonBot/vs-ir-eval/pull/6",
+        "title": "평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "master",
+        "createdAt": "2026-12-16T07:24:47Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-17T13:24:44Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The PR author reports 24 passing tests from python3 -m unittest discover -s tests: https://github.com/VScommonBot/vs-ir-eval/pull/6"
+        ]
+      }
+    },
     {
       "id": "github:AprilNEA/OpenLogi#2838",
       "repository": "github:AprilNEA/OpenLogi",

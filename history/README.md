@@ -2,7 +2,7 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **48** across **9** projects. Registry last changed: 2026-12-15T21:44:03.452Z.
+Tracked authored PRs: **51** across **10** projects. Registry last changed: 2026-12-17T13:24:44Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
@@ -48,7 +48,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 |---|---|---|---|---|
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#8220 docs(providers): add custom gateway verification checklist](https://github.com/lidge-jun/opencodex/pull/8220) | docs | partial · 3 checks | [Merged #8412](https://github.com/lidge-jun/opencodex/pull/8412) · [Commit](https://github.com/lidge-jun/opencodex/commit/d079eccaf283c411880fd425f74a9671d66eab1f) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/8220#issuecomment-6729481235) · [Project notes](../projects/lidge-jun/opencodex.md) |
 
-## Open for review (12)
+## Open for review (15)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
@@ -64,6 +64,9 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#8 fix(windows): preserve provider status when rows are hidden](https://github.com/dennykim123/claude-codex-battery/pull/8) | fix | ✅ 4 checks |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#10 feat(windows): add built-in mascot picker](https://github.com/dennykim123/claude-codex-battery/pull/10) | feature | ✅ 7 checks |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#15 fix(windows): skip expired Codex fallback windows](https://github.com/dennykim123/claude-codex-battery/pull/15) | fix | ✅ 1 checks |
+| [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#4 문서·프롬프트 템플릿의 데이터 전송 안내와 Do Gap 섹션 정리](https://github.com/VScommonBot/vs-ir-eval/pull/4) | docs | partial · 1 checks |
+| [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 직접 읽고 동의 문구를 게이트웨이 기준으로 정리](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
+| [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#6 평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가](https://github.com/VScommonBot/vs-ir-eval/pull/6) | feature | partial · 1 checks |
 
 ## Draft (0)
 
@@ -101,6 +104,7 @@ None.
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [johnjheejin/claude-codex-battery](https://github.com/johnjheejin/claude-codex-battery) | [4](../projects/dennykim123/claude-codex-battery.md) |
 | [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine) | [3](../projects/AlkaidLab/foundation-sunshine.md) |
 | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) | [johnjheejin/OpenLogi](https://github.com/johnjheejin/OpenLogi) | [1](../projects/AprilNEA/OpenLogi.md) |
+| [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [johnjheejin/vs-ir-eval](https://github.com/johnjheejin/vs-ir-eval) | [3](../projects/VScommonBot/vs-ir-eval.md) |
 
 ## Linking model
 
