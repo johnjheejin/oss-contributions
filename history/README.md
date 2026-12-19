@@ -2,7 +2,7 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **56** across **12** projects. Registry last changed: 2026-12-19T12:17:24.000Z.
+Tracked authored PRs: **57** across **13** projects. Registry last changed: 2026-12-19T17:17:03.000Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
@@ -71,9 +71,11 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 우선 읽고 두 전송 경로에 맞춰 동의 문구 수정](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#6 평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가](https://github.com/VScommonBot/vs-ir-eval/pull/6) | feature | partial · 1 checks |
 
-## Draft (0)
+## Draft (1)
 
-None.
+| Upstream | Original pull request | Type | Validation |
+|---|---|---|---|
+| [SysAdminDoc/HushThreads](https://github.com/SysAdminDoc/HushThreads) | [#47 Add an opt-in guard for analytics batch alarms](https://github.com/SysAdminDoc/HushThreads/pull/47) | feature | partial · 2 checks |
 
 ## Other closed PRs (6)
 
@@ -102,6 +104,7 @@ None.
 
 | Upstream | Contribution fork | Records |
 |---|---|---|
+| [SysAdminDoc/HushThreads](https://github.com/SysAdminDoc/HushThreads) | [johnjheejin/HushThreads](https://github.com/johnjheejin/HushThreads) | [1](../projects/SysAdminDoc/HushThreads.md) |
 | [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [johnjheejin/moonlight-vplus](https://github.com/johnjheejin/moonlight-vplus) | [1](../projects/qiin2333/moonlight-vplus.md) |
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [johnjheejin/opencodex](https://github.com/johnjheejin/opencodex) | [2](../projects/lidge-jun/opencodex.md) |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [johnjheejin/Handy](https://github.com/johnjheejin/Handy) | [19](../projects/cjpais/Handy.md) |

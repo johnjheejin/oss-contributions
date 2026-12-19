@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-19T12:17:24.000Z",
+  "lastChangedAt": "2026-12-19T17:17:03.000Z",
   "repositories": [
+    {
+      "id": "github:SysAdminDoc/HushThreads",
+      "upstream": "SysAdminDoc/HushThreads",
+      "upstreamUrl": "https://github.com/SysAdminDoc/HushThreads",
+      "fork": "johnjheejin/HushThreads",
+      "forkUrl": "https://github.com/johnjheejin/HushThreads",
+      "projectPage": "projects/SysAdminDoc/HushThreads.md",
+      "visibility": "public"
+    },
     {
       "id": "github:qiin2333/moonlight-vplus",
       "upstream": "qiin2333/moonlight-vplus",
@@ -112,6 +121,32 @@
     }
   ],
   "contributions": [
+    {
+      "id": "github:SysAdminDoc/HushThreads#47",
+      "repository": "github:SysAdminDoc/HushThreads",
+      "type": "feature",
+      "summary": "Propose an optional control for analytics batch alarms, off by default. Device behavior and battery impact remain unverified.",
+      "pullRequest": {
+        "number": 47,
+        "url": "https://github.com/SysAdminDoc/HushThreads/pull/47",
+        "title": "Add an opt-in guard for analytics batch alarms",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "main",
+        "createdAt": "2026-12-19T15:43:58Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-19T17:17:03.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The draft reports local Gradle checks on d4c7c36. The stock 459 fixture was skipped; notification delivery and power usage were not measured: https://github.com/SysAdminDoc/HushThreads/pull/47",
+          "The upstream CI run on d4c7c36 required approval on December 19: https://github.com/SysAdminDoc/HushThreads/actions/runs/50507385050"
+        ]
+      }
+    },
     {
       "id": "github:qiin2333/moonlight-vplus#1071",
       "repository": "github:qiin2333/moonlight-vplus",
