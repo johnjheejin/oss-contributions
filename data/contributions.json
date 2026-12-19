@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-19T07:43:05.159Z",
+  "lastChangedAt": "2026-12-19T08:57:32.625Z",
   "repositories": [
     {
       "id": "github:lidge-jun/opencodex",
@@ -167,12 +167,12 @@
         "title": "fix(cli): accept inline empty reasoning efforts for local model add",
         "author": "johnjheejin",
         "state": "open",
-        "draft": true,
+        "draft": false,
         "base": "dev",
         "createdAt": "2026-12-19T07:28:19Z",
         "mergedAt": null,
         "closedAt": null,
-        "lastChangedAt": "2026-12-19T07:32:21.000Z"
+        "lastChangedAt": "2026-12-19T08:57:32.625Z"
       },
       "validation": {
         "status": "partial",
