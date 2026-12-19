@@ -6,7 +6,11 @@ OpenCodex is a provider proxy for using Codex and Claude Code with alternative m
 - Contribution fork: [johnjheejin/opencodex](https://github.com/johnjheejin/opencodex)
 - Public registry: [`data/contributions.json`](../../data/contributions.json)
 
-## Tracked contribution
+## Local model configuration
+
+[`github:lidge-jun/opencodex#9889`](https://github.com/lidge-jun/opencodex/pull/9889) makes local `models add --reasoning-efforts=` save an empty list, as the live path already does. Omitting the option still inherits the default. The regression checks both the JSON result and the saved configuration with a synthetic provider. See [contribution history](../../history/README.md) for current status.
+
+## Custom gateway documentation
 
 | Stable ID | Original pull request | Upstream outcome |
 |---|---|---|
@@ -14,7 +18,7 @@ OpenCodex is a provider proxy for using Codex and Claude Code with alternative m
 
 The original PR remains the authored record. The merged change adds standalone English and Korean guides and links them from the provider docs. The maintainer's carry and re-land PRs are outcome evidence, not additional authored contributions.
 
-## Landing history
+### Landing history
 
 | Date (UTC) | Event | Public evidence |
 |---|---|---|
@@ -24,7 +28,7 @@ The original PR remains the authored record. The merged change adds standalone E
 
 Checked 2026-11-12: the [English guide on dev](https://github.com/lidge-jun/opencodex/blob/dev/docs-site/src/content/docs/guides/custom-gateway.md) is present. The re-land PR cites the original exact-head CI and a subsequent independent PASS review; it explicitly says CI was not run on the re-land head. The batch revert was a review-process correction, not a stated rejection of this guide. This ledger points to #8412 as the latest landing while preserving the initial merge and revert above.
 
-## Scope and validation
+### Scope and validation
 
 The original PR targeted `dev` and was prepared against `650cbc6a340ba2aa9dd579f5229017f12475b90d`. Its final head was `5e9afec645cbfbb1c812622f372474cb728483e9`.
 
@@ -41,7 +45,7 @@ These are results for the original PR, not tests rerun by this ledger or results
 
 [Historical hygiene CI](https://github.com/lidge-jun/opencodex/actions/runs/42169060530) succeeded on the earlier draft head `6f5b6376b22290bfaabb2d9db4a3ab219091e90f`.
 
-## Follow-up boundary
+### Follow-up boundary
 
 This contribution covers documentation only. Any implementation follow-up first needs a minimal, non-identifying fixture of an observed gateway failure, an explicit protocol and expected result, and a check for overlapping upstream work. Existing setup records alone do not establish a reproduced Responses item-ID or structured-output bug.
 

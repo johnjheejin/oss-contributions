@@ -2,7 +2,7 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **52** across **11** projects. Registry last changed: 2026-12-19T06:45:49.670Z.
+Tracked authored PRs: **55** across **11** projects. Registry last changed: 2026-12-19T07:32:21.000Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
@@ -69,9 +69,13 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 우선 읽고 두 전송 경로에 맞춰 동의 문구 수정](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#6 평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가](https://github.com/VScommonBot/vs-ir-eval/pull/6) | feature | partial · 1 checks |
 
-## Draft (0)
+## Draft (3)
 
-None.
+| Upstream | Original pull request | Type | Validation |
+|---|---|---|---|
+| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1746 Show remote direct access approval in Korean](https://github.com/AlkaidLab/foundation-sunshine/pull/1746) | feature | ✅ 2 checks |
+| [L1M80/porta](https://github.com/L1M80/porta) | [#150 test(proxy): assert the hub discovery CSRF header](https://github.com/L1M80/porta/pull/150) | test | ✅ 3 checks |
+| [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#9889 fix(cli): accept inline empty reasoning efforts for local model add](https://github.com/lidge-jun/opencodex/pull/9889) | fix | partial · 3 checks |
 
 ## Other closed PRs (4)
 
@@ -97,14 +101,14 @@ None.
 
 | Upstream | Contribution fork | Records |
 |---|---|---|
-| [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [johnjheejin/opencodex](https://github.com/johnjheejin/opencodex) | [1](../projects/lidge-jun/opencodex.md) |
+| [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [johnjheejin/opencodex](https://github.com/johnjheejin/opencodex) | [2](../projects/lidge-jun/opencodex.md) |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [johnjheejin/Handy](https://github.com/johnjheejin/Handy) | [19](../projects/cjpais/Handy.md) |
 | [cjpais/hf-hub](https://github.com/cjpais/hf-hub) | [johnjheejin/hf-hub](https://github.com/johnjheejin/hf-hub) | [1](../projects/cjpais/hf-hub.md) |
 | [companyjupiter/quarkify](https://github.com/companyjupiter/quarkify) | [johnjheejin/quarkify](https://github.com/johnjheejin/quarkify) | [7](../projects/companyjupiter/quarkify.md) |
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [johnjheejin/codex-lb](https://github.com/johnjheejin/codex-lb) | [3](../projects/Soju06/codex-lb.md) |
-| [L1M80/porta](https://github.com/L1M80/porta) | [johnjheejin/porta](https://github.com/johnjheejin/porta) | [9](../projects/L1M80/porta.md) |
+| [L1M80/porta](https://github.com/L1M80/porta) | [johnjheejin/porta](https://github.com/johnjheejin/porta) | [10](../projects/L1M80/porta.md) |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [johnjheejin/claude-codex-battery](https://github.com/johnjheejin/claude-codex-battery) | [4](../projects/dennykim123/claude-codex-battery.md) |
-| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine) | [3](../projects/AlkaidLab/foundation-sunshine.md) |
+| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine) | [4](../projects/AlkaidLab/foundation-sunshine.md) |
 | [AlkaidLab/foundation-ui](https://github.com/AlkaidLab/foundation-ui) | [johnjheejin/foundation-ui](https://github.com/johnjheejin/foundation-ui) | [1](../projects/AlkaidLab/foundation-ui.md) |
 | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) | [johnjheejin/OpenLogi](https://github.com/johnjheejin/OpenLogi) | [1](../projects/AprilNEA/OpenLogi.md) |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [johnjheejin/vs-ir-eval](https://github.com/johnjheejin/vs-ir-eval) | [3](../projects/VScommonBot/vs-ir-eval.md) |

@@ -19,6 +19,7 @@ Porta is a self-hosted web interface for local Antigravity Agent Manager session
 | `github:L1M80/porta#133` | [#133](https://github.com/L1M80/porta/pull/133) | Original target selector persistence submission, superseded by #134 |
 | `github:L1M80/porta#134` | [#134](https://github.com/L1M80/porta/pull/134) | Cover target selector persistence across reload and mobile resume |
 | `github:L1M80/porta#135` | [#135](https://github.com/L1M80/porta/pull/135) | Document named Cloudflare Tunnel ingress routing to the local proxy |
+| `github:L1M80/porta#150` | [#150](https://github.com/L1M80/porta/pull/150) | Assert that the hub discovery request carries the expected CSRF header to the loopback mock |
 
 Pull request #121 and #122 share the same implementation commit. The earlier pull request was closed without merge and replaced by #122, so both lifecycle records remain in the public ledger.
 

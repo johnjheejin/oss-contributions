@@ -6,6 +6,10 @@ Foundation Sunshine is a fork of Sunshine, a self-hosted game-streaming host for
 - Contribution fork: [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine)
 - Current PR status: [Contribution history](../../history/README.md)
 
+## Remote direct access
+
+[`github:AlkaidLab/foundation-sunshine#1746`](https://github.com/AlkaidLab/foundation-sunshine/pull/1746) adds three missing Korean strings to the host's **Clients and Pairing** screen. The confirmation keeps the device name, code comparison and warning that approval may briefly interrupt active streams. The PR reports isolated translation and mock layout checks, not an actual device enrollment.
+
 ## Merged contributions
 
 | Stable ID | Change | Upstream validation |

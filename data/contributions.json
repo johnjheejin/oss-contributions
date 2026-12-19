@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-19T06:45:49.670Z",
+  "lastChangedAt": "2026-12-19T07:32:21.000Z",
   "repositories": [
     {
       "id": "github:lidge-jun/opencodex",
@@ -103,6 +103,86 @@
     }
   ],
   "contributions": [
+    {
+      "id": "github:L1M80/porta#150",
+      "repository": "github:L1M80/porta",
+      "type": "test",
+      "summary": "Verify that hub discovery sends the expected CSRF header to the loopback mock, in addition to checking the returned instance.",
+      "pullRequest": {
+        "number": 150,
+        "url": "https://github.com/L1M80/porta/pull/150",
+        "title": "test(proxy): assert the hub discovery CSRF header",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "develop",
+        "createdAt": "2026-12-19T07:30:40Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-19T07:32:21.000Z"
+      },
+      "validation": {
+        "status": "passed",
+        "checks": [
+          "The PR reports a local build, 187 proxy tests, 180 web tests and lint passing, plus a negative control at the new assertion: https://github.com/L1M80/porta/pull/150",
+          "Branch and title checks passed on head 52dd7bb6: https://github.com/L1M80/porta/actions/runs/50460141488",
+          "Windows, macOS, Ubuntu and end-to-end tests passed on the same head: https://github.com/L1M80/porta/actions/runs/50460141517"
+        ]
+      }
+    },
+    {
+      "id": "github:AlkaidLab/foundation-sunshine#1746",
+      "repository": "github:AlkaidLab/foundation-sunshine",
+      "type": "feature",
+      "summary": "Translate the remote direct access approval action, title and warning in the Korean host Web UI, preserving the device name and confirmation code.",
+      "pullRequest": {
+        "number": 1746,
+        "url": "https://github.com/AlkaidLab/foundation-sunshine/pull/1746",
+        "title": "Show remote direct access approval in Korean",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "master",
+        "createdAt": "2026-12-19T07:29:08Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-19T07:32:21.000Z"
+      },
+      "validation": {
+        "status": "passed",
+        "checks": [
+          "The PR reports isolated Vue I18n and mock layout checks at 375 and 1024 px. No real device was enrolled: https://github.com/AlkaidLab/foundation-sunshine/pull/1746",
+          "All four Web UI shards and the CI gate passed on head fd8ac86. Windows and release jobs were skipped: https://github.com/AlkaidLab/foundation-sunshine/actions/runs/50459995908"
+        ]
+      }
+    },
+    {
+      "id": "github:lidge-jun/opencodex#9889",
+      "repository": "github:lidge-jun/opencodex",
+      "type": "fix",
+      "summary": "Accept --reasoning-efforts= as an explicit empty list in local model additions, matching the live path without changing inheritance when the option is omitted.",
+      "pullRequest": {
+        "number": 9889,
+        "url": "https://github.com/lidge-jun/opencodex/pull/9889",
+        "title": "fix(cli): accept inline empty reasoning efforts for local model add",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "dev",
+        "createdAt": "2026-12-19T07:28:19Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-19T07:32:21.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The PR reports one failing regression on both dev and v2.100.29 before the fix, then 93 passing focused Bun tests on dev. The full suite, type check and live providers were not tested: https://github.com/lidge-jun/opencodex/pull/9889",
+          "PR gates passed on head 58378dd: https://github.com/lidge-jun/opencodex/actions/runs/50459926121",
+          "Cross-platform CI and Catalog async contracts required upstream approval on December 19: https://github.com/lidge-jun/opencodex/actions/runs/50459926115 and https://github.com/lidge-jun/opencodex/actions/runs/50459926150"
+        ]
+      }
+    },
     {
       "id": "github:AlkaidLab/foundation-ui#120",
       "repository": "github:AlkaidLab/foundation-ui",
