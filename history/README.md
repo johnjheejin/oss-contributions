@@ -2,7 +2,7 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **56** across **12** projects. Registry last changed: 2026-12-19T09:22:10.000Z.
+Tracked authored PRs: **56** across **12** projects. Registry last changed: 2026-12-19T12:17:24.000Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
@@ -48,11 +48,10 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 |---|---|---|---|---|
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#8220 docs(providers): add custom gateway verification checklist](https://github.com/lidge-jun/opencodex/pull/8220) | docs | partial · 3 checks | [Merged #8412](https://github.com/lidge-jun/opencodex/pull/8412) · [Commit](https://github.com/lidge-jun/opencodex/commit/d079eccaf283c411880fd425f74a9671d66eab1f) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/8220#issuecomment-6729481235) · [Project notes](../projects/lidge-jun/opencodex.md) |
 
-## Open for review (19)
+## Open for review (18)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
-| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1746 Show remote direct access approval in Korean](https://github.com/AlkaidLab/foundation-sunshine/pull/1746) | feature | ✅ 2 checks |
 | [AlkaidLab/foundation-ui](https://github.com/AlkaidLab/foundation-ui) | [#120 feat(feedback): add Korean feedback copy](https://github.com/AlkaidLab/foundation-ui/pull/120) | feature | partial · 3 checks |
 | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) | [#2838 fix(agent): recover inventory after a watcher panic](https://github.com/AprilNEA/OpenLogi/pull/2838) | fix | partial · 3 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2307 fix: preserve unrelated settings when an update fails](https://github.com/cjpais/Handy/pull/2307) | fix | ✅ 3 checks |
@@ -72,20 +71,20 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 우선 읽고 두 전송 경로에 맞춰 동의 문구 수정](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#6 평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가](https://github.com/VScommonBot/vs-ir-eval/pull/6) | feature | partial · 1 checks |
 
-## Draft (1)
+## Draft (0)
+
+None.
+
+## Other closed PRs (6)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
-| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1071 Localize the remote direct access approval dialog in Korean](https://github.com/qiin2333/moonlight-vplus/pull/1071) | feature | partial · 2 checks |
-
-## Other closed PRs (4)
-
-| Upstream | Original pull request | Type | Validation |
-|---|---|---|---|
+| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1746 Show remote direct access approval in Korean](https://github.com/AlkaidLab/foundation-sunshine/pull/1746) | feature | ✅ 2 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2300 fix: require parameter support for OpenRouter structured output](https://github.com/cjpais/Handy/pull/2300) | fix | ✅ 2 checks |
 | [companyjupiter/quarkify](https://github.com/companyjupiter/quarkify) | [#28 fix: interpolate output paths in completion logs](https://github.com/companyjupiter/quarkify/pull/28) | fix | ✅ 4 checks |
 | [L1M80/porta](https://github.com/L1M80/porta) | [#121 feat(web): add subagent status card UI and message step transform](https://github.com/L1M80/porta/pull/121) | feature | partial · 1 checks |
 | [L1M80/porta](https://github.com/L1M80/porta) | [#133 test(web): cover target selector persistence](https://github.com/L1M80/porta/pull/133) | test | partial · 2 checks |
+| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1071 Localize the remote direct access approval dialog in Korean](https://github.com/qiin2333/moonlight-vplus/pull/1071) | feature | partial · 2 checks |
 
 ## Projects
 

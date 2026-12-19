@@ -8,7 +8,9 @@ Moonlight V+ is an Android client for streaming games and desktop applications f
 
 ## Remote direct access
 
-[`github:qiin2333/moonlight-vplus#1071`](https://github.com/qiin2333/moonlight-vplus/pull/1071) adds four Korean strings to the Android approval dialog. They tell users where to compare the code, how to approve the device in Sunshine, and what to do if the request expires. This complements the [host-side Korean dialog](https://github.com/AlkaidLab/foundation-sunshine/pull/1746).
+[`github:qiin2333/moonlight-vplus#1071`](https://github.com/qiin2333/moonlight-vplus/pull/1071) proposed four Korean strings for the Android approval dialog, covering code comparison, device approval in Sunshine and expired requests. The [host-side proposal](https://github.com/AlkaidLab/foundation-sunshine/pull/1746) covered the same flow.
+
+On December 19, 2026, [upstream closed the PR without merging](https://github.com/qiin2333/moonlight-vplus/pull/1071#issuecomment-7866008687). The feature was still in development and the team planned to maintain the copy itself.
 
 ## Verification
 
