@@ -208,6 +208,31 @@ test('showcases Foundation Sunshine after the initial changes land and adds AppE
   assert.match(landed['history/README.md'], /## Merged directly \(3\)/u);
 });
 
+test('lists the Foundation UI draft and project in history, but not in selected work', () => {
+  const registry = fixture();
+  const upstream = 'AlkaidLab/foundation-ui';
+  const id = `github:${upstream}`;
+  const upstreamUrl = `https://github.com/${upstream}`;
+  const projectPage = `projects/${upstream}.md`;
+  registry.repositories.push({
+    id, upstream, upstreamUrl, projectPage,
+    fork: 'contributor/foundation-ui',
+    forkUrl: 'https://github.com/contributor/foundation-ui',
+    visibility: 'public',
+  });
+  const record = structuredClone(registry.contributions[0]);
+  Object.assign(record, { id: `${id}#120`, repository: id, type: 'feature' });
+  Object.assign(record.pullRequest, { number: 120, url: `${upstreamUrl}/pull/120`, title: 'feat(feedback): add Korean feedback copy' });
+  record.validation = { status: 'partial', checks: ['Local tests; upstream CI awaiting approval'] };
+  registry.contributions.push(record);
+
+  const { 'README.md': readme, 'history/README.md': history } = renderLedgerPages(registry);
+  const draft = history.split('## Draft (2)\n')[1]?.split('\n## ')[0];
+  assert.ok(draft?.includes(`[#120 ${record.pullRequest.title}](${record.pullRequest.url}) | feature | partial · 1 checks`));
+  assert.ok(history.includes(`[Foundation UI](../${projectPage})`));
+  assert.doesNotMatch(readme, /foundation-ui/iu);
+});
+
 test('describes registered hf-hub work as a Handy dependency without showcasing an unmerged PR', () => {
   const registry = fixture();
   registry.repositories.push({

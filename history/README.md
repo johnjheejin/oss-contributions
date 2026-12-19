@@ -2,7 +2,7 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **51** across **10** projects. Registry last changed: 2026-12-17T13:24:44Z.
+Tracked authored PRs: **52** across **11** projects. Registry last changed: 2026-12-19T06:40:14Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
@@ -68,9 +68,11 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 직접 읽고 동의 문구를 게이트웨이 기준으로 정리](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#6 평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가](https://github.com/VScommonBot/vs-ir-eval/pull/6) | feature | partial · 1 checks |
 
-## Draft (0)
+## Draft (1)
 
-None.
+| Upstream | Original pull request | Type | Validation |
+|---|---|---|---|
+| [AlkaidLab/foundation-ui](https://github.com/AlkaidLab/foundation-ui) | [#120 feat(feedback): add Korean feedback copy](https://github.com/AlkaidLab/foundation-ui/pull/120) | feature | partial · 3 checks |
 
 ## Other closed PRs (4)
 
@@ -91,6 +93,7 @@ None.
 - [Quarkify](../projects/companyjupiter/quarkify.md): A local static-analysis tool that turns source-code structure into navigable directories and a visual code map.
 - [OpenCodex](../projects/lidge-jun/opencodex.md): A provider proxy for using Codex and Claude Code with alternative models and OpenAI-compatible gateways.
 - [Foundation Sunshine](../projects/AlkaidLab/foundation-sunshine.md): A self-hosted game-streaming host for Moonlight with a Web UI for configuration.
+- [Foundation UI](../projects/AlkaidLab/foundation-ui.md): Shared Material 3 design tokens, styles, and Vue components for Foundation Panel and the Foundation Sunshine Web UI.
 - [OpenLogi](../projects/AprilNEA/OpenLogi.md): A local-first Rust alternative to Logitech Options+ for button remapping, DPI, and SmartShift over HID++.
 
 | Upstream | Contribution fork | Records |
@@ -103,6 +106,7 @@ None.
 | [L1M80/porta](https://github.com/L1M80/porta) | [johnjheejin/porta](https://github.com/johnjheejin/porta) | [9](../projects/L1M80/porta.md) |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [johnjheejin/claude-codex-battery](https://github.com/johnjheejin/claude-codex-battery) | [4](../projects/dennykim123/claude-codex-battery.md) |
 | [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine) | [3](../projects/AlkaidLab/foundation-sunshine.md) |
+| [AlkaidLab/foundation-ui](https://github.com/AlkaidLab/foundation-ui) | [johnjheejin/foundation-ui](https://github.com/johnjheejin/foundation-ui) | [1](../projects/AlkaidLab/foundation-ui.md) |
 | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) | [johnjheejin/OpenLogi](https://github.com/johnjheejin/OpenLogi) | [1](../projects/AprilNEA/OpenLogi.md) |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [johnjheejin/vs-ir-eval](https://github.com/johnjheejin/vs-ir-eval) | [3](../projects/VScommonBot/vs-ir-eval.md) |
 
