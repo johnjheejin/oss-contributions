@@ -2,7 +2,7 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **55** across **11** projects. Registry last changed: 2026-12-19T08:57:32.625Z.
+Tracked authored PRs: **56** across **12** projects. Registry last changed: 2026-12-19T09:22:10.000Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
@@ -72,9 +72,11 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 우선 읽고 두 전송 경로에 맞춰 동의 문구 수정](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#6 평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가](https://github.com/VScommonBot/vs-ir-eval/pull/6) | feature | partial · 1 checks |
 
-## Draft (0)
+## Draft (1)
 
-None.
+| Upstream | Original pull request | Type | Validation |
+|---|---|---|---|
+| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1071 Localize the remote direct access approval dialog in Korean](https://github.com/qiin2333/moonlight-vplus/pull/1071) | feature | partial · 2 checks |
 
 ## Other closed PRs (4)
 
@@ -96,10 +98,12 @@ None.
 - [OpenCodex](../projects/lidge-jun/opencodex.md): A provider proxy for using Codex and Claude Code with alternative models and OpenAI-compatible gateways.
 - [Foundation Sunshine](../projects/AlkaidLab/foundation-sunshine.md): A self-hosted game-streaming host for Moonlight with a Web UI for configuration.
 - [Foundation UI](../projects/AlkaidLab/foundation-ui.md): Shared Material 3 design tokens, styles, and Vue components for Foundation Panel and the Foundation Sunshine Web UI.
+- [Moonlight V+ for Android](../projects/qiin2333/moonlight-vplus.md): An Android streaming client for connecting to a PC running Sunshine.
 - [OpenLogi](../projects/AprilNEA/OpenLogi.md): A local-first Rust alternative to Logitech Options+ for button remapping, DPI, and SmartShift over HID++.
 
 | Upstream | Contribution fork | Records |
 |---|---|---|
+| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [johnjheejin/moonlight-vplus](https://github.com/johnjheejin/moonlight-vplus) | [1](../projects/qiin2333/moonlight-vplus.md) |
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [johnjheejin/opencodex](https://github.com/johnjheejin/opencodex) | [2](../projects/lidge-jun/opencodex.md) |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [johnjheejin/Handy](https://github.com/johnjheejin/Handy) | [19](../projects/cjpais/Handy.md) |
 | [cjpais/hf-hub](https://github.com/cjpais/hf-hub) | [johnjheejin/hf-hub](https://github.com/johnjheejin/hf-hub) | [1](../projects/cjpais/hf-hub.md) |

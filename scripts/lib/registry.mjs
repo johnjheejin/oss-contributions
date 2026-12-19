@@ -367,6 +367,9 @@ export function renderHistory(registry) {
     ...registry.repositories.filter((repository) => repository.id === 'github:AlkaidLab/foundation-ui').map(
       (repository) => `- [Foundation UI](../${repository.projectPage}): Shared Material 3 design tokens, styles, and Vue components for Foundation Panel and the Foundation Sunshine Web UI.`,
     ),
+    ...registry.repositories.filter((repository) => repository.id === 'github:qiin2333/moonlight-vplus').map(
+      (repository) => `- [Moonlight V+ for Android](../${repository.projectPage}): An Android streaming client for connecting to a PC running Sunshine.`,
+    ),
     ...registry.repositories.filter((repository) => repository.id === 'github:AprilNEA/OpenLogi').map(
       (repository) => `- [OpenLogi](../${repository.projectPage}): A local-first Rust alternative to Logitech Options+ for button remapping, DPI, and SmartShift over HID++.`,
     ),

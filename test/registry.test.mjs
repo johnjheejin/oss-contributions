@@ -233,6 +233,28 @@ test('lists the Foundation UI draft and project in history, but not in selected 
   assert.doesNotMatch(readme, /foundation-ui/iu);
 });
 
+test('lists the Moonlight V+ Android draft only in the contribution history', () => {
+  const registry = fixture();
+  const upstream = 'qiin2333/moonlight-vplus';
+  const id = `github:${upstream}`;
+  const upstreamUrl = `https://github.com/${upstream}`;
+  const projectPage = `projects/${upstream}.md`;
+  registry.repositories[0] = {
+    id, upstream, upstreamUrl, projectPage,
+    fork: 'contributor/moonlight-vplus',
+    forkUrl: 'https://github.com/contributor/moonlight-vplus',
+    visibility: 'public',
+  };
+  const record = registry.contributions[0];
+  Object.assign(record, { id: `${id}#1071`, repository: id, type: 'feature' });
+  Object.assign(record.pullRequest, { number: 1071, url: `${upstreamUrl}/pull/1071`, title: 'Localize the approval dialog' });
+
+  const { 'README.md': readme, 'history/README.md': history } = renderLedgerPages(registry);
+  assert.ok(history.includes(`[Moonlight V+ for Android](../${projectPage})`));
+  assert.ok(history.split('## Draft (1)\n')[1]?.split('\n## ')[0].includes(record.pullRequest.url));
+  assert.doesNotMatch(readme, /moonlight-vplus/iu);
+});
+
 test('describes registered hf-hub work as a Handy dependency without showcasing an unmerged PR', () => {
   const registry = fixture();
   registry.repositories.push({

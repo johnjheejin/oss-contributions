@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-19T08:57:32.625Z",
+  "lastChangedAt": "2026-12-19T09:22:10.000Z",
   "repositories": [
+    {
+      "id": "github:qiin2333/moonlight-vplus",
+      "upstream": "qiin2333/moonlight-vplus",
+      "upstreamUrl": "https://github.com/qiin2333/moonlight-vplus",
+      "fork": "johnjheejin/moonlight-vplus",
+      "forkUrl": "https://github.com/johnjheejin/moonlight-vplus",
+      "projectPage": "projects/qiin2333/moonlight-vplus.md",
+      "visibility": "public"
+    },
     {
       "id": "github:lidge-jun/opencodex",
       "upstream": "lidge-jun/opencodex",
@@ -103,6 +112,32 @@
     }
   ],
   "contributions": [
+    {
+      "id": "github:qiin2333/moonlight-vplus#1071",
+      "repository": "github:qiin2333/moonlight-vplus",
+      "type": "feature",
+      "summary": "Localize the Android remote direct access approval dialog in Korean, including the code comparison, timeout and Later action.",
+      "pullRequest": {
+        "number": 1071,
+        "url": "https://github.com/qiin2333/moonlight-vplus/pull/1071",
+        "title": "Localize the remote direct access approval dialog in Korean",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "master",
+        "createdAt": "2026-12-19T09:20:55Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-19T09:22:10.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The PR reports XML parsing, duplicate-key checks, code substitution with leading zeros and git apply --check. No Android build or device test was run locally: https://github.com/qiin2333/moonlight-vplus/pull/1071",
+          "Android CI for head f74b253f required maintainer approval on December 19: https://github.com/qiin2333/moonlight-vplus/actions/runs/50470160207"
+        ]
+      }
+    },
     {
       "id": "github:L1M80/porta#150",
       "repository": "github:L1M80/porta",
