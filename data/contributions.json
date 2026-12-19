@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-17T13:24:44Z",
+  "lastChangedAt": "2026-12-19T06:40:14Z",
   "repositories": [
     {
       "id": "github:lidge-jun/opencodex",
@@ -75,6 +75,15 @@
       "visibility": "public"
     },
     {
+      "id": "github:AlkaidLab/foundation-ui",
+      "upstream": "AlkaidLab/foundation-ui",
+      "upstreamUrl": "https://github.com/AlkaidLab/foundation-ui",
+      "fork": "johnjheejin/foundation-ui",
+      "forkUrl": "https://github.com/johnjheejin/foundation-ui",
+      "projectPage": "projects/AlkaidLab/foundation-ui.md",
+      "visibility": "public"
+    },
+    {
       "id": "github:AprilNEA/OpenLogi",
       "upstream": "AprilNEA/OpenLogi",
       "upstreamUrl": "https://github.com/AprilNEA/OpenLogi",
@@ -94,6 +103,33 @@
     }
   ],
   "contributions": [
+    {
+      "id": "github:AlkaidLab/foundation-ui#120",
+      "repository": "github:AlkaidLab/foundation-ui",
+      "type": "feature",
+      "summary": "Add Korean feedback button and panel copy while preserving log disclosure, send consent, retry wording, placeholders, and existing locale fallbacks.",
+      "pullRequest": {
+        "number": 120,
+        "url": "https://github.com/AlkaidLab/foundation-ui/pull/120",
+        "title": "feat(feedback): add Korean feedback copy",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "main",
+        "createdAt": "2026-12-19T06:39:15Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-19T06:39:25Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The PR reports a local npm ci and npm test run: 2,442 passed, 0 failed, 3 skipped: https://github.com/AlkaidLab/foundation-ui/pull/120",
+          "The PR reports a mock-gallery visual check only at 360 × 800 and 1280 × 900. No installed Sunshine build was tested and no feedback was submitted: https://github.com/AlkaidLab/foundation-ui/pull/120",
+          "On December 19, upstream CI for head 3580ac23717f7f37380c9a54f5b40e7f218e3687 reported action_required with zero jobs, awaiting maintainer approval. It has not passed: https://github.com/AlkaidLab/foundation-ui/actions/runs/50455502112"
+        ]
+      }
+    },
     {
       "id": "github:VScommonBot/vs-ir-eval#4",
       "repository": "github:VScommonBot/vs-ir-eval",
