@@ -2,7 +2,7 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **52** across **11** projects. Registry last changed: 2026-12-19T06:40:14Z.
+Tracked authored PRs: **52** across **11** projects. Registry last changed: 2026-12-19T06:45:49.670Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
@@ -48,10 +48,11 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 |---|---|---|---|---|
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#8220 docs(providers): add custom gateway verification checklist](https://github.com/lidge-jun/opencodex/pull/8220) | docs | partial · 3 checks | [Merged #8412](https://github.com/lidge-jun/opencodex/pull/8412) · [Commit](https://github.com/lidge-jun/opencodex/commit/d079eccaf283c411880fd425f74a9671d66eab1f) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/8220#issuecomment-6729481235) · [Project notes](../projects/lidge-jun/opencodex.md) |
 
-## Open for review (15)
+## Open for review (16)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
+| [AlkaidLab/foundation-ui](https://github.com/AlkaidLab/foundation-ui) | [#120 feat(feedback): add Korean feedback copy](https://github.com/AlkaidLab/foundation-ui/pull/120) | feature | partial · 3 checks |
 | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) | [#2838 fix(agent): recover inventory after a watcher panic](https://github.com/AprilNEA/OpenLogi/pull/2838) | fix | partial · 3 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2307 fix: preserve unrelated settings when an update fails](https://github.com/cjpais/Handy/pull/2307) | fix | ✅ 3 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2308 fix: ignore stale post-processing model lists](https://github.com/cjpais/Handy/pull/2308) | fix | ✅ 3 checks |
@@ -65,14 +66,12 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#10 feat(windows): add built-in mascot picker](https://github.com/dennykim123/claude-codex-battery/pull/10) | feature | ✅ 7 checks |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#15 fix(windows): skip expired Codex fallback windows](https://github.com/dennykim123/claude-codex-battery/pull/15) | fix | ✅ 1 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#4 문서·프롬프트 템플릿의 데이터 전송 안내와 Do Gap 섹션 정리](https://github.com/VScommonBot/vs-ir-eval/pull/4) | docs | partial · 1 checks |
-| [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 직접 읽고 동의 문구를 게이트웨이 기준으로 정리](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
+| [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 우선 읽고 두 전송 경로에 맞춰 동의 문구 수정](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#6 평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가](https://github.com/VScommonBot/vs-ir-eval/pull/6) | feature | partial · 1 checks |
 
-## Draft (1)
+## Draft (0)
 
-| Upstream | Original pull request | Type | Validation |
-|---|---|---|---|
-| [AlkaidLab/foundation-ui](https://github.com/AlkaidLab/foundation-ui) | [#120 feat(feedback): add Korean feedback copy](https://github.com/AlkaidLab/foundation-ui/pull/120) | feature | partial · 3 checks |
+None.
 
 ## Other closed PRs (4)
 

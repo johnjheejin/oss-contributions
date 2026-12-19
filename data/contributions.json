@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-19T06:40:14Z",
+  "lastChangedAt": "2026-12-19T06:45:49.670Z",
   "repositories": [
     {
       "id": "github:lidge-jun/opencodex",
@@ -114,12 +114,12 @@
         "title": "feat(feedback): add Korean feedback copy",
         "author": "johnjheejin",
         "state": "open",
-        "draft": true,
+        "draft": false,
         "base": "main",
         "createdAt": "2026-12-19T06:39:15Z",
         "mergedAt": null,
         "closedAt": null,
-        "lastChangedAt": "2026-12-19T06:39:25Z"
+        "lastChangedAt": "2026-12-19T06:45:49.670Z"
       },
       "validation": {
         "status": "partial",
@@ -163,7 +163,7 @@
       "pullRequest": {
         "number": 5,
         "url": "https://github.com/VScommonBot/vs-ir-eval/pull/5",
-        "title": "fix(web-app): 루트 프롬프트를 직접 읽고 동의 문구를 게이트웨이 기준으로 정리",
+        "title": "fix(web-app): 루트 프롬프트를 우선 읽고 두 전송 경로에 맞춰 동의 문구 수정",
         "author": "johnjheejin",
         "state": "open",
         "draft": false,
@@ -171,7 +171,7 @@
         "createdAt": "2026-12-16T07:24:46Z",
         "mergedAt": null,
         "closedAt": null,
-        "lastChangedAt": "2026-12-17T13:24:44Z"
+        "lastChangedAt": "2026-12-19T06:45:49.670Z"
       },
       "validation": {
         "status": "partial",
