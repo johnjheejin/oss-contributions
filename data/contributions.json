@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-19T17:17:03.000Z",
+  "lastChangedAt": "2026-12-21T05:53:12.000Z",
   "repositories": [
     {
       "id": "github:SysAdminDoc/HushThreads",
@@ -121,6 +121,32 @@
     }
   ],
   "contributions": [
+    {
+      "id": "github:AlkaidLab/foundation-sunshine#1756",
+      "repository": "github:AlkaidLab/foundation-sunshine",
+      "type": "feature",
+      "summary": "Translate the Korean pairing actions and direct users to the manual PIN tab by name when QR pairing fails.",
+      "pullRequest": {
+        "number": 1756,
+        "url": "https://github.com/AlkaidLab/foundation-sunshine/pull/1756",
+        "title": "fix(webui): show pairing choices and the PIN fallback in Korean",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "master",
+        "createdAt": "2026-12-21T05:50:06Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-21T05:53:12.000Z"
+      },
+      "validation": {
+        "status": "passed",
+        "checks": [
+          "Eight focused tests passed. The Web UI was previewed at 312, 390 and 1024 CSS px without live pairing or QR generation: https://github.com/AlkaidLab/foundation-sunshine/pull/1756",
+          "All four Web UI shards and the CI gate passed on 125f980. Windows builds were skipped: https://github.com/AlkaidLab/foundation-sunshine/actions/runs/50738231498"
+        ]
+      }
+    },
     {
       "id": "github:SysAdminDoc/HushThreads#47",
       "repository": "github:SysAdminDoc/HushThreads",

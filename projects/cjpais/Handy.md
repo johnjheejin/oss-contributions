@@ -7,6 +7,10 @@ Handy is an offline speech-to-text desktop app. It runs transcription models loc
 - Public registry: [`data/contributions.json`](../../data/contributions.json)
 - Related library contribution: [hf-hub download cancellation](hf-hub.md), submitted separately as [cjpais/hf-hub #3](https://github.com/cjpais/hf-hub/pull/3)
 
+## Issue investigation
+
+On 2026-12-21, [a technical comment on #2726](https://github.com/cjpais/Handy/issues/2726#issuecomment-7902957417) explained why a simulated Play/Pause press without a release appeared in the shortcut preview but did not trigger a save. It also asked how two headset taps compare with keyboard repeat. This was not a hardware reproduction or a submitted fix.
+
 ## Tracked contributions
 
 | Stable ID | Pull request | Purpose |

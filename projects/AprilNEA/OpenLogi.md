@@ -6,6 +6,12 @@ OpenLogi is a local-first Rust alternative to Logitech Options+. It uses HID++ t
 - Contribution fork: [johnjheejin/OpenLogi](https://github.com/johnjheejin/OpenLogi)
 - Current PR status: [Contribution history](../../history/README.md)
 
+## Korean localization
+
+On 2026-12-21, 91 Korean translations were submitted through Crowdin for the [Flow section of the desktop UI](https://github.com/AprilNEA/OpenLogi/blob/51f444d88e214ed0652d7641750b74a998267b6a/crates/openlogi-ui/locales/en.toml#L927-L1021). They cover switching between computers, pairing and recovery from connection errors. All 91 source and translation pairs were verified after reloading the editor. Three product-name or placeholder-only entries were left unchanged.
+
+This was a translation contribution, not a pull request. [Upstream synchronization](https://github.com/AprilNEA/OpenLogi/blob/51f444d88e214ed0652d7641750b74a998267b6a/.github/workflows/crowdin.yml), approval and inclusion in a release are separate steps.
+
 ## Tracked contribution
 
 | Stable ID | Pull request |

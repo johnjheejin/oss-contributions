@@ -6,6 +6,10 @@ Foundation Sunshine is a fork of Sunshine, a self-hosted game-streaming host for
 - Contribution fork: [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine)
 - Current PR status: [Contribution history](../../history/README.md)
 
+## Pairing in Korean
+
+[PR #1756](https://github.com/AlkaidLab/foundation-sunshine/pull/1756) translates the PIN and QR buttons and their descriptions. The QR warning names the manual PIN tab instead of pointing “below” it, so the instructions work across layouts. Eight focused tests passed, and [all four Web UI shards and the CI gate passed](https://github.com/AlkaidLab/foundation-sunshine/actions/runs/50738231498). The preview did not exercise live pairing or QR generation.
+
 ## Remote direct access
 
 [`github:AlkaidLab/foundation-sunshine#1746`](https://github.com/AlkaidLab/foundation-sunshine/pull/1746) proposed three Korean strings for the host's **Clients and Pairing** screen. The confirmation preserved the device name, code comparison and warning that approval may briefly interrupt active streams. The PR reports isolated translation and mock layout checks, not an actual device enrollment.
