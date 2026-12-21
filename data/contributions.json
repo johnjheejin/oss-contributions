@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-21T06:40:06.000Z",
+  "lastChangedAt": "2026-12-21T08:07:42.835Z",
   "repositories": [
     {
       "id": "github:SysAdminDoc/HushThreads",
@@ -132,12 +132,12 @@
         "title": "fix(webui): show the Back/Select touchpad option in Korean",
         "author": "johnjheejin",
         "state": "open",
-        "draft": true,
+        "draft": false,
         "base": "master",
         "createdAt": "2026-12-21T06:37:39Z",
         "mergedAt": null,
         "closedAt": null,
-        "lastChangedAt": "2026-12-21T06:40:06.000Z"
+        "lastChangedAt": "2026-12-21T08:07:42.835Z"
       },
       "validation": {
         "status": "passed",
