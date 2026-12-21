@@ -92,6 +92,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 
 ## Projects
 
+- [Official Moonlight for Android](../projects/moonlight-stream/moonlight-android.md): Korean translations contributed through Weblate, outside the PR totals.
 - [Handy](../projects/cjpais/Handy.md): An offline speech-to-text desktop app that transcribes speech locally and pastes text into other applications.
 - [hf-hub (Handy dependency)](../projects/cjpais/hf-hub.md): Handy's fork of the Rust Hugging Face Hub client, used to download model files.
 - [Battery](../projects/dennykim123/claude-codex-battery.md): A menu-bar and system-tray widget for remaining Claude Code and Codex usage limits.

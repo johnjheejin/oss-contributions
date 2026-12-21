@@ -251,6 +251,9 @@ test('lists the Moonlight V+ Android draft only in the contribution history', ()
 
   const { 'README.md': readme, 'history/README.md': history } = renderLedgerPages(registry);
   assert.ok(history.includes(`[Moonlight V+ for Android](../${projectPage})`));
+  assert.ok(history.includes('[Official Moonlight for Android](../projects/moonlight-stream/moonlight-android.md)'));
+  assert.ok(history.includes(`Tracked authored PRs: **${registry.contributions.length}**`));
+  assert.doesNotMatch(readme, /moonlight-stream\/moonlight-android/u);
   assert.ok(history.split('## Draft (1)\n')[1]?.split('\n## ')[0].includes(record.pullRequest.url));
   assert.doesNotMatch(readme, /moonlight-vplus/iu);
 });

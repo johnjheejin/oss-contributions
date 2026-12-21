@@ -352,6 +352,7 @@ export function renderHistory(registry) {
   lines.push(
     '## Projects',
     '',
+    '- [Official Moonlight for Android](../projects/moonlight-stream/moonlight-android.md): Korean translations contributed through Weblate, outside the PR totals.',
     '- [Handy](../projects/cjpais/Handy.md): An offline speech-to-text desktop app that transcribes speech locally and pastes text into other applications.',
     ...(registry.repositories.some((repository) => repository.upstream === 'cjpais/hf-hub')
       ? ['- [hf-hub (Handy dependency)](../projects/cjpais/hf-hub.md): Handy\'s fork of the Rust Hugging Face Hub client, used to download model files.']
