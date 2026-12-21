@@ -6,6 +6,10 @@ Foundation Sunshine is a fork of Sunshine, a self-hosted game-streaming host for
 - Contribution fork: [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine)
 - Current PR status: [Contribution history](../../history/README.md)
 
+## DualSense settings in Korean
+
+[PR #1757](https://github.com/AlkaidLab/foundation-sunshine/pull/1757) translates the Back/Select option added in [#1724](https://github.com/AlkaidLab/foundation-sunshine/pull/1724). It explains when the button sends a touchpad click instead of Create/Share without changing input behavior. Three focused tests passed. A comparison using the pinned shared UI labels found changes only for the target setting in Korean. [All four Web UI shards and the CI gate passed](https://github.com/AlkaidLab/foundation-sunshine/actions/runs/50744444070); physical controller behavior was not tested.
+
 ## Pairing in Korean
 
 [PR #1756](https://github.com/AlkaidLab/foundation-sunshine/pull/1756) translates the PIN and QR buttons and their descriptions. The QR warning names the manual PIN tab instead of pointing “below” it, so the instructions work across layouts. Eight focused tests passed, and [all four Web UI shards and the CI gate passed](https://github.com/AlkaidLab/foundation-sunshine/actions/runs/50738231498). The preview did not exercise live pairing or QR generation.

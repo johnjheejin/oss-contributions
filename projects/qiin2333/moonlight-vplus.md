@@ -5,6 +5,7 @@ Moonlight V+ is an Android client for streaming games and desktop applications f
 - Upstream: [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus)
 - Contribution fork: [johnjheejin/moonlight-vplus](https://github.com/johnjheejin/moonlight-vplus)
 - Current PR status: [Contribution history](../../history/README.md)
+- Related project: [Official Moonlight for Android — Korean Weblate translations](../moonlight-stream/moonlight-android.md). These translations are separate from the V+ pull request.
 
 ## Remote direct access
 
