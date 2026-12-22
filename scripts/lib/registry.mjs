@@ -253,9 +253,17 @@ export function renderReadme(registry) {
   if (opencodex?.landedVia) {
     const repository = registry.repositories.find((item) => item.id === opencodex.repository);
     const { pullLink, commitUrl } = landingLinks(opencodex, repository);
-    lines.push(
-      `| [OpenCodex](${repository.projectPage}) | English and Korean custom gateway verification guide | ${pullLink} · [Co-authored commit](${commitUrl}) |`,
-    );
+    const cli = registry.contributions.find((item) => item.id === 'github:lidge-jun/opencodex#9889');
+    const guide = 'English and Korean custom gateway verification guide';
+    const outcome = cli?.landedVia && landingLinks(cli, repository);
+    const summary = outcome ? `${guide} and a CLI fix for explicit empty reasoning-effort lists` : guide;
+    const references = outcome ? `${pullLink} · ${outcome.pullLink} · [CLI co-author credit](${outcome.commitUrl})`
+      : `${pullLink} · [Co-authored commit](${commitUrl})`;
+    lines.push(`| [OpenCodex](${repository.projectPage}) | ${summary} | ${references} |`);
+  }
+  const android = registry.repositories.find((item) => item.id === 'github:moonlight-stream/moonlight-android');
+  if (android) {
+    lines.push(`| [Moonlight for Android](${android.projectPage}) | Reviewed all 254 Korean strings and updated 112 distinct entries through Weblate | [Upstream translation branch, not a release](${android.upstreamUrl}/commit/da8789a11d5e96757a904ae8f776a1788e4d7955) |`);
   }
   const foundation = registry.repositories.find((item) => item.id === 'github:AlkaidLab/foundation-sunshine');
   const mergedFoundationPr = (number) => registry.contributions.find(

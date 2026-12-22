@@ -2,7 +2,7 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **59** across **13** projects. Registry last changed: 2026-12-21T08:07:42.835Z.
+Tracked authored PRs: **60** across **14** projects. Registry last changed: 2026-12-22T07:29:33.000Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
@@ -42,11 +42,12 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2114 fix(proxy): filter vendor events from public Responses streams](https://github.com/Soju06/codex-lb/pull/2114) | fix | ✅ 5 checks |
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2595 docs(proxy): restore native stream documentation with patched urllib3](https://github.com/Soju06/codex-lb/pull/2595) | docs | ✅ 5 checks |
 
-## Closed — landed through another PR (1)
+## Closed — landed through another PR (2)
 
 | Upstream | Original pull request | Type | Validation | Upstream outcome |
 |---|---|---|---|---|
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#8220 docs(providers): add custom gateway verification checklist](https://github.com/lidge-jun/opencodex/pull/8220) | docs | partial · 3 checks | [Merged #8412](https://github.com/lidge-jun/opencodex/pull/8412) · [Commit](https://github.com/lidge-jun/opencodex/commit/d079eccaf283c411880fd425f74a9671d66eab1f) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/8220#issuecomment-6729481235) · [Project notes](../projects/lidge-jun/opencodex.md) |
+| [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#9889 fix(cli): accept inline empty reasoning efforts for local model add](https://github.com/lidge-jun/opencodex/pull/9889) | fix | partial · 3 checks | [Merged #10008](https://github.com/lidge-jun/opencodex/pull/10008) · [Commit](https://github.com/lidge-jun/opencodex/commit/00dabc1a0c46bad1442c79fa237f6663159f75f1) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/9889#issuecomment-7935495200) · [Project notes](../projects/lidge-jun/opencodex.md) |
 
 ## Open for review (20)
 
@@ -68,7 +69,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#10 feat(windows): add built-in mascot picker](https://github.com/dennykim123/claude-codex-battery/pull/10) | feature | ✅ 7 checks |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#15 fix(windows): skip expired Codex fallback windows](https://github.com/dennykim123/claude-codex-battery/pull/15) | fix | ✅ 1 checks |
 | [L1M80/porta](https://github.com/L1M80/porta) | [#150 test(proxy): assert the hub discovery CSRF header](https://github.com/L1M80/porta/pull/150) | test | ✅ 3 checks |
-| [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#9889 fix(cli): accept inline empty reasoning efforts for local model add](https://github.com/lidge-jun/opencodex/pull/9889) | fix | partial · 3 checks |
+| [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) | [#1667 Clarify when the Guide button appears in the L3/R3 layout](https://github.com/moonlight-stream/moonlight-android/pull/1667) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#4 문서·프롬프트 템플릿의 데이터 전송 안내와 Do Gap 섹션 정리](https://github.com/VScommonBot/vs-ir-eval/pull/4) | docs | partial · 1 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 우선 읽고 두 전송 경로에 맞춰 동의 문구 수정](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#6 평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가](https://github.com/VScommonBot/vs-ir-eval/pull/6) | feature | partial · 1 checks |
@@ -107,6 +108,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 
 | Upstream | Contribution fork | Records |
 |---|---|---|
+| [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) | [johnjheejin/moonlight-vplus](https://github.com/johnjheejin/moonlight-vplus) | [1](../projects/moonlight-stream/moonlight-android.md) |
 | [SysAdminDoc/HushThreads](https://github.com/SysAdminDoc/HushThreads) | [johnjheejin/HushThreads](https://github.com/johnjheejin/HushThreads) | [1](../projects/SysAdminDoc/HushThreads.md) |
 | [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [johnjheejin/moonlight-vplus](https://github.com/johnjheejin/moonlight-vplus) | [1](../projects/qiin2333/moonlight-vplus.md) |
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [johnjheejin/opencodex](https://github.com/johnjheejin/opencodex) | [2](../projects/lidge-jun/opencodex.md) |

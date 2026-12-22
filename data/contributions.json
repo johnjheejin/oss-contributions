@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-21T08:07:42.835Z",
+  "lastChangedAt": "2026-12-22T07:29:33.000Z",
   "repositories": [
+    {
+      "id": "github:moonlight-stream/moonlight-android",
+      "upstream": "moonlight-stream/moonlight-android",
+      "upstreamUrl": "https://github.com/moonlight-stream/moonlight-android",
+      "fork": "johnjheejin/moonlight-vplus",
+      "forkUrl": "https://github.com/johnjheejin/moonlight-vplus",
+      "projectPage": "projects/moonlight-stream/moonlight-android.md",
+      "visibility": "public"
+    },
     {
       "id": "github:SysAdminDoc/HushThreads",
       "upstream": "SysAdminDoc/HushThreads",
@@ -121,6 +130,32 @@
     }
   ],
   "contributions": [
+    {
+      "id": "github:moonlight-stream/moonlight-android#1667",
+      "repository": "github:moonlight-stream/moonlight-android",
+      "type": "fix",
+      "summary": "Clarify that the simplified L3/R3 layout still shows Guide when its separate toggle is enabled. No changes to input behavior or defaults.",
+      "pullRequest": {
+        "number": 1667,
+        "url": "https://github.com/moonlight-stream/moonlight-android/pull/1667",
+        "title": "Clarify when the Guide button appears in the L3/R3 layout",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "master",
+        "createdAt": "2026-12-22T06:47:10Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-22T07:29:33.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "Checked both toggle paths in the layout code and compiled and linked the English resources with AAPT2. No device test: https://github.com/moonlight-stream/moonlight-android/pull/1667",
+          "The PR changes only two English strings. CI required approval on December 22: https://github.com/moonlight-stream/moonlight-android/actions/runs/50993627988"
+        ]
+      }
+    },
     {
       "id": "github:AlkaidLab/foundation-sunshine#1757",
       "repository": "github:AlkaidLab/foundation-sunshine",
@@ -288,13 +323,13 @@
         "url": "https://github.com/lidge-jun/opencodex/pull/9889",
         "title": "fix(cli): accept inline empty reasoning efforts for local model add",
         "author": "johnjheejin",
-        "state": "open",
+        "state": "closed",
         "draft": false,
         "base": "dev",
         "createdAt": "2026-12-19T07:28:19Z",
         "mergedAt": null,
-        "closedAt": null,
-        "lastChangedAt": "2026-12-19T08:57:32.625Z"
+        "closedAt": "2026-12-22T03:17:28Z",
+        "lastChangedAt": "2026-12-22T07:29:33.000Z"
       },
       "validation": {
         "status": "partial",
@@ -303,6 +338,11 @@
           "PR gates passed on head 58378dd: https://github.com/lidge-jun/opencodex/actions/runs/50459926121",
           "Cross-platform CI and Catalog async contracts required upstream approval on December 19: https://github.com/lidge-jun/opencodex/actions/runs/50459926115 and https://github.com/lidge-jun/opencodex/actions/runs/50459926150"
         ]
+      },
+      "landedVia": {
+        "number": 10008,
+        "commit": "00dabc1a0c46bad1442c79fa237f6663159f75f1",
+        "commentId": "7935495200"
       }
     },
     {
