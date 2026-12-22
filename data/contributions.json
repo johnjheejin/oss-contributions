@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-22T12:20:17.000Z",
+  "lastChangedAt": "2026-12-22T13:57:50.286Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -167,12 +167,12 @@
         "title": "Clarify frame repetition in the Korean minimum FPS tooltip",
         "author": "johnjheejin",
         "state": "open",
-        "draft": true,
+        "draft": false,
         "base": "master",
         "createdAt": "2026-12-22T12:16:23Z",
         "mergedAt": null,
         "closedAt": null,
-        "lastChangedAt": "2026-12-22T12:20:17.000Z"
+        "lastChangedAt": "2026-12-22T13:57:50.286Z"
       },
       "validation": {
         "status": "partial",
@@ -193,12 +193,12 @@
         "title": "docs(settings): list WSS_PROXY in the proxy environment variables",
         "author": "johnjheejin",
         "state": "open",
-        "draft": true,
+        "draft": false,
         "base": "main",
         "createdAt": "2026-12-22T12:16:22Z",
         "mergedAt": null,
         "closedAt": null,
-        "lastChangedAt": "2026-12-22T12:20:17.000Z"
+        "lastChangedAt": "2026-12-22T13:57:50.286Z"
       },
       "validation": {
         "status": "partial",
