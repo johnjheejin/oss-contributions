@@ -10,7 +10,9 @@ OpenCodex is a provider proxy for using Codex and Claude Code with alternative m
 
 [`github:lidge-jun/opencodex#9889`](https://github.com/lidge-jun/opencodex/pull/9889) makes local `models add --reasoning-efforts=` save an empty list, as the live path already does. Omitting the option still inherits the default. The regression checks both the JSON result and the saved configuration with a synthetic provider. See [contribution history](../../history/README.md) for current status.
 
-On December 22, 2026, the maintainer [confirmed the change landed](https://github.com/lidge-jun/opencodex/pull/9889#issuecomment-7935495200) with review adjustments in [integration PR #10008](https://github.com/lidge-jun/opencodex/pull/10008). The [squash commit on dev](https://github.com/lidge-jun/opencodex/commit/00dabc1a0c46bad1442c79fa237f6663159f75f1) credits me as a co-author. The original PR was closed, not directly merged. The change [postdates v2.100.30](https://github.com/lidge-jun/opencodex/compare/v2.100.30...00dabc1a0c46bad1442c79fa237f6663159f75f1).
+On December 22, 2026, the maintainer [confirmed the change landed](https://github.com/lidge-jun/opencodex/pull/9889#issuecomment-7935495200) with review adjustments in [integration PR #10008](https://github.com/lidge-jun/opencodex/pull/10008). The [squash commit on dev](https://github.com/lidge-jun/opencodex/commit/00dabc1a0c46bad1442c79fa237f6663159f75f1) credits me as a co-author. The original PR was closed, not directly merged.
+
+[v2.100.31](https://github.com/lidge-jun/opencodex/releases/tag/v2.100.31) lists #10008 in the release notes. The [release tag includes the credited commit](https://github.com/lidge-jun/opencodex/compare/00dabc1a0c46bad1442c79fa237f6663159f75f1...v2.100.31); [v2.100.30 predates it](https://github.com/lidge-jun/opencodex/compare/v2.100.30...00dabc1a0c46bad1442c79fa237f6663159f75f1).
 
 The follow-up [#10079](https://github.com/lidge-jun/opencodex/pull/10079) distinguishes an explicit empty list (`[]`) from inherited settings (`-`) in the `list-custom` table. It leaves JSON output and stored settings unchanged.
 

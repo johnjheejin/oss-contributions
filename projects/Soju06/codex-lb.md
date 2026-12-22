@@ -17,6 +17,8 @@ Codex-lb is a proxy and load balancer that pools multiple ChatGPT accounts behin
 
 ## Upstream references
 
+In [#2864](https://github.com/Soju06/codex-lb/pull/2864), I [added WSS_PROXY to the settings table](https://github.com/Soju06/codex-lb/pull/2864/commits/a68fa91fdc4845cf83058b05be04f1118e94edb0). A [follow-up from another contributor](https://github.com/Soju06/codex-lb/pull/2864/commits/b7fd8390e43d88e05fdd632e0e8728aa44cf50a7) updated the generator so the entry survives regeneration. The [strict documentation build](https://github.com/Soju06/codex-lb/actions/runs/51066231365) and [required CI](https://github.com/Soju06/codex-lb/actions/runs/51066231702) passed on that revision.
+
 [#2595](https://github.com/Soju06/codex-lb/pull/2595) merged into main on October 15, 2026, with the native-stream documentation correction, a urllib3 minimum of `>=2.8.0`, and a lockfile update to 2.8.0. [CI](https://github.com/Soju06/codex-lb/actions/runs/38045484809) passed on PR head `1b55e5b`, including the Docker Trivy gate and CI Required; frontend and Helm jobs were skipped by change detection.
 
 Checked December 3, 2026: neither the latest stable tag [v1.24.0](https://github.com/Soju06/codex-lb/releases/tag/v1.24.0) nor the latest beta tag [v1.25.0-beta.9](https://github.com/Soju06/codex-lb/releases/tag/v1.25.0-beta.9) contains the [#2595 merge commit](https://github.com/Soju06/codex-lb/commit/a563790abe7b30612b53dbacc9d6341e04c5293e). This is a main-branch merge, not a claim about published builds or installed versions.
