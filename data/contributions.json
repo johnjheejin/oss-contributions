@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-22T07:29:33.000Z",
+  "lastChangedAt": "2026-12-22T12:20:17.000Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -131,6 +131,84 @@
   ],
   "contributions": [
     {
+      "id": "github:lidge-jun/opencodex#10079",
+      "repository": "github:lidge-jun/opencodex",
+      "type": "fix",
+      "summary": "Show [] for an explicitly empty reasoning effort list and keep the dash for inherited settings in the list-custom table.",
+      "pullRequest": {
+        "number": 10079,
+        "url": "https://github.com/lidge-jun/opencodex/pull/10079",
+        "title": "fix(cli): show explicitly empty reasoning efforts in list-custom",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "dev",
+        "createdAt": "2026-12-22T12:16:23Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-22T12:20:17.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "Isolated checks improved from 4/5 to 5/5, including JSON output and data preservation. Full repository checks remain outstanding. https://github.com/lidge-jun/opencodex/pull/10079",
+          "Cross-platform CI required approval on December 22: https://github.com/lidge-jun/opencodex/actions/runs/51055123372"
+        ]
+      }
+    },
+    {
+      "id": "github:AlkaidLab/foundation-sunshine#1763",
+      "repository": "github:AlkaidLab/foundation-sunshine",
+      "type": "fix",
+      "summary": "Clarify when frames repeat and when the encoder may reduce repetition in the Korean minimum FPS tooltip.",
+      "pullRequest": {
+        "number": 1763,
+        "url": "https://github.com/AlkaidLab/foundation-sunshine/pull/1763",
+        "title": "Clarify frame repetition in the Korean minimum FPS tooltip",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "master",
+        "createdAt": "2026-12-22T12:16:23Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-22T12:20:17.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "Only the tooltip changed. All 2,078 leaf keys and types were preserved. No live UI or streaming test. https://github.com/AlkaidLab/foundation-sunshine/pull/1763",
+          "All four Web UI shards and the CI gate passed: https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51055124242"
+        ]
+      }
+    },
+    {
+      "id": "github:Soju06/codex-lb#2864",
+      "repository": "github:Soju06/codex-lb",
+      "type": "docs",
+      "summary": "List WSS_PROXY alongside WS_PROXY in the settings reference to match the client setup guide.",
+      "pullRequest": {
+        "number": 2864,
+        "url": "https://github.com/Soju06/codex-lb/pull/2864",
+        "title": "docs(settings): list WSS_PROXY in the proxy environment variables",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "main",
+        "createdAt": "2026-12-22T12:16:22Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-22T12:20:17.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "Checked the table structure and variable names against the guide and integration test. No runtime change. https://github.com/Soju06/codex-lb/pull/2864",
+          "The strict MkDocs build passed: https://github.com/Soju06/codex-lb/actions/runs/51055118123"
+        ]
+      }
+    },
+    {
       "id": "github:moonlight-stream/moonlight-android#1667",
       "repository": "github:moonlight-stream/moonlight-android",
       "type": "fix",
@@ -218,13 +296,13 @@
         "url": "https://github.com/SysAdminDoc/HushThreads/pull/47",
         "title": "Add an opt-in guard for analytics batch alarms",
         "author": "johnjheejin",
-        "state": "open",
+        "state": "closed",
         "draft": true,
         "base": "main",
         "createdAt": "2026-12-19T15:43:58Z",
         "mergedAt": null,
-        "closedAt": null,
-        "lastChangedAt": "2026-12-19T17:17:03.000Z"
+        "closedAt": "2026-12-22T12:14:29Z",
+        "lastChangedAt": "2026-12-22T12:20:17.000Z"
       },
       "validation": {
         "status": "partial",

@@ -12,6 +12,8 @@ OpenCodex is a provider proxy for using Codex and Claude Code with alternative m
 
 On December 22, 2026, the maintainer [confirmed the change landed](https://github.com/lidge-jun/opencodex/pull/9889#issuecomment-7935495200) with review adjustments in [integration PR #10008](https://github.com/lidge-jun/opencodex/pull/10008). The [squash commit on dev](https://github.com/lidge-jun/opencodex/commit/00dabc1a0c46bad1442c79fa237f6663159f75f1) credits me as a co-author. The original PR was closed, not directly merged. The change [postdates v2.100.30](https://github.com/lidge-jun/opencodex/compare/v2.100.30...00dabc1a0c46bad1442c79fa237f6663159f75f1).
 
+The follow-up [#10079](https://github.com/lidge-jun/opencodex/pull/10079) distinguishes an explicit empty list (`[]`) from inherited settings (`-`) in the `list-custom` table. It leaves JSON output and stored settings unchanged.
+
 ## Custom gateway documentation
 
 | Stable ID | Original pull request | Upstream outcome |

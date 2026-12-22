@@ -10,6 +10,7 @@ Codex-lb is a proxy and load balancer that pools multiple ChatGPT accounts behin
 
 | Stable ID | Pull request | Purpose |
 |---|---|---|
+| `github:Soju06/codex-lb#2864` | [#2864](https://github.com/Soju06/codex-lb/pull/2864) | Document WSS_PROXY alongside WS_PROXY in the settings reference |
 | `github:Soju06/codex-lb#2595` | [#2595](https://github.com/Soju06/codex-lb/pull/2595) | Restore native stream documentation and require patched urllib3 2.8.0 |
 | `github:Soju06/codex-lb#1526` | [#1526](https://github.com/Soju06/codex-lb/pull/1526) | Release SQLite handles before Windows backup and recovery file mutations |
 | `github:Soju06/codex-lb#2114` | [#2114](https://github.com/Soju06/codex-lb/pull/2114) | Filter vendor events from public Responses streams; partial fix for #1934 |
