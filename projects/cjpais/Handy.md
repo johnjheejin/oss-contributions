@@ -13,6 +13,8 @@ On 2026-12-22, I [commented on #2749](https://github.com/cjpais/Handy/pull/2749#
 
 On 2026-12-21, [a technical comment on #2726](https://github.com/cjpais/Handy/issues/2726#issuecomment-7902957417) explained why a simulated Play/Pause press without a release appeared in the shortcut preview but did not trigger a save. It also asked how two headset taps compare with keyboard repeat. This was not a hardware reproduction or a submitted fix.
 
+After the [reporter compared AirPods and a laptop key](https://github.com/cjpais/Handy/issues/2726#issuecomment-7965833549), [a follow-up on December 23](https://github.com/cjpais/Handy/issues/2726#issuecomment-7994355776) reported a trade-off in local tests. Synthesizing a release restored saving and repeat taps, but a simulated held key with the same initial flags triggered three toggles instead of one.
+
 ## Tracked contributions
 
 | Stable ID | Pull request | Purpose |

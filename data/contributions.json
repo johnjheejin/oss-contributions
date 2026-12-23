@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-23T08:43:10.000Z",
+  "lastChangedAt": "2026-12-23T13:31:00.000Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -130,6 +130,32 @@
     }
   ],
   "contributions": [
+    {
+      "id": "github:AlkaidLab/foundation-sunshine#1767",
+      "repository": "github:AlkaidLab/foundation-sunshine",
+      "type": "fix",
+      "summary": "Clarify when a disconnect ends the stream but leaves the app running, and translate the separate app termination option and its help.",
+      "pullRequest": {
+        "number": 1767,
+        "url": "https://github.com/AlkaidLab/foundation-sunshine/pull/1767",
+        "title": "Clarify when disconnecting closes the app in the Korean WebUI",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "master",
+        "createdAt": "2026-12-23T13:28:44Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-23T13:31:00.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "Two focused checks passed: reversible changes to three Korean strings with all 2,078 leaf keys and types preserved, and conditional label/help lookup in both settings views. No browser or live disconnect test. https://github.com/AlkaidLab/foundation-sunshine/pull/1767",
+          "All four Web UI shards and the CI gate passed on 254a3d3: https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51343987955"
+        ]
+      }
+    },
     {
       "id": "github:qiin2333/moonlight-vplus#1093",
       "repository": "github:qiin2333/moonlight-vplus",

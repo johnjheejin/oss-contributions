@@ -2,7 +2,7 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **64** across **14** projects. Registry last changed: 2026-12-23T08:43:10.000Z.
+Tracked authored PRs: **65** across **14** projects. Registry last changed: 2026-12-23T13:31:00.000Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
@@ -77,10 +77,11 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 우선 읽고 두 전송 경로에 맞춰 동의 문구 수정](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#6 평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가](https://github.com/VScommonBot/vs-ir-eval/pull/6) | feature | partial · 1 checks |
 
-## Draft (1)
+## Draft (2)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
+| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1767 Clarify when disconnecting closes the app in the Korean WebUI](https://github.com/AlkaidLab/foundation-sunshine/pull/1767) | fix | partial · 2 checks |
 | [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1093 Translate the floating ball’s triple-tap setting into Korean](https://github.com/qiin2333/moonlight-vplus/pull/1093) | fix | partial · 2 checks |
 
 ## Other closed PRs (7)
@@ -122,7 +123,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [johnjheejin/codex-lb](https://github.com/johnjheejin/codex-lb) | [4](../projects/Soju06/codex-lb.md) |
 | [L1M80/porta](https://github.com/L1M80/porta) | [johnjheejin/porta](https://github.com/johnjheejin/porta) | [10](../projects/L1M80/porta.md) |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [johnjheejin/claude-codex-battery](https://github.com/johnjheejin/claude-codex-battery) | [4](../projects/dennykim123/claude-codex-battery.md) |
-| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine) | [7](../projects/AlkaidLab/foundation-sunshine.md) |
+| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine) | [8](../projects/AlkaidLab/foundation-sunshine.md) |
 | [AlkaidLab/foundation-ui](https://github.com/AlkaidLab/foundation-ui) | [johnjheejin/foundation-ui](https://github.com/johnjheejin/foundation-ui) | [1](../projects/AlkaidLab/foundation-ui.md) |
 | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) | [johnjheejin/OpenLogi](https://github.com/johnjheejin/OpenLogi) | [1](../projects/AprilNEA/OpenLogi.md) |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [johnjheejin/vs-ir-eval](https://github.com/johnjheejin/vs-ir-eval) | [3](../projects/VScommonBot/vs-ir-eval.md) |

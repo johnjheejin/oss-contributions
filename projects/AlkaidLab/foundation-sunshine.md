@@ -8,6 +8,10 @@ Foundation Sunshine is a fork of Sunshine, a self-hosted game-streaming host for
 
 The [December 23 prerelease](https://github.com/AlkaidLab/foundation-sunshine/releases/tag/v2026.1223.62735.%E6%9D%82%E9%B1%BC) credits both the minimum FPS tooltip (#1763) and the DualSense option (#1757). This is prerelease evidence, not a stable release or device test.
 
+## Disconnecting without closing the app
+
+[PR #1767](https://github.com/AlkaidLab/foundation-sunshine/pull/1767) clarifies that ending the stream leaves the app running unless a separate option is enabled. It translates that option and its help into Korean. Two focused checks covered the three strings and their use in both settings views. [All four Web UI shards and the CI gate passed](https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51343987955). No browser or live disconnect test was performed.
+
 ## Minimum FPS in Korean
 
 [PR #1763](https://github.com/AlkaidLab/foundation-sunshine/pull/1763) explains when a frame is repeated and why the encoder may reduce repetition under load. Only the Korean tooltip changes. [Web UI checks passed](https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51055124242); streaming performance was not tested.
