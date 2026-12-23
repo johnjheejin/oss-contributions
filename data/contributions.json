@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-23T00:34:19.000Z",
+  "lastChangedAt": "2026-12-23T00:36:14.248Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -348,13 +348,13 @@
         "url": "https://github.com/L1M80/porta/pull/150",
         "title": "test(proxy): assert the hub discovery CSRF header",
         "author": "johnjheejin",
-        "state": "open",
+        "state": "merged",
         "draft": false,
         "base": "develop",
         "createdAt": "2026-12-19T07:30:40Z",
-        "mergedAt": null,
-        "closedAt": null,
-        "lastChangedAt": "2026-12-19T07:43:05.159Z"
+        "mergedAt": "2026-12-22T15:01:03Z",
+        "closedAt": "2026-12-22T15:01:04Z",
+        "lastChangedAt": "2026-12-23T00:36:14.248Z"
       },
       "validation": {
         "status": "passed",

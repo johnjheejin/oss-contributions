@@ -2,11 +2,11 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **63** across **14** projects. Registry last changed: 2026-12-23T00:34:19.000Z.
+Tracked authored PRs: **63** across **14** projects. Registry last changed: 2026-12-23T00:36:14.248Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
-## Merged directly (31)
+## Merged directly (32)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
@@ -38,6 +38,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [L1M80/porta](https://github.com/L1M80/porta) | [#122 feat(web): add subagent status card UI and message step transform](https://github.com/L1M80/porta/pull/122) | feature | ✅ 2 checks |
 | [L1M80/porta](https://github.com/L1M80/porta) | [#134 test(web): cover target selector persistence](https://github.com/L1M80/porta/pull/134) | test | ✅ 5 checks |
 | [L1M80/porta](https://github.com/L1M80/porta) | [#135 docs: document named tunnel ingress config](https://github.com/L1M80/porta/pull/135) | docs | ✅ 5 checks |
+| [L1M80/porta](https://github.com/L1M80/porta) | [#150 test(proxy): assert the hub discovery CSRF header](https://github.com/L1M80/porta/pull/150) | test | ✅ 3 checks |
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#1526 fix(db): release SQLite handles before file mutations](https://github.com/Soju06/codex-lb/pull/1526) | fix | ✅ 10 checks |
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2114 fix(proxy): filter vendor events from public Responses streams](https://github.com/Soju06/codex-lb/pull/2114) | fix | ✅ 5 checks |
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2595 docs(proxy): restore native stream documentation with patched urllib3](https://github.com/Soju06/codex-lb/pull/2595) | docs | ✅ 5 checks |
@@ -49,7 +50,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#8220 docs(providers): add custom gateway verification checklist](https://github.com/lidge-jun/opencodex/pull/8220) | docs | partial · 3 checks | [Merged #8412](https://github.com/lidge-jun/opencodex/pull/8412) · [Commit](https://github.com/lidge-jun/opencodex/commit/d079eccaf283c411880fd425f74a9671d66eab1f) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/8220#issuecomment-6729481235) · [Project notes](../projects/lidge-jun/opencodex.md) |
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#9889 fix(cli): accept inline empty reasoning efforts for local model add](https://github.com/lidge-jun/opencodex/pull/9889) | fix | partial · 3 checks | [Merged #10008](https://github.com/lidge-jun/opencodex/pull/10008) · [Commit](https://github.com/lidge-jun/opencodex/commit/00dabc1a0c46bad1442c79fa237f6663159f75f1) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/9889#issuecomment-7935495200) · [Project notes](../projects/lidge-jun/opencodex.md) |
 
-## Open for review (23)
+## Open for review (22)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
@@ -69,7 +70,6 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#8 fix(windows): preserve provider status when rows are hidden](https://github.com/dennykim123/claude-codex-battery/pull/8) | fix | ✅ 4 checks |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#10 feat(windows): add built-in mascot picker](https://github.com/dennykim123/claude-codex-battery/pull/10) | feature | ✅ 7 checks |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#15 fix(windows): skip expired Codex fallback windows](https://github.com/dennykim123/claude-codex-battery/pull/15) | fix | ✅ 1 checks |
-| [L1M80/porta](https://github.com/L1M80/porta) | [#150 test(proxy): assert the hub discovery CSRF header](https://github.com/L1M80/porta/pull/150) | test | ✅ 3 checks |
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#10079 fix(cli): show explicitly empty reasoning efforts in list-custom](https://github.com/lidge-jun/opencodex/pull/10079) | fix | partial · 2 checks |
 | [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) | [#1667 Clarify when the Guide button appears in the L3/R3 layout](https://github.com/moonlight-stream/moonlight-android/pull/1667) | fix | partial · 2 checks |
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2864 docs(settings): list WSS_PROXY in the proxy environment variables](https://github.com/Soju06/codex-lb/pull/2864) | docs | partial · 2 checks |
