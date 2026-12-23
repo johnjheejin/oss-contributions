@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-23T00:36:14.248Z",
+  "lastChangedAt": "2026-12-23T08:43:10.000Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -131,6 +131,32 @@
   ],
   "contributions": [
     {
+      "id": "github:qiin2333/moonlight-vplus#1093",
+      "repository": "github:qiin2333/moonlight-vplus",
+      "type": "fix",
+      "summary": "Translate the floating ball’s triple-tap action title and description into Korean.",
+      "pullRequest": {
+        "number": 1093,
+        "url": "https://github.com/qiin2333/moonlight-vplus/pull/1093",
+        "title": "Translate the floating ball’s triple-tap setting into Korean",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "master",
+        "createdAt": "2026-12-23T08:41:23Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-23T08:43:10.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "On 476a6a3 with this patch, Devin verified both strings in both debug APKs. Each variant passed 1,725 tests with two skipped and no lint errors. No device test. https://github.com/qiin2333/moonlight-vplus/pull/1093",
+          "Android CI for 3098bd4 required maintainer approval: https://github.com/qiin2333/moonlight-vplus/actions/runs/51289168901"
+        ]
+      }
+    },
+    {
       "id": "github:lidge-jun/opencodex#10079",
       "repository": "github:lidge-jun/opencodex",
       "type": "fix",
@@ -152,7 +178,8 @@
         "status": "partial",
         "checks": [
           "On the tree matching b74a272, Devin reported 183 focused CLI tests, type checking and the docs build passing. The full suite was not run. https://github.com/lidge-jun/opencodex/pull/10079",
-          "Cross-platform CI required approval on December 23: https://github.com/lidge-jun/opencodex/actions/runs/51209180945"
+          "Cross-platform CI required approval on December 23: https://github.com/lidge-jun/opencodex/actions/runs/51209180945",
+          "The review readiness gate accepted all four checks for b74a272. https://github.com/lidge-jun/opencodex/pull/10079#issuecomment-7950512151"
         ]
       }
     },
@@ -166,13 +193,13 @@
         "url": "https://github.com/AlkaidLab/foundation-sunshine/pull/1763",
         "title": "Clarify frame repetition in the Korean minimum FPS tooltip",
         "author": "johnjheejin",
-        "state": "open",
+        "state": "merged",
         "draft": false,
         "base": "master",
         "createdAt": "2026-12-22T12:16:23Z",
-        "mergedAt": null,
-        "closedAt": null,
-        "lastChangedAt": "2026-12-22T13:57:50.286Z"
+        "mergedAt": "2026-12-23T06:27:36Z",
+        "closedAt": "2026-12-23T06:27:36Z",
+        "lastChangedAt": "2026-12-23T08:43:10.000Z"
       },
       "validation": {
         "status": "partial",
@@ -203,8 +230,9 @@
       "validation": {
         "status": "partial",
         "checks": [
-          "Clarified HTTP and SOCKS proxy support by client. All 11 generated process environment rows matched the reference. No runtime change. https://github.com/Soju06/codex-lb/pull/2864/commits/98d33f2f910d64b09f9cd8c2acfea20458ab4d89",
-          "The strict MkDocs build passed on 98d33f2: https://github.com/Soju06/codex-lb/actions/runs/51208960832"
+          "The table and generator distinguish direct WSS proxy precedence from aiohttp SOCKS handling. All 11 generated rows matched. https://github.com/Soju06/codex-lb/pull/2864/commits/2779ca1844fb3e81178ee6eca5accc77bcff1819",
+          "The strict MkDocs build passed on 2779ca1: https://github.com/Soju06/codex-lb/actions/runs/51289262885",
+          "After wrapping the generator text, the local Ruff 0.17.7 E501 check passed at 120 columns and the generated table was unchanged. https://github.com/Soju06/codex-lb/pull/2864/commits/4d6a60fb64ddbd6b35c93b3d039cd4a9d2c211cb"
         ]
       }
     },
@@ -244,13 +272,13 @@
         "url": "https://github.com/AlkaidLab/foundation-sunshine/pull/1757",
         "title": "fix(webui): show the Back/Select touchpad option in Korean",
         "author": "johnjheejin",
-        "state": "open",
+        "state": "merged",
         "draft": false,
         "base": "master",
         "createdAt": "2026-12-21T06:37:39Z",
-        "mergedAt": null,
-        "closedAt": null,
-        "lastChangedAt": "2026-12-21T08:07:42.835Z"
+        "mergedAt": "2026-12-23T06:27:32Z",
+        "closedAt": "2026-12-23T06:27:32Z",
+        "lastChangedAt": "2026-12-23T08:43:10.000Z"
       },
       "validation": {
         "status": "passed",

@@ -6,6 +6,8 @@ Foundation Sunshine is a fork of Sunshine, a self-hosted game-streaming host for
 - Contribution fork: [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine)
 - Current PR status: [Contribution history](../../history/README.md)
 
+The [December 23 prerelease](https://github.com/AlkaidLab/foundation-sunshine/releases/tag/v2026.1223.62735.%E6%9D%82%E9%B1%BC) credits both the minimum FPS tooltip (#1763) and the DualSense option (#1757). This is prerelease evidence, not a stable release or device test.
+
 ## Minimum FPS in Korean
 
 [PR #1763](https://github.com/AlkaidLab/foundation-sunshine/pull/1763) explains when a frame is repeated and why the encoder may reduce repetition under load. Only the Korean tooltip changes. [Web UI checks passed](https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51055124242); streaming performance was not tested.
