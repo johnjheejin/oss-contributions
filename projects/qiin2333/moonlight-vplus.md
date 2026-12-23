@@ -7,6 +7,12 @@ Moonlight V+ is an Android client for streaming games and desktop applications f
 - Current PR status: [Contribution history](../../history/README.md)
 - Related project: [Official Moonlight for Android — Korean Weblate translations](../moonlight-stream/moonlight-android.md). These translations are separate from the V+ pull requests.
 
+## Touchpad swipe direction
+
+[#1096](https://github.com/qiin2333/moonlight-vplus/pull/1096) adds a Korean label and explains when to enable axis correction: swiping right moves the pointer down, or swiping up moves it right. It does not change input behavior.
+
+Devin used AAPT2 to verify both strings in the root and non-root debug APKs built from `e0f4c7d` with the patch. Each variant passed 1,741 tests with two skipped. Lint found no errors and no warnings on the changed file or new keys. [Android CI](https://github.com/qiin2333/moonlight-vplus/actions/runs/51369252771) required maintainer approval. The setting was not tested on a physical device.
+
 ## Floating ball triple-tap action
 
 [#1093](https://github.com/qiin2333/moonlight-vplus/pull/1093) adds the Korean title and description for the [triple-tap setting](https://github.com/qiin2333/moonlight-vplus/pull/1082). It leaves tap timing and the default action unchanged.

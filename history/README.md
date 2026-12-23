@@ -2,7 +2,7 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **65** across **14** projects. Registry last changed: 2026-12-23T13:31:00.000Z.
+Tracked authored PRs: **66** across **14** projects. Registry last changed: 2026-12-23T15:30:03.000Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
@@ -52,11 +52,12 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#8220 docs(providers): add custom gateway verification checklist](https://github.com/lidge-jun/opencodex/pull/8220) | docs | partial · 3 checks | [Merged #8412](https://github.com/lidge-jun/opencodex/pull/8412) · [Commit](https://github.com/lidge-jun/opencodex/commit/d079eccaf283c411880fd425f74a9671d66eab1f) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/8220#issuecomment-6729481235) · [Project notes](../projects/lidge-jun/opencodex.md) |
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#9889 fix(cli): accept inline empty reasoning efforts for local model add](https://github.com/lidge-jun/opencodex/pull/9889) | fix | partial · 3 checks | [Merged #10008](https://github.com/lidge-jun/opencodex/pull/10008) · [Commit](https://github.com/lidge-jun/opencodex/commit/00dabc1a0c46bad1442c79fa237f6663159f75f1) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/9889#issuecomment-7935495200) · [Project notes](../projects/lidge-jun/opencodex.md) |
 
-## Open for review (20)
+## Open for review (21)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
 | [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1756 fix(webui): show pairing choices and the PIN fallback in Korean](https://github.com/AlkaidLab/foundation-sunshine/pull/1756) | feature | ✅ 2 checks |
+| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1767 Clarify when disconnecting closes the app in the Korean WebUI](https://github.com/AlkaidLab/foundation-sunshine/pull/1767) | fix | partial · 2 checks |
 | [AlkaidLab/foundation-ui](https://github.com/AlkaidLab/foundation-ui) | [#120 feat(feedback): add Korean feedback copy](https://github.com/AlkaidLab/foundation-ui/pull/120) | feature | partial · 3 checks |
 | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) | [#2838 fix(agent): recover inventory after a watcher panic](https://github.com/AprilNEA/OpenLogi/pull/2838) | fix | partial · 3 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2307 fix: preserve unrelated settings when an update fails](https://github.com/cjpais/Handy/pull/2307) | fix | ✅ 3 checks |
@@ -81,8 +82,8 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
-| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1767 Clarify when disconnecting closes the app in the Korean WebUI](https://github.com/AlkaidLab/foundation-sunshine/pull/1767) | fix | partial · 2 checks |
 | [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1093 Translate the floating ball’s triple-tap setting into Korean](https://github.com/qiin2333/moonlight-vplus/pull/1093) | fix | partial · 2 checks |
+| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1096 Translate the touchpad swipe direction setting into Korean](https://github.com/qiin2333/moonlight-vplus/pull/1096) | fix | partial · 2 checks |
 
 ## Other closed PRs (7)
 
@@ -115,7 +116,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 |---|---|---|
 | [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) | [johnjheejin/moonlight-vplus](https://github.com/johnjheejin/moonlight-vplus) | [1](../projects/moonlight-stream/moonlight-android.md) |
 | [SysAdminDoc/HushThreads](https://github.com/SysAdminDoc/HushThreads) | [johnjheejin/HushThreads](https://github.com/johnjheejin/HushThreads) | [1](../projects/SysAdminDoc/HushThreads.md) |
-| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [johnjheejin/moonlight-vplus](https://github.com/johnjheejin/moonlight-vplus) | [2](../projects/qiin2333/moonlight-vplus.md) |
+| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [johnjheejin/moonlight-vplus](https://github.com/johnjheejin/moonlight-vplus) | [3](../projects/qiin2333/moonlight-vplus.md) |
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [johnjheejin/opencodex](https://github.com/johnjheejin/opencodex) | [3](../projects/lidge-jun/opencodex.md) |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [johnjheejin/Handy](https://github.com/johnjheejin/Handy) | [19](../projects/cjpais/Handy.md) |
 | [cjpais/hf-hub](https://github.com/cjpais/hf-hub) | [johnjheejin/hf-hub](https://github.com/johnjheejin/hf-hub) | [1](../projects/cjpais/hf-hub.md) |
