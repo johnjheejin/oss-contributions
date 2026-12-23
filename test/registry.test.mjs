@@ -181,7 +181,7 @@ test('showcases Foundation Sunshine after the initial changes land and adds AppE
     forkUrl: 'https://github.com/contributor/foundation-sunshine',
     visibility: 'public',
   });
-  for (const number of [1275, 1276, 1543]) {
+  for (const number of [1275, 1276, 1543, 1757, 1763]) {
     const record = structuredClone(registry.contributions[0]);
     Object.assign(record, { id: `${id}#${number}`, repository: id });
     Object.assign(record.pullRequest, { number, url: `${upstreamUrl}/pull/${number}`, draft: false });
@@ -206,6 +206,12 @@ test('showcases Foundation Sunshine after the initial changes land and adds AppE
   const landed = renderLedgerPages(registry);
   assert.ok(landed['README.md'].includes(`[AppEditor #1543](${upstreamUrl}/pull/1543)`));
   assert.match(landed['history/README.md'], /## Merged directly \(3\)/u);
+  land(registry.contributions[4]);
+  assert.doesNotMatch(renderLedgerPages(registry)['README.md'], /Dec 23 prerelease/u);
+  land(registry.contributions[5]);
+  const released = renderLedgerPages(registry)['README.md'];
+  assert.match(released, /DualSense controls, and minimum FPS/u);
+  assert.ok(released.includes(`[Dec 23 prerelease](${upstreamUrl}/releases/tag/v2026.1223.62735.`));
 });
 
 test('lists the Foundation UI draft and project in history, but not in selected work', () => {
