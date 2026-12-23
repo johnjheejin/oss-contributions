@@ -2,7 +2,7 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **66** across **14** projects. Registry last changed: 2026-12-23T15:30:03.000Z.
+Tracked authored PRs: **66** across **14** projects. Registry last changed: 2026-12-23T16:26:31.000Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
@@ -57,13 +57,13 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
 | [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1756 fix(webui): show pairing choices and the PIN fallback in Korean](https://github.com/AlkaidLab/foundation-sunshine/pull/1756) | feature | ✅ 2 checks |
-| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1767 Clarify when disconnecting closes the app in the Korean WebUI](https://github.com/AlkaidLab/foundation-sunshine/pull/1767) | fix | partial · 2 checks |
+| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1767 Clarify when disconnecting closes the app in the Korean WebUI](https://github.com/AlkaidLab/foundation-sunshine/pull/1767) | fix | partial · 3 checks |
 | [AlkaidLab/foundation-ui](https://github.com/AlkaidLab/foundation-ui) | [#120 feat(feedback): add Korean feedback copy](https://github.com/AlkaidLab/foundation-ui/pull/120) | feature | partial · 3 checks |
 | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) | [#2838 fix(agent): recover inventory after a watcher panic](https://github.com/AprilNEA/OpenLogi/pull/2838) | fix | partial · 3 checks |
-| [cjpais/Handy](https://github.com/cjpais/Handy) | [#2307 fix: preserve unrelated settings when an update fails](https://github.com/cjpais/Handy/pull/2307) | fix | ✅ 3 checks |
-| [cjpais/Handy](https://github.com/cjpais/Handy) | [#2308 fix: ignore stale post-processing model lists](https://github.com/cjpais/Handy/pull/2308) | fix | ✅ 3 checks |
-| [cjpais/Handy](https://github.com/cjpais/Handy) | [#2339 fix: avoid timing races in HTTP cancellation tests](https://github.com/cjpais/Handy/pull/2339) | test | ✅ 3 checks |
-| [cjpais/Handy](https://github.com/cjpais/Handy) | [#2357 fix: keep retried model downloads cancellable](https://github.com/cjpais/Handy/pull/2357) | fix | ✅ 3 checks |
+| [cjpais/Handy](https://github.com/cjpais/Handy) | [#2307 fix: preserve unrelated settings when an update fails](https://github.com/cjpais/Handy/pull/2307) | fix | partial · 4 checks |
+| [cjpais/Handy](https://github.com/cjpais/Handy) | [#2308 fix: ignore stale post-processing model lists](https://github.com/cjpais/Handy/pull/2308) | fix | partial · 4 checks |
+| [cjpais/Handy](https://github.com/cjpais/Handy) | [#2339 fix: avoid timing races in HTTP cancellation tests](https://github.com/cjpais/Handy/pull/2339) | test | partial · 5 checks |
+| [cjpais/Handy](https://github.com/cjpais/Handy) | [#2357 fix: keep retried model downloads cancellable](https://github.com/cjpais/Handy/pull/2357) | fix | partial · 5 checks |
 | [cjpais/hf-hub](https://github.com/cjpais/hf-hub) | [#3 fix(tokio): cancel sequential fallback while waiting for headers](https://github.com/cjpais/hf-hub/pull/3) | fix | partial · 3 checks |
 | [companyjupiter/quarkify](https://github.com/companyjupiter/quarkify) | [#46 fix: restore package entrypoint metadata on main](https://github.com/companyjupiter/quarkify/pull/46) | fix | ✅ 6 checks |
 | [companyjupiter/quarkify](https://github.com/companyjupiter/quarkify) | [#47 test: keep plugin versions aligned with package](https://github.com/companyjupiter/quarkify/pull/47) | test | ✅ 6 checks |
@@ -73,7 +73,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#15 fix(windows): skip expired Codex fallback windows](https://github.com/dennykim123/claude-codex-battery/pull/15) | fix | ✅ 1 checks |
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#10079 fix(cli): show explicitly empty reasoning efforts in list-custom](https://github.com/lidge-jun/opencodex/pull/10079) | fix | partial · 3 checks |
 | [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) | [#1667 Clarify when the Guide button appears in the L3/R3 layout](https://github.com/moonlight-stream/moonlight-android/pull/1667) | fix | partial · 2 checks |
-| [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2864 docs(settings): list WSS_PROXY in the proxy environment variables](https://github.com/Soju06/codex-lb/pull/2864) | docs | partial · 3 checks |
+| [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2864 docs(settings): list WSS_PROXY in the proxy environment variables](https://github.com/Soju06/codex-lb/pull/2864) | docs | partial · 5 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#4 문서·프롬프트 템플릿의 데이터 전송 안내와 Do Gap 섹션 정리](https://github.com/VScommonBot/vs-ir-eval/pull/4) | docs | partial · 1 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 우선 읽고 두 전송 경로에 맞춰 동의 문구 수정](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#6 평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가](https://github.com/VScommonBot/vs-ir-eval/pull/6) | feature | partial · 1 checks |

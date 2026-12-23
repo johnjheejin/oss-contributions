@@ -10,7 +10,9 @@ The [December 23 prerelease](https://github.com/AlkaidLab/foundation-sunshine/re
 
 ## Disconnecting without closing the app
 
-[PR #1767](https://github.com/AlkaidLab/foundation-sunshine/pull/1767) clarifies that ending the stream leaves the app running unless a separate option is enabled. It translates that option and its help into Korean. Two focused checks covered the three strings and their use in both settings views. [All four Web UI shards and the CI gate passed](https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51343987955). No browser or live disconnect test was performed.
+[PR #1767](https://github.com/AlkaidLab/foundation-sunshine/pull/1767) translates the option to close the app on disconnect. With the option off, a tracked app can keep running. Entries without a tracked process, such as Desktop, need a new streaming session.
+
+The [follow-up](https://github.com/AlkaidLab/foundation-sunshine/pull/1767/commits/7dbc0ad41bb2e8cd56ee4bf691c118256a8661f6) also regenerated the Korean search label. The generator check and three regression tests passed, covering patch reversal, [lookup by Korean title](https://github.com/AlkaidLab/foundation-sunshine/pull/1767#discussion_r5035357016) and conditional display in both settings templates. [All four Web UI shards and the CI gate passed](https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51380054052). [CodeRabbit's follow-up](https://github.com/AlkaidLab/foundation-sunshine/runs/158747376618) raised no new actionable comments. No browser or live disconnect test was performed.
 
 ## Minimum FPS in Korean
 
@@ -22,7 +24,7 @@ The [December 23 prerelease](https://github.com/AlkaidLab/foundation-sunshine/re
 
 ## Pairing in Korean
 
-[PR #1756](https://github.com/AlkaidLab/foundation-sunshine/pull/1756) translates the PIN and QR buttons and their descriptions. The QR warning names the manual PIN tab instead of pointing “below” it, so the instructions work across layouts. Eight focused tests passed, and [all four Web UI shards and the CI gate passed](https://github.com/AlkaidLab/foundation-sunshine/actions/runs/50738231498). The preview did not exercise live pairing or QR generation.
+[PR #1756](https://github.com/AlkaidLab/foundation-sunshine/pull/1756) translates the PIN and QR buttons and their descriptions. The QR warning names the manual PIN tab instead of pointing “below” it, so the instructions work across layouts. Eight focused tests passed on the initial patch. After [updating the fallback for partial translations](https://github.com/AlkaidLab/foundation-sunshine/pull/1756/commits/2a55d703545ce04bef0c457961dba7bcd104eec6), [all four Web UI shards and the CI gate passed](https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51303767120). The preview did not exercise live pairing or QR generation.
 
 ## Remote direct access
 

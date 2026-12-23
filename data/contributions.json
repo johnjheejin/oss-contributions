@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-23T15:30:03.000Z",
+  "lastChangedAt": "2026-12-23T16:26:31.000Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -160,7 +160,7 @@
       "id": "github:AlkaidLab/foundation-sunshine#1767",
       "repository": "github:AlkaidLab/foundation-sunshine",
       "type": "fix",
-      "summary": "Clarify when a disconnect ends the stream but leaves the app running, and translate the separate app termination option and its help.",
+      "summary": "Explain when a disconnected stream can resume, including the Desktop exception, and make the app termination option searchable in Korean.",
       "pullRequest": {
         "number": 1767,
         "url": "https://github.com/AlkaidLab/foundation-sunshine/pull/1767",
@@ -177,8 +177,9 @@
       "validation": {
         "status": "partial",
         "checks": [
-          "Two focused checks passed: reversible changes to three Korean strings with all 2,078 leaf keys and types preserved, and conditional label/help lookup in both settings views. No browser or live disconnect test. https://github.com/AlkaidLab/foundation-sunshine/pull/1767",
-          "All four Web UI shards and the CI gate passed on 254a3d3: https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51343987955"
+          "Three regression checks passed on 7dbc0ad: patch round trip, Korean settings search and conditional display in both settings templates. The label generator check passed. No browser or live disconnect test. https://github.com/AlkaidLab/foundation-sunshine/pull/1767/commits/7dbc0ad41bb2e8cd56ee4bf691c118256a8661f6",
+          "All four Web UI shards and the CI gate passed on 7dbc0ad: https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51380054052",
+          "CodeRabbit completed its follow-up on 7dbc0ad with no new actionable comments. This is not maintainer approval. https://github.com/AlkaidLab/foundation-sunshine/runs/158747376618"
         ]
       }
     },
@@ -284,7 +285,9 @@
         "checks": [
           "The table and generator distinguish direct WSS proxy precedence from aiohttp SOCKS handling. All 11 generated rows matched. https://github.com/Soju06/codex-lb/pull/2864/commits/2779ca1844fb3e81178ee6eca5accc77bcff1819",
           "The strict MkDocs build passed on 2779ca1: https://github.com/Soju06/codex-lb/actions/runs/51289262885",
-          "After wrapping the generator text, the local Ruff 0.17.7 E501 check passed at 120 columns and the generated table was unchanged. https://github.com/Soju06/codex-lb/pull/2864/commits/4d6a60fb64ddbd6b35c93b3d039cd4a9d2c211cb"
+          "After wrapping the generator text, the local Ruff 0.17.7 E501 check passed at 120 columns and the generated table was unchanged. https://github.com/Soju06/codex-lb/pull/2864/commits/4d6a60fb64ddbd6b35c93b3d039cd4a9d2c211cb",
+          "On the test merge of ac773f7 and 4d6a60f, the generator reproduced all 349 lines of the settings reference and three documentation tests passed. Local Python packages differed from the lockfile. https://github.com/Soju06/codex-lb/commit/5101815826816455d28b681047e1cd924051934f",
+          "CI and strict docs builds passed on 4d6a60f: https://github.com/Soju06/codex-lb/actions/runs/51289810422 and https://github.com/Soju06/codex-lb/actions/runs/51289810622"
         ]
       }
     },
@@ -309,7 +312,7 @@
       "validation": {
         "status": "partial",
         "checks": [
-          "Checked both toggle paths in the layout code and compiled and linked the English resources with AAPT2. No device test: https://github.com/moonlight-stream/moonlight-android/pull/1667",
+          "Devin checked both Guide toggle paths and verified both English strings with standalone AAPT2 after applying 61a6064 to master 3946df1. No Gradle variant build, native v4 dependency run or device test. https://github.com/moonlight-stream/moonlight-android/pull/1667",
           "The PR changes only two English strings. CI required approval on December 22: https://github.com/moonlight-stream/moonlight-android/actions/runs/50993627988"
         ]
       }
@@ -362,7 +365,7 @@
         "status": "passed",
         "checks": [
           "Eight focused tests passed. The Web UI was previewed at 312, 390 and 1024 CSS px without live pairing or QR generation: https://github.com/AlkaidLab/foundation-sunshine/pull/1756",
-          "All four Web UI shards and the CI gate passed on 125f980. Windows builds were skipped: https://github.com/AlkaidLab/foundation-sunshine/actions/runs/50738231498"
+          "After the shared fallback and unsupported-locale test update, all four Web UI shards and the CI gate passed on 2a55d70. Windows builds were skipped: https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51303767120"
         ]
       }
     },
@@ -818,8 +821,10 @@
         "lastChangedAt": "2026-11-04T09:22:30Z"
       },
       "validation": {
-        "status": "passed",
+        "status": "partial",
         "checks": [
+          "Applied 02164d9 separately to cbde284. An isolated Windows Rust harness using hf-hub fc27355 passed eight ownership checks and one loopback HTTP retry cancellation test. No full app build. https://github.com/cjpais/Handy/pull/2357",
+          "On December 23, CI for 02164d9 required maintainer approval. The earlier CI passes below apply to a different revision. https://github.com/cjpais/Handy/actions/runs/49202079130",
           "GitHub Actions Rust tests: success on published head a674412869b0e5fb260b19c615bfe75cdfc91945: https://github.com/cjpais/Handy/actions/runs/41195725234/job/124521372823",
           "GitHub Actions Nix quick checks: success on head a674412869b0e5fb260b19c615bfe75cdfc91945; the full application build step was skipped: https://github.com/cjpais/Handy/actions/runs/41195725236/job/124521372668",
           "Published PR validation reports 322 Windows Rust tests passed with 18 existing ignored, nine added regressions including loopback HTTP, and 340 passed in a local integration with #2318 and #2339. The public PRs remain separate; no installed-app, live-CDN, or Mac validation is claimed: https://github.com/cjpais/Handy/pull/2357"
@@ -845,8 +850,10 @@
         "lastChangedAt": "2026-10-28T07:05:51Z"
       },
       "validation": {
-        "status": "passed",
+        "status": "partial",
         "checks": [
+          "Applied b45a142 separately to cbde284. An isolated Windows Rust harness using hf-hub fc27355 passed 12 executions of four HTTP cancellation cases over three runs. No full app build. https://github.com/cjpais/Handy/pull/2339",
+          "On December 23, CI for b45a142 required maintainer approval. The earlier CI passes below apply to a different revision. https://github.com/cjpais/Handy/actions/runs/49202077837",
           "GitHub Actions Rust tests: success on published head 2b07f0852a72433bef0e379e1abcfbedd8facd7a: https://github.com/cjpais/Handy/actions/runs/40479166201/job/122104832550",
           "GitHub Actions Nix quick checks: success on head 2b07f0852a72433bef0e379e1abcfbedd8facd7a; the full application build step was skipped: https://github.com/cjpais/Handy/actions/runs/40479166210/job/122104832117",
           "Published PR validation reports 315 Windows Rust tests passed with 18 already ignored, plus 80 cancellation-case executions and a controlled before/after delayed-response reproduction. Only the HTTP cancellation test file changes; no local Linux/macOS execution or installer packaging is claimed: https://github.com/cjpais/Handy/pull/2339"
@@ -1868,8 +1875,9 @@
         "lastChangedAt": "2026-10-21T12:18:14.587Z"
       },
       "validation": {
-        "status": "passed",
+        "status": "partial",
         "checks": [
+          "On December 23, CI for ac77c14 required maintainer approval. The earlier CI passes below apply to a different revision. https://github.com/cjpais/Handy/actions/runs/49200312195",
           "GitHub Actions playwright: success on head bc9173a75606f14d0bef8781b49833e39ad4a24b: https://github.com/cjpais/Handy/actions/runs/39551872638/job/119062662706",
           "GitHub Actions code-quality: success on head bc9173a75606f14d0bef8781b49833e39ad4a24b: https://github.com/cjpais/Handy/actions/runs/39551872663/job/119062662811",
           "GitHub Actions nix-build: success on head bc9173a75606f14d0bef8781b49833e39ad4a24b: https://github.com/cjpais/Handy/actions/runs/39551872640/job/119062662935"
@@ -1895,8 +1903,9 @@
         "lastChangedAt": "2026-10-21T12:18:14.587Z"
       },
       "validation": {
-        "status": "passed",
+        "status": "partial",
         "checks": [
+          "On December 23, CI for e958f59 required maintainer approval. The earlier CI passes below apply to a different revision. https://github.com/cjpais/Handy/actions/runs/49200313649",
           "GitHub Actions Playwright: two browser smoke tests passed on published maintenance head 923fb3e9baa645ab0cae609690610aea42b99da1: https://github.com/cjpais/Handy/actions/runs/41806071931/job/126493285496",
           "GitHub Actions code quality: success including all 28 model-list regressions on head 923fb3e9baa645ab0cae609690610aea42b99da1, which resolves the settingsStore.ts conflict while preserving upstream notifications: https://github.com/cjpais/Handy/actions/runs/41806071911/job/126493285982",
           "GitHub Actions Nix quick checks: success on head 923fb3e9baa645ab0cae609690610aea42b99da1; the full Nix build and separate Rust test workflow did not run under the changed-path conditions: https://github.com/cjpais/Handy/actions/runs/41806071948/job/126493285632"

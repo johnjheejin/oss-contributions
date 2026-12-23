@@ -12,7 +12,9 @@ The translation branch has **254/254** strings. At [master 10ce79fc](https://git
 
 ## English source clarification
 
-The simplified layout can still show Guide when its separate setting is enabled. [#1667](https://github.com/moonlight-stream/moonlight-android/pull/1667) proposes changing two English strings to reflect that exception, without changing controls or defaults. I checked the layout code and linked the resources with AAPT2, but did not test on a device. See [history](../../history/README.md) for PR status.
+The simplified layout can still show Guide when its separate setting is enabled. [#1667](https://github.com/moonlight-stream/moonlight-android/pull/1667) proposes changing two English strings to reflect that exception, without changing controls or defaults.
+
+On December 23, Devin applied the two edits from `61a6064` to [master at 3946df1](https://github.com/moonlight-stream/moonlight-android/commit/3946df1bebf591626354e963325fa21fed473ffd), checked both Guide toggle paths in the source and verified both strings with standalone AAPT2. This did not run either Gradle variant, exercise the v4 native dependencies or verify the layout on a device. See [history](../../history/README.md) for PR status.
 
 ## First nine changes
 

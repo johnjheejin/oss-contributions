@@ -41,7 +41,16 @@ After the [reporter compared AirPods and a laptop key](https://github.com/cjpais
 
 ## Latest outcomes
 
-Checked 2026-12-11: [#2591](https://github.com/cjpais/Handy/pull/2591) merged on 2026-12-03 as [48b327a](https://github.com/cjpais/Handy/commit/48b327ab0276e18a6fbabdf58971ee27cb093293) and is listed with contributor credit in the [v0.10.3 release notes](https://github.com/cjpais/Handy/releases/tag/v0.10.3). [#2318](https://github.com/cjpais/Handy/pull/2318) is listed in the [v0.10.1 release notes](https://github.com/cjpais/Handy/releases/tag/v0.10.1). [#2357](https://github.com/cjpais/Handy/pull/2357), [#2339](https://github.com/cjpais/Handy/pull/2339), [#2307](https://github.com/cjpais/Handy/pull/2307), and [#2308](https://github.com/cjpais/Handy/pull/2308) remain open with no new activity since early November.
+Checked 2026-12-11: [#2591](https://github.com/cjpais/Handy/pull/2591) merged on 2026-12-03 as [48b327a](https://github.com/cjpais/Handy/commit/48b327ab0276e18a6fbabdf58971ee27cb093293) and is listed with contributor credit in the [v0.10.3 release notes](https://github.com/cjpais/Handy/releases/tag/v0.10.3). [#2318](https://github.com/cjpais/Handy/pull/2318) is listed in the [v0.10.1 release notes](https://github.com/cjpais/Handy/releases/tag/v0.10.1).
+
+On December 23, each download patch was applied separately to [main at cbde284](https://github.com/cjpais/Handy/commit/cbde284ecdd9c157a9fea81ee7459b4967f9d840). An isolated Windows Rust harness used the pinned `hf-hub` revision `fc27355`. It did not build or run the full app.
+
+| PR and revision | Focused verification | GitHub Actions |
+|---|---|---|
+| [#2339](https://github.com/cjpais/Handy/pull/2339) · `b45a142` | Four HTTP cancellation cases passed in three runs (12 executions), covering header waits, delayed responses, stalled bodies and resumed transfers. | [Approval required](https://github.com/cjpais/Handy/actions/runs/49202077837) |
+| [#2357](https://github.com/cjpais/Handy/pull/2357) · `02164d9` | Eight download ownership checks and a loopback HTTP cancellation after retry passed. | [Approval required](https://github.com/cjpais/Handy/actions/runs/49202079130) |
+
+The settings PRs [#2307](https://github.com/cjpais/Handy/actions/runs/49200312195) (`ac77c14`) and [#2308](https://github.com/cjpais/Handy/actions/runs/49200313649) (`e958f59`) also required approval to run CI. The passing CI runs in the historical notes below belong to earlier revisions.
 
 Checked 2026-11-30: [#2591](https://github.com/cjpais/Handy/pull/2591) was submitted as an open PR with a one-line change. [Playwright](https://github.com/cjpais/Handy/actions/runs/46338691402), [code quality](https://github.com/cjpais/Handy/actions/runs/46338691363), and [Nix quick checks](https://github.com/cjpais/Handy/actions/runs/46338691347) passed on head `b50bdaf`; the full Nix application build was skipped. The PR reports English and Korean accessible names in an isolated Chromium fixture, with the cancel command mocked. Native screen-reader and installed-app behavior were not tested.
 
