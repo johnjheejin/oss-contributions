@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-22T13:57:50.286Z",
+  "lastChangedAt": "2026-12-23T00:34:19.000Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -141,18 +141,18 @@
         "title": "fix(cli): show explicitly empty reasoning efforts in list-custom",
         "author": "johnjheejin",
         "state": "open",
-        "draft": true,
+        "draft": false,
         "base": "dev",
         "createdAt": "2026-12-22T12:16:23Z",
         "mergedAt": null,
         "closedAt": null,
-        "lastChangedAt": "2026-12-22T12:20:17.000Z"
+        "lastChangedAt": "2026-12-23T00:34:19.000Z"
       },
       "validation": {
         "status": "partial",
         "checks": [
-          "Isolated checks improved from 4/5 to 5/5, including JSON output and data preservation. Full repository checks remain outstanding. https://github.com/lidge-jun/opencodex/pull/10079",
-          "Cross-platform CI required approval on December 22: https://github.com/lidge-jun/opencodex/actions/runs/51055123372"
+          "On the tree matching b74a272, Devin reported 183 focused CLI tests, type checking and the docs build passing. The full suite was not run. https://github.com/lidge-jun/opencodex/pull/10079",
+          "Cross-platform CI required approval on December 23: https://github.com/lidge-jun/opencodex/actions/runs/51209180945"
         ]
       }
     },
@@ -203,8 +203,8 @@
       "validation": {
         "status": "partial",
         "checks": [
-          "Checked the table structure and variable names against the guide and integration test. No runtime change. https://github.com/Soju06/codex-lb/pull/2864",
-          "The strict MkDocs build passed: https://github.com/Soju06/codex-lb/actions/runs/51055118123"
+          "Clarified HTTP and SOCKS proxy support by client. All 11 generated process environment rows matched the reference. No runtime change. https://github.com/Soju06/codex-lb/pull/2864/commits/98d33f2f910d64b09f9cd8c2acfea20458ab4d89",
+          "The strict MkDocs build passed on 98d33f2: https://github.com/Soju06/codex-lb/actions/runs/51208960832"
         ]
       }
     },
