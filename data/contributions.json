@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-23T16:26:31.000Z",
+  "lastChangedAt": "2026-12-24T01:36:27.000Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -131,6 +131,84 @@
   ],
   "contributions": [
     {
+      "id": "github:qiin2333/moonlight-vplus#1098",
+      "repository": "github:qiin2333/moonlight-vplus",
+      "type": "fix",
+      "summary": "Clarify controller assignment and the multi-finger touchpad gesture hint in Korean.",
+      "pullRequest": {
+        "number": 1098,
+        "url": "https://github.com/qiin2333/moonlight-vplus/pull/1098",
+        "title": "fix(i18n): clarify controller assignment and touchpad gestures in Korean",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "master",
+        "createdAt": "2026-12-23T23:50:58Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-24T01:36:27.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "Devin checked all three strings in both debug resource variants with AAPT2; 13 resource hygiene tests passed and lint reported no errors. No APK was assembled or device tested. https://github.com/qiin2333/moonlight-vplus/pull/1098"
+        ]
+      }
+    },
+    {
+      "id": "github:AlkaidLab/foundation-sunshine#1769",
+      "repository": "github:AlkaidLab/foundation-sunshine",
+      "type": "fix",
+      "summary": "Initialize encoder panel state before the search-focus watcher to prevent an error dialog when opening matching settings.",
+      "pullRequest": {
+        "number": 1769,
+        "url": "https://github.com/AlkaidLab/foundation-sunshine/pull/1769",
+        "title": "Fix the error dialog when opening encoder settings from search",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "master",
+        "createdAt": "2026-12-24T01:24:26Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-24T01:36:27.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "Devin reported 16 focused and all 908 Web UI tests passing and checked the search interaction in Chrome at 390 px with a mocked host. No live host or GPU test. A fresh URL with a focus fragment remains a separate unchanged case. https://github.com/AlkaidLab/foundation-sunshine/pull/1769",
+          "All four Web UI shards and the CI gate passed on 9aa81f9; Windows was skipped. https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51482088155",
+          "CodeRabbit suggested checking the expanded state explicitly because collapsed rows can remain in the DOM. https://github.com/AlkaidLab/foundation-sunshine/pull/1769#pullrequestreview-6489458024"
+        ]
+      }
+    },
+    {
+      "id": "github:lidge-jun/opencodex#10200",
+      "repository": "github:lidge-jun/opencodex",
+      "type": "docs",
+      "summary": "Align models add usage and the Korean options table with supported reasoning-effort forms.",
+      "pullRequest": {
+        "number": 10200,
+        "url": "https://github.com/lidge-jun/opencodex/pull/10200",
+        "title": "docs(cli): align models add usage and the Korean reference with reasoning options",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": true,
+        "base": "dev",
+        "createdAt": "2026-12-24T01:24:06Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-24T01:36:27.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "Devin reported 114 focused CLI tests, type checking and an 847-page docs build passing on the initial submission; the docs build emitted warnings. The full suite, packaged binary and browser rendering were not tested. https://github.com/lidge-jun/opencodex/pull/10200",
+          "The regression test added in 0fc68dd failed on the original base. Devin verified 115 focused CLI tests and type checking with the fix. GitHub hygiene, labeling and target checks passed; ci-labels was skipped. https://github.com/lidge-jun/opencodex/actions/runs/51484269490"
+        ]
+      }
+    },
+    {
       "id": "github:qiin2333/moonlight-vplus#1096",
       "repository": "github:qiin2333/moonlight-vplus",
       "type": "fix",
@@ -141,12 +219,12 @@
         "title": "Translate the touchpad swipe direction setting into Korean",
         "author": "johnjheejin",
         "state": "open",
-        "draft": true,
+        "draft": false,
         "base": "master",
         "createdAt": "2026-12-23T15:29:32Z",
         "mergedAt": null,
         "closedAt": null,
-        "lastChangedAt": "2026-12-23T15:30:03.000Z"
+        "lastChangedAt": "2026-12-24T01:36:27.000Z"
       },
       "validation": {
         "status": "partial",
@@ -194,12 +272,12 @@
         "title": "Translate the floating ball’s triple-tap setting into Korean",
         "author": "johnjheejin",
         "state": "open",
-        "draft": true,
+        "draft": false,
         "base": "master",
         "createdAt": "2026-12-23T08:41:23Z",
         "mergedAt": null,
         "closedAt": null,
-        "lastChangedAt": "2026-12-23T08:43:10.000Z"
+        "lastChangedAt": "2026-12-24T01:36:27.000Z"
       },
       "validation": {
         "status": "partial",
@@ -272,13 +350,13 @@
         "url": "https://github.com/Soju06/codex-lb/pull/2864",
         "title": "docs(settings): list WSS_PROXY in the proxy environment variables",
         "author": "johnjheejin",
-        "state": "open",
+        "state": "merged",
         "draft": false,
         "base": "main",
         "createdAt": "2026-12-22T12:16:22Z",
-        "mergedAt": null,
-        "closedAt": null,
-        "lastChangedAt": "2026-12-22T13:57:50.286Z"
+        "mergedAt": "2026-12-23T17:39:17Z",
+        "closedAt": "2026-12-23T17:39:17Z",
+        "lastChangedAt": "2026-12-24T01:36:27.000Z"
       },
       "validation": {
         "status": "partial",

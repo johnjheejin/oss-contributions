@@ -2,11 +2,11 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **66** across **14** projects. Registry last changed: 2026-12-23T16:26:31.000Z.
+Tracked authored PRs: **69** across **14** projects. Registry last changed: 2026-12-24T01:36:27.000Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
-## Merged directly (34)
+## Merged directly (35)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
@@ -44,6 +44,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#1526 fix(db): release SQLite handles before file mutations](https://github.com/Soju06/codex-lb/pull/1526) | fix | ✅ 10 checks |
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2114 fix(proxy): filter vendor events from public Responses streams](https://github.com/Soju06/codex-lb/pull/2114) | fix | ✅ 5 checks |
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2595 docs(proxy): restore native stream documentation with patched urllib3](https://github.com/Soju06/codex-lb/pull/2595) | docs | ✅ 5 checks |
+| [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2864 docs(settings): list WSS_PROXY in the proxy environment variables](https://github.com/Soju06/codex-lb/pull/2864) | docs | partial · 5 checks |
 
 ## Closed — landed through another PR (2)
 
@@ -52,12 +53,13 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#8220 docs(providers): add custom gateway verification checklist](https://github.com/lidge-jun/opencodex/pull/8220) | docs | partial · 3 checks | [Merged #8412](https://github.com/lidge-jun/opencodex/pull/8412) · [Commit](https://github.com/lidge-jun/opencodex/commit/d079eccaf283c411880fd425f74a9671d66eab1f) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/8220#issuecomment-6729481235) · [Project notes](../projects/lidge-jun/opencodex.md) |
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#9889 fix(cli): accept inline empty reasoning efforts for local model add](https://github.com/lidge-jun/opencodex/pull/9889) | fix | partial · 3 checks | [Merged #10008](https://github.com/lidge-jun/opencodex/pull/10008) · [Commit](https://github.com/lidge-jun/opencodex/commit/00dabc1a0c46bad1442c79fa237f6663159f75f1) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/9889#issuecomment-7935495200) · [Project notes](../projects/lidge-jun/opencodex.md) |
 
-## Open for review (21)
+## Open for review (23)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
 | [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1756 fix(webui): show pairing choices and the PIN fallback in Korean](https://github.com/AlkaidLab/foundation-sunshine/pull/1756) | feature | ✅ 2 checks |
 | [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1767 Clarify when disconnecting closes the app in the Korean WebUI](https://github.com/AlkaidLab/foundation-sunshine/pull/1767) | fix | partial · 3 checks |
+| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [#1769 Fix the error dialog when opening encoder settings from search](https://github.com/AlkaidLab/foundation-sunshine/pull/1769) | fix | partial · 3 checks |
 | [AlkaidLab/foundation-ui](https://github.com/AlkaidLab/foundation-ui) | [#120 feat(feedback): add Korean feedback copy](https://github.com/AlkaidLab/foundation-ui/pull/120) | feature | partial · 3 checks |
 | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) | [#2838 fix(agent): recover inventory after a watcher panic](https://github.com/AprilNEA/OpenLogi/pull/2838) | fix | partial · 3 checks |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [#2307 fix: preserve unrelated settings when an update fails](https://github.com/cjpais/Handy/pull/2307) | fix | partial · 4 checks |
@@ -73,7 +75,8 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#15 fix(windows): skip expired Codex fallback windows](https://github.com/dennykim123/claude-codex-battery/pull/15) | fix | ✅ 1 checks |
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#10079 fix(cli): show explicitly empty reasoning efforts in list-custom](https://github.com/lidge-jun/opencodex/pull/10079) | fix | partial · 3 checks |
 | [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) | [#1667 Clarify when the Guide button appears in the L3/R3 layout](https://github.com/moonlight-stream/moonlight-android/pull/1667) | fix | partial · 2 checks |
-| [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2864 docs(settings): list WSS_PROXY in the proxy environment variables](https://github.com/Soju06/codex-lb/pull/2864) | docs | partial · 5 checks |
+| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1093 Translate the floating ball’s triple-tap setting into Korean](https://github.com/qiin2333/moonlight-vplus/pull/1093) | fix | partial · 2 checks |
+| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1096 Translate the touchpad swipe direction setting into Korean](https://github.com/qiin2333/moonlight-vplus/pull/1096) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#4 문서·프롬프트 템플릿의 데이터 전송 안내와 Do Gap 섹션 정리](https://github.com/VScommonBot/vs-ir-eval/pull/4) | docs | partial · 1 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 우선 읽고 두 전송 경로에 맞춰 동의 문구 수정](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#6 평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가](https://github.com/VScommonBot/vs-ir-eval/pull/6) | feature | partial · 1 checks |
@@ -82,8 +85,8 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
-| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1093 Translate the floating ball’s triple-tap setting into Korean](https://github.com/qiin2333/moonlight-vplus/pull/1093) | fix | partial · 2 checks |
-| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1096 Translate the touchpad swipe direction setting into Korean](https://github.com/qiin2333/moonlight-vplus/pull/1096) | fix | partial · 2 checks |
+| [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#10200 docs(cli): align models add usage and the Korean reference with reasoning options](https://github.com/lidge-jun/opencodex/pull/10200) | docs | partial · 2 checks |
+| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1098 fix(i18n): clarify controller assignment and touchpad gestures in Korean](https://github.com/qiin2333/moonlight-vplus/pull/1098) | fix | partial · 1 checks |
 
 ## Other closed PRs (7)
 
@@ -116,15 +119,15 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 |---|---|---|
 | [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) | [johnjheejin/moonlight-vplus](https://github.com/johnjheejin/moonlight-vplus) | [1](../projects/moonlight-stream/moonlight-android.md) |
 | [SysAdminDoc/HushThreads](https://github.com/SysAdminDoc/HushThreads) | [johnjheejin/HushThreads](https://github.com/johnjheejin/HushThreads) | [1](../projects/SysAdminDoc/HushThreads.md) |
-| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [johnjheejin/moonlight-vplus](https://github.com/johnjheejin/moonlight-vplus) | [3](../projects/qiin2333/moonlight-vplus.md) |
-| [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [johnjheejin/opencodex](https://github.com/johnjheejin/opencodex) | [3](../projects/lidge-jun/opencodex.md) |
+| [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [johnjheejin/moonlight-vplus](https://github.com/johnjheejin/moonlight-vplus) | [4](../projects/qiin2333/moonlight-vplus.md) |
+| [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [johnjheejin/opencodex](https://github.com/johnjheejin/opencodex) | [4](../projects/lidge-jun/opencodex.md) |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | [johnjheejin/Handy](https://github.com/johnjheejin/Handy) | [19](../projects/cjpais/Handy.md) |
 | [cjpais/hf-hub](https://github.com/cjpais/hf-hub) | [johnjheejin/hf-hub](https://github.com/johnjheejin/hf-hub) | [1](../projects/cjpais/hf-hub.md) |
 | [companyjupiter/quarkify](https://github.com/companyjupiter/quarkify) | [johnjheejin/quarkify](https://github.com/johnjheejin/quarkify) | [7](../projects/companyjupiter/quarkify.md) |
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [johnjheejin/codex-lb](https://github.com/johnjheejin/codex-lb) | [4](../projects/Soju06/codex-lb.md) |
 | [L1M80/porta](https://github.com/L1M80/porta) | [johnjheejin/porta](https://github.com/johnjheejin/porta) | [10](../projects/L1M80/porta.md) |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [johnjheejin/claude-codex-battery](https://github.com/johnjheejin/claude-codex-battery) | [4](../projects/dennykim123/claude-codex-battery.md) |
-| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine) | [8](../projects/AlkaidLab/foundation-sunshine.md) |
+| [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) | [johnjheejin/foundation-sunshine](https://github.com/johnjheejin/foundation-sunshine) | [9](../projects/AlkaidLab/foundation-sunshine.md) |
 | [AlkaidLab/foundation-ui](https://github.com/AlkaidLab/foundation-ui) | [johnjheejin/foundation-ui](https://github.com/johnjheejin/foundation-ui) | [1](../projects/AlkaidLab/foundation-ui.md) |
 | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) | [johnjheejin/OpenLogi](https://github.com/johnjheejin/OpenLogi) | [1](../projects/AprilNEA/OpenLogi.md) |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [johnjheejin/vs-ir-eval](https://github.com/johnjheejin/vs-ir-eval) | [3](../projects/VScommonBot/vs-ir-eval.md) |

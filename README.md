@@ -19,6 +19,6 @@ A public ledger of upstream contributions, validation evidence, and their curren
 | [Moonlight for Android](projects/moonlight-stream/moonlight-android.md) | Reviewed all 254 Korean strings and updated 112 distinct entries through Weblate | [Upstream translation branch, not a release](https://github.com/moonlight-stream/moonlight-android/commit/da8789a11d5e96757a904ae8f776a1788e4d7955) |
 | [Foundation Sunshine](projects/AlkaidLab/foundation-sunshine.md) | Narrow-screen app list and Korean localization for app controls, AppEditor confirmations, DualSense controls, and minimum FPS | [Web UI #1275](https://github.com/AlkaidLab/foundation-sunshine/pull/1275) · [Korean controls #1276](https://github.com/AlkaidLab/foundation-sunshine/pull/1276) · [AppEditor #1543](https://github.com/AlkaidLab/foundation-sunshine/pull/1543) · [Dec 23 prerelease](https://github.com/AlkaidLab/foundation-sunshine/releases/tag/v2026.1223.62735.%E6%9D%82%E9%B1%BC) |
 
-**PRs merged directly: 34.** [Full contribution history](history/README.md) includes projects, open work, and closed PRs.
+**PRs merged directly: 35.** [Full contribution history](history/README.md) includes projects, open work, and closed PRs.
 
 <!-- This file is rendered from data/contributions.json. -->
