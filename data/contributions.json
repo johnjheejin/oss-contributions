@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-24T01:36:27.000Z",
+  "lastChangedAt": "2026-12-25T04:49:01.000Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -131,6 +131,58 @@
   ],
   "contributions": [
     {
+      "id": "github:L1M80/porta#155",
+      "repository": "github:L1M80/porta",
+      "type": "docs",
+      "summary": "Clarify how to start the development UI for LAN access and distinguish the UI and proxy ports.",
+      "pullRequest": {
+        "number": 155,
+        "url": "https://github.com/L1M80/porta/pull/155",
+        "title": "docs: clarify LAN access to the dev UI",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "develop",
+        "createdAt": "2026-12-25T04:47:54Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-25T04:49:01.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "Package builds, lint and 367 tests passed on Windows. A separate LAN device was not tested. https://github.com/L1M80/porta/pull/155",
+          "Branch naming and title checks passed on 55677673. https://github.com/L1M80/porta/actions/runs/51727010116"
+        ]
+      }
+    },
+    {
+      "id": "github:qiin2333/moonlight-vplus#1101",
+      "repository": "github:qiin2333/moonlight-vplus",
+      "type": "fix",
+      "summary": "Translate the 10-bit SDR setting, its description and the 8-bit fallback message into Korean.",
+      "pullRequest": {
+        "number": 1101,
+        "url": "https://github.com/qiin2333/moonlight-vplus/pull/1101",
+        "title": "Localize the 10-bit SDR setting and fallback message in Korean",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "master",
+        "createdAt": "2026-12-25T04:47:47Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-25T04:49:01.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "Both debug APKs contained the three Korean strings and unchanged English defaults. Each variant passed 14 related tests and lint with no findings on the new file. No on-device test. https://github.com/qiin2333/moonlight-vplus/pull/1101",
+          "Android CI required approval for b706cbd8 on December 25. https://github.com/qiin2333/moonlight-vplus/actions/runs/51726997682"
+        ]
+      }
+    },
+    {
       "id": "github:qiin2333/moonlight-vplus#1098",
       "repository": "github:qiin2333/moonlight-vplus",
       "type": "fix",
@@ -178,7 +230,7 @@
         "checks": [
           "Devin reported 16 focused and all 908 Web UI tests passing and checked the search interaction in Chrome at 390 px with a mocked host. No live host or GPU test. A fresh URL with a focus fragment remains a separate unchanged case. https://github.com/AlkaidLab/foundation-sunshine/pull/1769",
           "All four Web UI shards and the CI gate passed on 9aa81f9; Windows was skipped. https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51482088155",
-          "CodeRabbit suggested checking the expanded state explicitly because collapsed rows can remain in the DOM. https://github.com/AlkaidLab/foundation-sunshine/pull/1769#pullrequestreview-6489458024"
+          "The updated test closes the panel and verifies that restoring focus reopens it. All four Web UI shards and the CI gate passed on 4557ed2; Windows was skipped. https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51724300476"
         ]
       }
     },
@@ -708,6 +760,7 @@
       "validation": {
         "status": "partial",
         "checks": [
+          "After merging master, 02a5cbe passed Windows workspace tests, Clippy, rustdoc and Wasm checks. The merged candidate was not retested on hardware. Hosted CI required approval. https://github.com/AprilNEA/OpenLogi/actions/runs/51723893043",
           "The PR author reports that, on Windows with a physical MX Vertical, an injected watcher panic closed the original event stream with no fresh snapshot in 14.1 seconds; the patched agent published a fresh snapshot within 5.0 seconds without restarting the GUI or agent. An ordinary USB replug did not trigger the panic: https://github.com/AprilNEA/OpenLogi/pull/2838#testing",
           "The PR author reports that the focused replay failed on the original code and passed on the patch, and that 241 device and 27 agent inventory tests passed on Windows. The wider run passed 3,111 tests after excluding 14 Flow loopback timeouts also reproduced on the unmodified base: https://github.com/AprilNEA/OpenLogi/pull/2838#testing",
           "At the 2026-12-15 UTC check, the published head 367c1dc802ef8643f5dfe1cbe326d0fe3dc2623a had no GitHub check runs or commit statuses. The upstream CI and four Build workflow runs were marked action_required with no jobs, so there was no hosted pass or failure: https://github.com/AprilNEA/OpenLogi/actions/runs/49454034300 and https://github.com/AprilNEA/OpenLogi/actions/runs/49546168199"
