@@ -26,6 +26,40 @@ function repositoryFromSearchItem(item) {
   return htmlMatch?.[1] ?? null;
 }
 
+// Search can return HTTP 200 for a partial result or shift items between pages.
+export async function collectSearchResults(fetchPage, contributor) {
+  const items = new Map();
+  const pullRequests = new Set();
+  let expected;
+  for (let page = 1; page <= 10; page += 1) {
+    const result = await fetchPage(page);
+    const total = result?.total_count;
+    if (result?.incomplete_results !== false || !Array.isArray(result.items)
+        || !Number.isSafeInteger(total) || total < 0 || total > 1000) {
+      throw new Error('Incomplete GitHub PR search or result limit exceeded; cannot certify coverage.');
+    }
+    expected ??= total;
+    if (total !== expected) throw new Error('GitHub PR count changed during discovery; retry.');
+    for (const item of result.items) {
+      const repository = repositoryFromSearchItem(item);
+      const login = item?.user?.login;
+      const key = `${repository?.toLowerCase()}#${item?.number}`;
+      if (!Number.isSafeInteger(item?.id) || item.id <= 0 || items.has(item.id)
+          || !repository || !REPOSITORY_PATTERN.test(repository) || pullRequests.has(key)
+          || !Number.isSafeInteger(item.number) || item.number <= 0
+          || typeof login !== 'string' || !login.trim()
+          || (contributor && login.toLowerCase() !== contributor.toLowerCase())) {
+        throw new Error('Duplicate or invalid GitHub PR search result; retry discovery.');
+      }
+      pullRequests.add(key);
+      items.set(item.id, item);
+    }
+    if (items.size === expected) return [...items.values()];
+    if (items.size > expected || result.items.length < 100) break;
+  }
+  throw new Error('GitHub PR search ended before all results were accounted for.');
+}
+
 export function findUntrackedExternalPullRequests(registry, searchItems, contributor, excludedRepositories = []) {
   validateRegistry(registry);
   if (!Array.isArray(searchItems)) throw new Error('GitHub search items must be an array');

@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "check": "node scripts/check.mjs",
+    "verify": "npm test && npm run check",
     "discover": "node scripts/discover.mjs",
     "render": "node scripts/render-readme.mjs",
     "sync": "node scripts/sync.mjs",

@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { renderLedgerPages } from './lib/registry.mjs';
+import { hasPrivateReference } from './lib/ledger-files.mjs';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const registryPath = path.join(repoRoot, 'data', 'contributions.json');
@@ -10,24 +11,22 @@ const registry = JSON.parse(registryText);
 const expectedPages = renderLedgerPages(registry);
 const errors = [];
 
-const forbiddenLocalPathPatterns = [
-  /[A-Za-z]:\\/u,
-  /file:\/\//iu,
-  /\/Users\//u,
-  /\/home\//u,
-];
-for (const pattern of forbiddenLocalPathPatterns) {
-  if (pattern.test(registryText)) errors.push(`registry contains a local path matching ${pattern}`);
+function checkPublicText(file, content) {
+  if (hasPrivateReference(content)) errors.push(`${file} contains a local path or private work link`);
 }
+checkPublicText('data/contributions.json', JSON.stringify(registry));
 
 for (const repository of registry.repositories) {
   const projectPath = path.join(repoRoot, repository.projectPage);
   if (!fs.statSync(projectPath, { throwIfNoEntry: false })?.isFile()) {
     errors.push(`missing project page: ${repository.projectPage}`);
+  } else {
+    checkPublicText(repository.projectPage, fs.readFileSync(projectPath, 'utf8'));
   }
 }
 
 for (const [relativePath, expected] of Object.entries(expectedPages)) {
+  checkPublicText(relativePath, expected);
   const pagePath = path.join(repoRoot, relativePath);
   if (!fs.statSync(pagePath, { throwIfNoEntry: false })?.isFile()) {
     errors.push(`missing generated page: ${relativePath}`);

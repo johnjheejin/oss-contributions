@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
+  collectSearchResults,
   findUntrackedExternalPullRequests,
   validateRegistry,
 } from './lib/registry.mjs';
@@ -17,29 +18,21 @@ const headers = {
 };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
-async function fetchAuthoredPullRequests() {
-  const items = [];
-  const query = `is:pr author:${contributor}`;
-  for (let page = 1; page <= 10; page += 1) {
-    const url = new URL('https://api.github.com/search/issues');
-    url.searchParams.set('q', query);
-    url.searchParams.set('sort', 'updated');
-    url.searchParams.set('order', 'desc');
-    url.searchParams.set('per_page', '100');
-    url.searchParams.set('page', String(page));
-    const response = await fetch(url, { headers });
-    if (!response.ok) {
-      const body = await response.text();
-      throw new Error(`GitHub pull request discovery failed: ${response.status} ${body}`);
-    }
-    const payload = await response.json();
-    items.push(...payload.items);
-    if (items.length >= payload.total_count || payload.items.length < 100) break;
+const searchItems = await collectSearchResults(async (page) => {
+  const query = `is:pr is:public author:${contributor}`;
+  const url = new URL('https://api.github.com/search/issues');
+  url.searchParams.set('q', query);
+  // New comments and reviews should not move PRs across page boundaries.
+  url.searchParams.set('sort', 'created');
+  url.searchParams.set('order', 'asc');
+  url.searchParams.set('per_page', '100');
+  url.searchParams.set('page', String(page));
+  const response = await fetch(url, { headers });
+  if (!response.ok) {
+    throw new Error(`GitHub pull request discovery failed: ${response.status}`);
   }
-  return items;
-}
-
-const searchItems = await fetchAuthoredPullRequests();
+  return response.json();
+}, contributor);
 const excludedRepositories = (process.env.DISCOVERY_EXCLUDED_REPOSITORIES || '')
   .split(/[\s,]+/u)
   .filter(Boolean);
@@ -48,7 +41,12 @@ if (missing.length === 0) {
   console.log(`Contribution discovery passed: ${contributor} has no untracked external pull requests within the public ledger scope.`);
 } else {
   console.error(`Untracked external pull requests found (${missing.length}):`);
-  for (const item of missing) console.error(`- ${item.id} ${item.url}`);
+  // Public Actions logs must not disclose an accidentally omitted exclusion.
+  if (process.env.GITHUB_ACTIONS === 'true') {
+    console.error('Review the exclusion list and run discovery locally to inspect the records.');
+  } else {
+    for (const item of missing) console.error(`- ${item.id} ${item.url}`);
+  }
   console.error('Add each public contribution and its project page before the next successful audit.');
   process.exitCode = 1;
 }

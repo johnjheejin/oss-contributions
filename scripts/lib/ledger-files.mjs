@@ -2,6 +2,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { renderLedgerPages } from './registry.mjs';
 
+export function hasPrivateReference(text) {
+  return /(?:^|[\s("'\x60<=\[])(?:[a-z]:[\\/]|\/(?:Users|home)\/)/imu.test(text)
+    || /(?:file|codex):\/\/|(?:^|\W)\.private(?=$|[\\/?#\s)>\]"'\x60])|\bapp\.devin\.ai\b/imu.test(text);
+}
+
 export function writeLedgerPages(repoRoot, registry) {
   const changedFiles = [];
   for (const [relativePath, rendered] of Object.entries(renderLedgerPages(registry))) {

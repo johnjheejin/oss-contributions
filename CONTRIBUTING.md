@@ -11,14 +11,15 @@ This repository tracks public upstream contributions. It does not mirror upstrea
 5. Run:
 
    ```sh
-   npm test
    npm run render
-   npm run check
+   npm run verify
    ```
 
-Commit both generated pages (`README.md` and `history/README.md`) when the registry changes. Keep selected work on the front page limited to changes that landed upstream; draft, open, and closed records remain in the full history.
+`npm run verify` runs the tests and checks the existing files offline without regenerating them. Commit both generated pages (`README.md` and `history/README.md`) when the registry changes. Keep selected work on the front page limited to changes that landed upstream; draft, open, and closed records remain in the full history.
 
-The scheduled workflow also runs `npm run discover`. It searches public pull requests authored by `johnjheejin`, excludes repositories owned by the same account, and fails when an in-scope external pull request has no stable registry record.
+Before pushing lifecycle updates, the scheduled workflow runs `npm run discover`. It searches public pull requests authored by `johnjheejin`, excludes repositories owned by the same account, and stops if an in-scope external pull request has no stable registry record. Retry partial or inconsistent search results; if the search exceeds 1,000 results, split the search before relying on it. Resolve missing records and rerun the audit before publishing pending updates.
+
+Validation describes the checks listed on a record. A local pass is not evidence that upstream CI ran. Record approval-gated jobs separately, and distinguish a merged change from inclusion in a tagged release.
 
 Personal work may be excluded from the public ledger with the `DISCOVERY_EXCLUDED_REPOSITORIES` Actions secret (comma- or whitespace-separated upstream `owner/repo` values). Set the same environment variable for local discovery. Excluded names are not stored in the registry or printed by discovery; all other external contributions remain audited.
 

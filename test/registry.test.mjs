@@ -1,12 +1,80 @@
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
 import test from 'node:test';
+import { hasPrivateReference } from '../scripts/lib/ledger-files.mjs';
 import {
+  collectSearchResults,
   findUntrackedExternalPullRequests,
   mergePullRequest,
   normalizePullRequest,
   renderLedgerPages,
   validateRegistry,
 } from '../scripts/lib/registry.mjs';
+
+test('public pages exclude local paths and internal work links', () => {
+  for (const ref of ['C:\\work', '/Users/test', '/home/test', 'file:///tmp/x',
+    'codex://threads/example', '../.private/example', '[internal](.private)',
+    '[local](C:/work/test)', '{"path":".private"}',
+    'https://app.devin.ai/sessions/example', '[work](https://app.devin.ai)']) {
+    assert.equal(hasPrivateReference(ref), true, ref);
+  }
+  assert.equal(hasPrivateReference('https://github.com/example/project/pull/7'), false);
+  assert.equal(hasPrivateReference('https://api.github.com/users/example/repos'), false);
+  assert.equal(hasPrivateReference('[Home](https://example.org/home/docs)'), false);
+});
+
+test('discovery accounts for every unique result across pages', async () => {
+  const items = Array.from({ length: 101 }, (_, i) => ({
+    id: i + 1, number: i + 1, repository_url: 'https://api.github.com/repos/example/project',
+    user: { login: 'contributor' },
+  }));
+  const page = (n) => ({ total_count: 101, incomplete_results: false,
+    items: items.slice((n - 1) * 100, n * 100) });
+  assert.deepEqual(await collectSearchResults(page), items);
+  await assert.rejects(collectSearchResults(() => page(1)), /Duplicate/);
+  await assert.rejects(collectSearchResults(n => ({ ...page(n), total_count: 100 + n })), /changed/);
+});
+
+test('incomplete searches never pass as a clean audit', async () => {
+  const empty = { total_count: 0, incomplete_results: false, items: [] };
+  assert.deepEqual(await collectSearchResults(() => empty), []);
+  for (const change of [{ incomplete_results: true }, { total_count: 1001 }, { total_count: 1 }]) {
+    await assert.rejects(collectSearchResults(() => ({ ...empty, ...change })), /search/);
+  }
+});
+
+test('invalid or out-of-scope hits cannot silently count towards coverage', async () => {
+  const hit = { id: 1, number: 2, user: { login: 'Author' },
+    repository_url: 'https://api.github.com/repos/example/project' };
+  const collect = (...items) => collectSearchResults(() => ({
+    total_count: items.length, incomplete_results: false, items,
+  }), 'author');
+  assert.deepEqual(await collect(hit), [hit]);
+  for (const invalid of [{ id: 0 }, { number: 0 }, { user: { login: 'other' } }, { user: null }]) {
+    await assert.rejects(collect({ ...hit, ...invalid }), /invalid/);
+  }
+  await assert.rejects(collect(hit, { ...hit, id: 3 }), /Duplicate/);
+});
+
+test('Actions stops on missing records without naming them in public logs', () => {
+  const script = new URL('../scripts/discover.mjs', import.meta.url);
+  const { status, stderr, stdout } = spawnSync(process.execPath, ['--input-type=module', '-e', `
+    globalThis.fetch = async url => {
+      if (url.searchParams.get('q') !== 'is:pr is:public author:tester') throw Error('wrong scope');
+      return Response.json({ total_count: 1, incomplete_results: false, items: [
+        { id: 1, number: 3, user: {login: 'tester'},
+          repository_url: 'https://api.github.com/repos/example/omitted-record' }
+      ] });
+    };
+    await import(${JSON.stringify(script.href)});
+  `], {
+    encoding: 'utf8',
+    env: { GITHUB_ACTIONS: 'true', CONTRIBUTOR_LOGIN: 'tester' },
+  });
+  assert.equal(status, 1);
+  assert.match(stderr, /Untracked external pull requests found \(1\)/);
+  assert.doesNotMatch(stdout + stderr, /omitted-record/);
+});
 
 function fixture() {
   return {
