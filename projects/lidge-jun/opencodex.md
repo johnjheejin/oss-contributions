@@ -16,6 +16,8 @@ On December 22, 2026, the maintainer [confirmed the change landed](https://githu
 
 The follow-up [#10079](https://github.com/lidge-jun/opencodex/pull/10079) distinguishes an explicit empty list (`[]`) from inherited settings (`-`) in the `list-custom` table. It leaves JSON output and stored settings unchanged.
 
+The companion [#10200](https://github.com/lidge-jun/opencodex/pull/10200) explains how to specify reasoning options in `models add` help and the Korean CLI reference. It includes a regression test for the help text.
+
 ## Custom gateway documentation
 
 | Stable ID | Original pull request | Upstream outcome |

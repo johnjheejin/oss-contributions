@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-25T04:49:01.000Z",
+  "lastChangedAt": "2026-12-26T06:31:45.000Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -245,18 +245,21 @@
         "title": "docs(cli): align models add usage and the Korean reference with reasoning options",
         "author": "johnjheejin",
         "state": "open",
-        "draft": true,
+        "draft": false,
         "base": "dev",
         "createdAt": "2026-12-24T01:24:06Z",
         "mergedAt": null,
         "closedAt": null,
-        "lastChangedAt": "2026-12-24T01:36:27.000Z"
+        "lastChangedAt": "2026-12-26T06:28:26.000Z"
       },
       "validation": {
         "status": "partial",
         "checks": [
           "Devin reported 114 focused CLI tests, type checking and an 847-page docs build passing on the initial submission; the docs build emitted warnings. The full suite, packaged binary and browser rendering were not tested. https://github.com/lidge-jun/opencodex/pull/10200",
-          "The regression test added in 0fc68dd failed on the original base. Devin verified 115 focused CLI tests and type checking with the fix. GitHub hygiene, labeling and target checks passed; ci-labels was skipped. https://github.com/lidge-jun/opencodex/actions/runs/51484269490"
+          "The regression test added in 0fc68dd failed on the original base. Devin verified 115 focused CLI tests and type checking with the fix. GitHub hygiene, labeling and target checks passed; ci-labels was skipped. https://github.com/lidge-jun/opencodex/actions/runs/51484269490",
+          "On 5bd7afd5 (dev d1197581), Devin reported 170 passing tests (115 CLI and 55 Spanish documentation), no type errors across 3,094 files, an 847-page docs build and a clean diff check. The full suite was not run. https://github.com/lidge-jun/opencodex/pull/10200",
+          "December 26, 2026: all four readiness items were checked and PR gates passed. The repository marked the PR ready for review. https://github.com/lidge-jun/opencodex/actions/runs/51909410849",
+          "Cross-platform CI and Catalog async contracts required approval on 5bd7afd5 as of December 26, 2026. Neither ran any jobs. https://github.com/lidge-jun/opencodex/pull/10200/checks"
         ]
       }
     },
@@ -355,14 +358,16 @@
         "createdAt": "2026-12-22T12:16:23Z",
         "mergedAt": null,
         "closedAt": null,
-        "lastChangedAt": "2026-12-23T00:34:19.000Z"
+        "lastChangedAt": "2026-12-26T06:28:18.000Z"
       },
       "validation": {
         "status": "partial",
         "checks": [
           "On the tree matching b74a272, Devin reported 183 focused CLI tests, type checking and the docs build passing. The full suite was not run. https://github.com/lidge-jun/opencodex/pull/10079",
-          "Cross-platform CI required approval on December 23: https://github.com/lidge-jun/opencodex/actions/runs/51209180945",
-          "The review readiness gate accepted all four checks for b74a272. https://github.com/lidge-jun/opencodex/pull/10079#issuecomment-7950512151"
+          "A Cross-platform CI rerun on b74a272 failed the Spanish CLI documentation check: the reference omitted ocx models list-custom. https://github.com/lidge-jun/opencodex/actions/runs/51209180945/job/160404226968",
+          "On a0f9a356 (dev d1197581), Devin reported 238 passing tests (183 CLI and 55 Spanish documentation), no type errors across 3,094 files, an 847-page docs build and a clean diff check. The full suite was not run. https://github.com/lidge-jun/opencodex/pull/10079",
+          "December 26, 2026: all four readiness items were checked and PR gates passed. The repository marked the PR ready for review. https://github.com/lidge-jun/opencodex/actions/runs/51909211481",
+          "Cross-platform CI and Catalog async contracts required approval on a0f9a356 as of December 26, 2026. Neither ran any jobs. https://github.com/lidge-jun/opencodex/pull/10079/checks"
         ]
       }
     },
