@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-26T06:31:45.000Z",
+  "lastChangedAt": "2026-12-26T14:12:35.000Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -130,6 +130,59 @@
     }
   ],
   "contributions": [
+    {
+      "id": "github:AlkaidLab/foundation-sunshine#1777",
+      "repository": "github:AlkaidLab/foundation-sunshine",
+      "type": "fix",
+      "summary": "Keep a zero log size limit visible instead of displaying the default value.",
+      "pullRequest": {
+        "number": 1777,
+        "url": "https://github.com/AlkaidLab/foundation-sunshine/pull/1777",
+        "title": "Fix the log size limit showing 50 after entering 0",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "master",
+        "createdAt": "2026-12-26T12:19:25Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-26T14:12:35.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The PR reports 978 Web UI tests, lint and build passing in isolation, and a Chrome before/after check with a mock host, not a live Sunshine instance. https://github.com/AlkaidLab/foundation-sunshine/pull/1777",
+          "All four Web UI shards and the CI gate passed on 0cb9df2c; Windows was skipped. https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51946738259"
+        ]
+      }
+    },
+    {
+      "id": "github:AlkaidLab/foundation-ui#123",
+      "repository": "github:AlkaidLab/foundation-ui",
+      "type": "fix",
+      "summary": "Allow arrow-key selection among the clock faces in Appearance with a single tab stop.",
+      "pullRequest": {
+        "number": 123,
+        "url": "https://github.com/AlkaidLab/foundation-ui/pull/123",
+        "title": "Let arrow keys select the clock face in Appearance",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "main",
+        "createdAt": "2026-12-26T12:19:35Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-26T14:12:35.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The PR reports 2,443 tests passed and three skipped, plus a Chromium keyboard check for the 15 clock faces. Screen reader behavior was not tested. https://github.com/AlkaidLab/foundation-ui/pull/123",
+          "In a separate four-way parallel run, the same three tests failed on the baseline and the PR branch. All three new keyboard tests passed.",
+          "Upstream CI for d2b915fc was awaiting approval on December 26, with no jobs started. https://github.com/AlkaidLab/foundation-ui/actions/runs/51946756656"
+        ]
+      }
+    },
     {
       "id": "github:L1M80/porta#155",
       "repository": "github:L1M80/porta",

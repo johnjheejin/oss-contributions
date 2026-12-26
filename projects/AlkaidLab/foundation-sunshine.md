@@ -8,6 +8,10 @@ Foundation Sunshine is a fork of Sunshine, a self-hosted game-streaming host for
 
 The [December 23 prerelease](https://github.com/AlkaidLab/foundation-sunshine/releases/tag/v2026.1223.62735.%E6%9D%82%E9%B1%BC) credits both the minimum FPS tooltip (#1763) and the DualSense option (#1757). This is prerelease evidence, not a stable release or device test.
 
+## Zero log size limit
+
+[PR #1777](https://github.com/AlkaidLab/foundation-sunshine/pull/1777) keeps a zero log size limit visible in the row and edit button. The PR reports 978 Web UI tests, lint and build passing in isolation and a Chrome before/after check with a mock host, not a live Sunshine instance. [Four Web UI shards and the CI gate passed](https://github.com/AlkaidLab/foundation-sunshine/actions/runs/51946738259); Windows was skipped.
+
 ## Disconnecting without closing the app
 
 [PR #1767](https://github.com/AlkaidLab/foundation-sunshine/pull/1767) translates the option to close the app on disconnect. With the option off, a tracked app can keep running. Entries without a tracked process, such as Desktop, need a new streaming session.
