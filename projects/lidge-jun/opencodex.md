@@ -18,6 +18,8 @@ The follow-up [#10079](https://github.com/lidge-jun/opencodex/pull/10079) distin
 
 The companion [#10200](https://github.com/lidge-jun/opencodex/pull/10200) explains how to specify reasoning options in `models add` help and the Korean CLI reference. It includes a regression test for the help text.
 
+Both original PRs were closed without a direct merge on December 27, 2026. The maintainer carried both changes into `dev` in [#10291](https://github.com/lidge-jun/opencodex/pull/10291), preserving co-author credit in the [squash commit](https://github.com/lidge-jun/opencodex/commit/9e016c732f340171352bd16e5dc3774b0ab88f1f). See the maintainer's notes on [#10079](https://github.com/lidge-jun/opencodex/pull/10079#issuecomment-8108235709) and [#10200](https://github.com/lidge-jun/opencodex/pull/10200#issuecomment-8108235694).
+
 ## Custom gateway documentation
 
 | Stable ID | Original pull request | Upstream outcome |

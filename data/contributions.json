@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-26T14:12:35.000Z",
+  "lastChangedAt": "2026-12-27T03:39:52.000Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -127,9 +127,77 @@
       "forkUrl": "https://github.com/johnjheejin/vs-ir-eval",
       "projectPage": "projects/VScommonBot/vs-ir-eval.md",
       "visibility": "public"
+    },
+    {
+      "id": "github:exelban/stats",
+      "upstream": "exelban/stats",
+      "upstreamUrl": "https://github.com/exelban/stats",
+      "fork": "johnjheejin/stats",
+      "forkUrl": "https://github.com/johnjheejin/stats",
+      "projectPage": "projects/exelban/stats.md",
+      "visibility": "public"
+    },
+    {
+      "id": "github:m1k1o/neko",
+      "upstream": "m1k1o/neko",
+      "upstreamUrl": "https://github.com/m1k1o/neko",
+      "fork": "johnjheejin/neko",
+      "forkUrl": "https://github.com/johnjheejin/neko",
+      "projectPage": "projects/m1k1o/neko.md",
+      "visibility": "public"
     }
   ],
   "contributions": [
+    {
+      "id": "github:exelban/stats#3836",
+      "repository": "github:exelban/stats",
+      "type": "fix",
+      "summary": "Clarify Korean labels for speed display, electrical power and Wi-Fi noise.",
+      "pullRequest": {
+        "number": 3836,
+        "url": "https://github.com/exelban/stats/pull/3836",
+        "title": "Clarify Korean labels for power, Wi-Fi noise and speed units",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "master",
+        "createdAt": "2026-12-26T19:09:07Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-27T03:39:52.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The PR reports 534 matching English and Korean localization keys with no duplicate keys or format-token differences. Layout was not checked on macOS. https://github.com/exelban/stats/pull/3836"
+        ]
+      }
+    },
+    {
+      "id": "github:m1k1o/neko#774",
+      "repository": "github:m1k1o/neko",
+      "type": "fix",
+      "summary": "Keep the private-mode banner and header controls visible at a 320 CSS pixel viewport.",
+      "pullRequest": {
+        "number": 774,
+        "url": "https://github.com/m1k1o/neko/pull/774",
+        "title": "Keep the private mode banner visible at 320px",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "master",
+        "createdAt": "2026-12-26T19:10:55Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-27T03:39:52.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The PR reports a mocked Chromium before/after check at 320 CSS pixels with the English fallback and an injected Korean string; the patched layout also fit with file transfer disabled. No live server or physical device was tested. The separate 280px overflow and Korean word breaks were not addressed. https://github.com/m1k1o/neko/pull/774"
+        ]
+      }
+    },
     {
       "id": "github:AlkaidLab/foundation-sunshine#1777",
       "repository": "github:AlkaidLab/foundation-sunshine",
@@ -297,13 +365,18 @@
         "url": "https://github.com/lidge-jun/opencodex/pull/10200",
         "title": "docs(cli): align models add usage and the Korean reference with reasoning options",
         "author": "johnjheejin",
-        "state": "open",
+        "state": "closed",
         "draft": false,
         "base": "dev",
         "createdAt": "2026-12-24T01:24:06Z",
         "mergedAt": null,
-        "closedAt": null,
-        "lastChangedAt": "2026-12-26T06:28:26.000Z"
+        "closedAt": "2026-12-27T01:08:30Z",
+        "lastChangedAt": "2026-12-27T01:08:30.000Z"
+      },
+      "landedVia": {
+        "number": 10291,
+        "commit": "9e016c732f340171352bd16e5dc3774b0ab88f1f",
+        "commentId": "8108235694"
       },
       "validation": {
         "status": "partial",
@@ -405,13 +478,18 @@
         "url": "https://github.com/lidge-jun/opencodex/pull/10079",
         "title": "fix(cli): show explicitly empty reasoning efforts in list-custom",
         "author": "johnjheejin",
-        "state": "open",
+        "state": "closed",
         "draft": false,
         "base": "dev",
         "createdAt": "2026-12-22T12:16:23Z",
         "mergedAt": null,
-        "closedAt": null,
-        "lastChangedAt": "2026-12-26T06:28:18.000Z"
+        "closedAt": "2026-12-27T01:08:30Z",
+        "lastChangedAt": "2026-12-27T01:08:30.000Z"
+      },
+      "landedVia": {
+        "number": 10291,
+        "commit": "9e016c732f340171352bd16e5dc3774b0ab88f1f",
+        "commentId": "8108235709"
       },
       "validation": {
         "status": "partial",
