@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-27T03:39:52.000Z",
+  "lastChangedAt": "2026-12-27T10:54:47.000Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -145,9 +145,44 @@
       "forkUrl": "https://github.com/johnjheejin/neko",
       "projectPage": "projects/m1k1o/neko.md",
       "visibility": "public"
+    },
+    {
+      "id": "github:the-via/app",
+      "upstream": "the-via/app",
+      "upstreamUrl": "https://github.com/the-via/app",
+      "fork": "johnjheejin/app",
+      "forkUrl": "https://github.com/johnjheejin/app",
+      "projectPage": "projects/the-via/app.md",
+      "visibility": "public"
     }
   ],
   "contributions": [
+    {
+      "id": "github:the-via/app#448",
+      "repository": "github:the-via/app",
+      "type": "fix",
+      "summary": "Clarify that the OK-1 macOS and Windows Fn layers are active only while the key is held.",
+      "pullRequest": {
+        "number": 448,
+        "url": "https://github.com/the-via/app/pull/448",
+        "title": "fix(i18n): clarify momentary behavior of OK-1 Fn keys in Korean",
+        "author": "johnjheejin",
+        "state": "open",
+        "draft": false,
+        "base": "main",
+        "createdAt": "2026-12-27T07:47:04Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "lastChangedAt": "2026-12-27T07:47:04.000Z"
+      },
+      "validation": {
+        "status": "partial",
+        "checks": [
+          "The PR reports parsing the Korean locale as JSON and checking the diff for whitespace errors. https://github.com/the-via/app/pull/448",
+          "The PR Build workflow was awaiting maintainer approval on December 27, 2026; no jobs ran. https://github.com/the-via/app/actions/runs/52077087724"
+        ]
+      }
+    },
     {
       "id": "github:exelban/stats#3836",
       "repository": "github:exelban/stats",
@@ -158,13 +193,13 @@
         "url": "https://github.com/exelban/stats/pull/3836",
         "title": "Clarify Korean labels for power, Wi-Fi noise and speed units",
         "author": "johnjheejin",
-        "state": "open",
+        "state": "merged",
         "draft": false,
         "base": "master",
         "createdAt": "2026-12-26T19:09:07Z",
-        "mergedAt": null,
-        "closedAt": null,
-        "lastChangedAt": "2026-12-27T03:39:52.000Z"
+        "mergedAt": "2026-12-27T10:54:47Z",
+        "closedAt": "2026-12-27T10:54:47Z",
+        "lastChangedAt": "2026-12-27T10:54:47.000Z"
       },
       "validation": {
         "status": "partial",

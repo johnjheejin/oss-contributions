@@ -20,6 +20,8 @@ The companion [#10200](https://github.com/lidge-jun/opencodex/pull/10200) explai
 
 Both original PRs were closed without a direct merge on December 27, 2026. The maintainer carried both changes into `dev` in [#10291](https://github.com/lidge-jun/opencodex/pull/10291), preserving co-author credit in the [squash commit](https://github.com/lidge-jun/opencodex/commit/9e016c732f340171352bd16e5dc3774b0ab88f1f). See the maintainer's notes on [#10079](https://github.com/lidge-jun/opencodex/pull/10079#issuecomment-8108235709) and [#10200](https://github.com/lidge-jun/opencodex/pull/10200#issuecomment-8108235694).
 
+[v2.100.38](https://github.com/lidge-jun/opencodex/releases/tag/v2.100.38) lists #10291 in the release notes, and the [release tag includes the credited commit](https://github.com/lidge-jun/opencodex/compare/v2.100.38...9e016c732f340171352bd16e5dc3774b0ab88f1f). The released binaries were not tested.
+
 ## Custom gateway documentation
 
 | Stable ID | Original pull request | Upstream outcome |
