@@ -2,11 +2,11 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **75** across **16** projects. Registry last changed: 2026-12-27T03:39:52.000Z.
+Tracked authored PRs: **76** across **17** projects. Registry last changed: 2026-12-27T10:54:47.000Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
-## Merged directly (35)
+## Merged directly (36)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
@@ -33,6 +33,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [companyjupiter/quarkify](https://github.com/companyjupiter/quarkify) | [#30 test: limit npm test to test files](https://github.com/companyjupiter/quarkify/pull/30) | test | ✅ 4 checks |
 | [companyjupiter/quarkify](https://github.com/companyjupiter/quarkify) | [#31 chore: remove unused Puppeteer dependency](https://github.com/companyjupiter/quarkify/pull/31) | maintenance | ✅ 5 checks |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#5 feat(windows): add native Claude, Fable, and Codex tray app](https://github.com/dennykim123/claude-codex-battery/pull/5) | feature | ✅ 9 checks |
+| [exelban/stats](https://github.com/exelban/stats) | [#3836 Clarify Korean labels for power, Wi-Fi noise and speed units](https://github.com/exelban/stats/pull/3836) | fix | partial · 1 checks |
 | [L1M80/porta](https://github.com/L1M80/porta) | [#99 feat(web): sort workspaces by recency and expose workspace-less conversations](https://github.com/L1M80/porta/pull/99) | feature | ✅ 3 checks |
 | [L1M80/porta](https://github.com/L1M80/porta) | [#100 fix(proxy): cap recent conversations to prevent LS thrashing](https://github.com/L1M80/porta/pull/100) | fix | ✅ 3 checks |
 | [L1M80/porta](https://github.com/L1M80/porta) | [#102 feat(web): group conversations by project name using desktop metadata fallback](https://github.com/L1M80/porta/pull/102) | feature | ✅ 1 checks |
@@ -77,13 +78,13 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#8 fix(windows): preserve provider status when rows are hidden](https://github.com/dennykim123/claude-codex-battery/pull/8) | fix | ✅ 4 checks |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#10 feat(windows): add built-in mascot picker](https://github.com/dennykim123/claude-codex-battery/pull/10) | feature | ✅ 7 checks |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#15 fix(windows): skip expired Codex fallback windows](https://github.com/dennykim123/claude-codex-battery/pull/15) | fix | ✅ 1 checks |
-| [exelban/stats](https://github.com/exelban/stats) | [#3836 Clarify Korean labels for power, Wi-Fi noise and speed units](https://github.com/exelban/stats/pull/3836) | fix | partial · 1 checks |
 | [L1M80/porta](https://github.com/L1M80/porta) | [#155 docs: clarify LAN access to the dev UI](https://github.com/L1M80/porta/pull/155) | docs | partial · 2 checks |
 | [m1k1o/neko](https://github.com/m1k1o/neko) | [#774 Keep the private mode banner visible at 320px](https://github.com/m1k1o/neko/pull/774) | fix | partial · 1 checks |
 | [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) | [#1667 Clarify when the Guide button appears in the L3/R3 layout](https://github.com/moonlight-stream/moonlight-android/pull/1667) | fix | partial · 2 checks |
 | [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1093 Translate the floating ball’s triple-tap setting into Korean](https://github.com/qiin2333/moonlight-vplus/pull/1093) | fix | partial · 2 checks |
 | [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1096 Translate the touchpad swipe direction setting into Korean](https://github.com/qiin2333/moonlight-vplus/pull/1096) | fix | partial · 2 checks |
 | [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1101 Localize the 10-bit SDR setting and fallback message in Korean](https://github.com/qiin2333/moonlight-vplus/pull/1101) | fix | partial · 2 checks |
+| [the-via/app](https://github.com/the-via/app) | [#448 fix(i18n): clarify momentary behavior of OK-1 Fn keys in Korean](https://github.com/the-via/app/pull/448) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#4 문서·프롬프트 템플릿의 데이터 전송 안내와 Do Gap 섹션 정리](https://github.com/VScommonBot/vs-ir-eval/pull/4) | docs | partial · 1 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#5 fix(web-app): 루트 프롬프트를 우선 읽고 두 전송 경로에 맞춰 동의 문구 수정](https://github.com/VScommonBot/vs-ir-eval/pull/5) | fix | partial · 2 checks |
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [#6 평가 흐름(SKILL.md 및 프롬프트)에 scripts/ir_calc.py 실행 단계 추가](https://github.com/VScommonBot/vs-ir-eval/pull/6) | feature | partial · 1 checks |
@@ -139,6 +140,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [VScommonBot/vs-ir-eval](https://github.com/VScommonBot/vs-ir-eval) | [johnjheejin/vs-ir-eval](https://github.com/johnjheejin/vs-ir-eval) | [3](../projects/VScommonBot/vs-ir-eval.md) |
 | [exelban/stats](https://github.com/exelban/stats) | [johnjheejin/stats](https://github.com/johnjheejin/stats) | [1](../projects/exelban/stats.md) |
 | [m1k1o/neko](https://github.com/m1k1o/neko) | [johnjheejin/neko](https://github.com/johnjheejin/neko) | [1](../projects/m1k1o/neko.md) |
+| [the-via/app](https://github.com/the-via/app) | [johnjheejin/app](https://github.com/johnjheejin/app) | [1](../projects/the-via/app.md) |
 
 ## Linking model
 
