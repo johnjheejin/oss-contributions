@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-27T10:54:47.000Z",
+  "lastChangedAt": "2026-12-28T09:52:17.778Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -405,8 +405,8 @@
         "base": "dev",
         "createdAt": "2026-12-24T01:24:06Z",
         "mergedAt": null,
-        "closedAt": "2026-12-27T01:08:30Z",
-        "lastChangedAt": "2026-12-27T01:08:30.000Z"
+        "closedAt": "2026-12-27T01:08:29Z",
+        "lastChangedAt": "2026-12-28T09:52:17.778Z"
       },
       "landedVia": {
         "number": 10291,
