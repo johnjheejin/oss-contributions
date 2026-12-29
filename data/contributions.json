@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChangedAt": "2026-12-28T09:52:17.778Z",
+  "lastChangedAt": "2026-12-29T09:40:18.168Z",
   "repositories": [
     {
       "id": "github:moonlight-stream/moonlight-android",
@@ -296,13 +296,13 @@
         "url": "https://github.com/L1M80/porta/pull/155",
         "title": "docs: clarify LAN access to the dev UI",
         "author": "johnjheejin",
-        "state": "open",
+        "state": "merged",
         "draft": false,
         "base": "develop",
         "createdAt": "2026-12-25T04:47:54Z",
-        "mergedAt": null,
-        "closedAt": null,
-        "lastChangedAt": "2026-12-25T04:49:01.000Z"
+        "mergedAt": "2026-12-28T14:32:07Z",
+        "closedAt": "2026-12-28T14:32:07Z",
+        "lastChangedAt": "2026-12-29T09:40:18.168Z"
       },
       "validation": {
         "status": "partial",
