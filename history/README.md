@@ -2,11 +2,11 @@
 
 [Back to selected work](../README.md#selected-work) · [Public registry](../data/contributions.json)
 
-Tracked authored PRs: **76** across **17** projects. Registry last changed: 2026-12-28T09:52:17.778Z.
+Tracked authored PRs: **76** across **17** projects. Registry last changed: 2026-12-28T14:32:07Z.
 
 Each original PR appears once. A maintainer PR that carries a contribution upstream is evidence of the outcome, not another authored PR.
 
-## Merged directly (36)
+## Merged directly (37)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
@@ -42,6 +42,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [L1M80/porta](https://github.com/L1M80/porta) | [#134 test(web): cover target selector persistence](https://github.com/L1M80/porta/pull/134) | test | ✅ 5 checks |
 | [L1M80/porta](https://github.com/L1M80/porta) | [#135 docs: document named tunnel ingress config](https://github.com/L1M80/porta/pull/135) | docs | ✅ 5 checks |
 | [L1M80/porta](https://github.com/L1M80/porta) | [#150 test(proxy): assert the hub discovery CSRF header](https://github.com/L1M80/porta/pull/150) | test | ✅ 3 checks |
+| [L1M80/porta](https://github.com/L1M80/porta) | [#155 docs: clarify LAN access to the dev UI](https://github.com/L1M80/porta/pull/155) | docs | partial · 2 checks |
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#1526 fix(db): release SQLite handles before file mutations](https://github.com/Soju06/codex-lb/pull/1526) | fix | ✅ 10 checks |
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2114 fix(proxy): filter vendor events from public Responses streams](https://github.com/Soju06/codex-lb/pull/2114) | fix | ✅ 5 checks |
 | [Soju06/codex-lb](https://github.com/Soju06/codex-lb) | [#2595 docs(proxy): restore native stream documentation with patched urllib3](https://github.com/Soju06/codex-lb/pull/2595) | docs | ✅ 5 checks |
@@ -56,7 +57,7 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#10079 fix(cli): show explicitly empty reasoning efforts in list-custom](https://github.com/lidge-jun/opencodex/pull/10079) | fix | partial · 5 checks | [Merged #10291](https://github.com/lidge-jun/opencodex/pull/10291) · [Commit](https://github.com/lidge-jun/opencodex/commit/9e016c732f340171352bd16e5dc3774b0ab88f1f) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/10079#issuecomment-8108235709) · [Project notes](../projects/lidge-jun/opencodex.md) |
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | [#10200 docs(cli): align models add usage and the Korean reference with reasoning options](https://github.com/lidge-jun/opencodex/pull/10200) | docs | partial · 5 checks | [Merged #10291](https://github.com/lidge-jun/opencodex/pull/10291) · [Commit](https://github.com/lidge-jun/opencodex/commit/9e016c732f340171352bd16e5dc3774b0ab88f1f) · [Maintainer attribution](https://github.com/lidge-jun/opencodex/pull/10200#issuecomment-8108235694) · [Project notes](../projects/lidge-jun/opencodex.md) |
 
-## Open for review (28)
+## Open for review (27)
 
 | Upstream | Original pull request | Type | Validation |
 |---|---|---|---|
@@ -78,7 +79,6 @@ Each original PR appears once. A maintainer PR that carries a contribution upstr
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#8 fix(windows): preserve provider status when rows are hidden](https://github.com/dennykim123/claude-codex-battery/pull/8) | fix | ✅ 4 checks |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#10 feat(windows): add built-in mascot picker](https://github.com/dennykim123/claude-codex-battery/pull/10) | feature | ✅ 7 checks |
 | [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) | [#15 fix(windows): skip expired Codex fallback windows](https://github.com/dennykim123/claude-codex-battery/pull/15) | fix | ✅ 1 checks |
-| [L1M80/porta](https://github.com/L1M80/porta) | [#155 docs: clarify LAN access to the dev UI](https://github.com/L1M80/porta/pull/155) | docs | partial · 2 checks |
 | [m1k1o/neko](https://github.com/m1k1o/neko) | [#774 Keep the private mode banner visible at 320px](https://github.com/m1k1o/neko/pull/774) | fix | partial · 1 checks |
 | [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) | [#1667 Clarify when the Guide button appears in the L3/R3 layout](https://github.com/moonlight-stream/moonlight-android/pull/1667) | fix | partial · 2 checks |
 | [qiin2333/moonlight-vplus](https://github.com/qiin2333/moonlight-vplus) | [#1093 Translate the floating ball’s triple-tap setting into Korean](https://github.com/qiin2333/moonlight-vplus/pull/1093) | fix | partial · 2 checks |
